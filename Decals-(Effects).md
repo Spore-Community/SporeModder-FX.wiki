@@ -4,6 +4,12 @@ In the adventure editor, they are often called "plazas".
 
 ## Attributes
 
+<pre>color <i>values...</i></pre>
+The color applied to the decal, sort of a "tint". This field is **animatable**, so multiple colors can be specified to cjange the color over the lifetime of the decal.
+ - `values`: one or more [https://github.com/Emd4600/SporeModder-FX/wiki/ArgScript-Colors](colors), separated by spaces.
+
+***
+
 <pre>field_8 <i>value</i></pre>
 Unknown usage. 
  - `value` is an integer.
