@@ -72,7 +72,7 @@ Unknown usage.
 
 ## Examples
 
-```javascript
+```
 decal decal-2
 	color (1, 1, 1)
 	alpha 1 -vary 1
