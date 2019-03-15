@@ -6,4 +6,17 @@ In the adventure editor, they are often called "plazas".
 
 <pre>field_8 <i>value</i></pre>
 Unknown usage. 
- - `value` is an inteeger
+ - `value` is an integer.
+
+***
+
+<pre>field_C <i>value</i></pre>
+Unknown usage. 
+ - `value` is an 8-bit inteeger
+
+
+***
+
+<pre>field_10 <i>value</i></pre>
+Unknown usage. 
+ - `value` is an 8-bit 7inteeger
