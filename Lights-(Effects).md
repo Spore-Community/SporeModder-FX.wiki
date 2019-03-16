@@ -1,3 +1,5 @@
+The `light` component, as its name says, it is used to emit light. It is never used in the game.
+
 ## Attributes
 
 <pre>type <i>lightType</i></pre>
