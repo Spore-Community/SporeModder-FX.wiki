@@ -40,7 +40,7 @@ Same as `size`, but you can specify the penumbra value as well.
 
 ***
 
-<pre>flags <i>bitFlags</i>
+<pre>flags <i>bitFlags</i></pre>
 Some flags that define certain properties (each bit is a different value), its usage is unknown.
  - `bitFlags`: an integer number.
 
@@ -50,7 +50,7 @@ Some flags that define certain properties (each bit is a different value), its u
 light lightEffect
 	color (1, 0, 0) (1, 0.4, 0)
 	size 3 2 3
-	life 15
+	life 15 -single
 	type spot
 	spotWidth 2.5
 end
