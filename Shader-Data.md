@@ -73,7 +73,7 @@ float3x4 cameraToWorldTranspose;
 ***
 
 ```hlsl
-worldToCameraTranspose;
+float3x3 worldToCameraTranspose;
 ```
 
 ***
@@ -251,6 +251,7 @@ float4 sunDirAndCelStrength;
 
 ```hlsl
 float4 shCoeffs[16];
+float4 lightingInfoCoeffs[9];
 ```
 Sometimes less, sometimes more.
 
@@ -409,7 +410,7 @@ float4x3 worldToPatch;
 ***
 
 ```hlsl
-terrainBrushCubeMatRot;
+float4x4 terrainBrushCubeMapRot;
 ```
 
 ***
@@ -427,7 +428,7 @@ struct
 ***
 
 ```hlsl
-debugPSColor;
+float4 debugPSColor;
 ```
 
 ***
@@ -439,7 +440,12 @@ float4 gameInfo;
 ***
 
 ```hlsl
-ramp;
+struct
+{
+	float4 envelope;
+	float4 values2;
+	float4 values3;
+} ramp;
 ```
 
 ***
@@ -474,25 +480,19 @@ float4 tramp[8];
 ***
 
 ```hlsl
-beachColor;
+float4 beachColor;
 ```
 
 ***
 
 ```hlsl
-cliffColor;
+float4 cliffColor;
 ```
 
 ***
 
 ```hlsl
 float4x4 viewTransform;
-```
-
-***
-
-```hlsl
-float4 shCoeffs[4];
 ```
 
 ***
