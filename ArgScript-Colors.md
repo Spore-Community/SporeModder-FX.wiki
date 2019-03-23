@@ -9,3 +9,5 @@ In the previous example, the red channel has the maximum value (1.0), the green 
 In many image editing programs, colors are specified in the [0, 255] range; in SMFX, you just need to divide by 255. In fact, you can even tell the compiler to do it:
 
 `color (176 / 255, 89 / 255, 230 / 255)`
+
+Sometimes, it's possible to specify a fourth value in the colour, the *alpha* (opacity). A value of 1.0 is completely opaque, a value of 0.0 is completely transparent (so not visible).
