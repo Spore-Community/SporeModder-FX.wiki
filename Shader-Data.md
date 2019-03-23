@@ -79,13 +79,13 @@ worldToCameraTranspose;
 ***
 
 ```hlsl
-cameraToClip;
+float4x4 cameraToClip;
 ```
 
 ***
 
 ```hlsl
-lightPosModel;
+float4 lightPosModel;
 ```
 
 ***
@@ -121,7 +121,7 @@ float4 ambient;
 ***
 
 ```hlsl
-time;
+float time;
 ```
 
 ***
@@ -168,7 +168,9 @@ struct
 
 ```hlsl
 half4 customParams[2];
+float4 customParams[16];
 ```
+The amount of custom params available depends on the shader.
 
 ***
 
@@ -250,6 +252,7 @@ float4 sunDirAndCelStrength;
 ```hlsl
 float4 shCoeffs[16];
 ```
+Sometimes less, sometimes more.
 
 ***
 
@@ -285,16 +288,19 @@ float4 expandAmount;
 
 ```hlsl
 half4 cameraParams[1];
+float4 cameraParams;
 ```
 
 ***
 
 ```hlsl
-struct 
-{ 
-	float4 mRangeAndStrength; 
+struct
+{
+	float4 mRangeAndStrength;
 	float4 mShadowDir;
-	float4 mNestInfo; 
+	float4 mNestInfo;
+	float4x4 mWorldToShadowClip;
+	float4x3 mWorldToShadowCamera;
 } shadowMapInfo;
 ```
 
@@ -313,13 +319,13 @@ float4 patchLocation;
 ***
 
 ```hlsl
-clipToWorld;
+float4x4 clipToWorld;
 ```
 
 ***
 
 ```hlsl
-clipToCamera;
+float4x4 clipToCamera;
 ```
 
 ***
@@ -362,7 +368,12 @@ float4 terrainTint;
 ***
 
 ```hlsl
-utfWin;
+struct
+{
+	float4 mColorAlpha;
+	row_major float4x4 mTransform;
+	float4 mClipRect;
+} utfWin[16];
 ```
 
 ***
@@ -404,7 +415,13 @@ terrainBrushCubeMatRot;
 ***
 
 ```hlsl
-terrainSynthParams;
+struct
+{
+	float4 mBrushValues;
+	float4 mInnerParams;
+	float4 mEpsilonValue;
+	float4 mXForm;
+} terrainSynthParams;
 ```
 
 ***
