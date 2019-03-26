@@ -19,3 +19,11 @@ These shaders can contain any code you want (functions, uniforms, samplers, etc)
 An example of pixel shader:
 
 ![](https://i.imgur.com/F7bWFlQ.png)
+
+### Render Types
+
+Spore has a special feature called **render types**: a single shader can have multiple versions of the code depending on the current render type. For example, there's one shader for rendering creatures (`generic_skinning`), but it has different code for the hologram render type (`15`). The only known render types are:
+ - `0`: the base and default render type
+ - `15`: hologram
+
+In your custom sahders you can provide the different versions on the code by adding their number at the extension. For example, to make the code for `MyShader` at render type `15` you must use `MyShader.15.vshader.hlsl` (and same for `.pshader`). When no number is specified, the sahder will be packed for the default render type.
