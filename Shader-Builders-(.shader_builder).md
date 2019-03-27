@@ -16,6 +16,8 @@ end
 ```
 In this example, there are fragments that are always selected (`getAngle` and `toClipSpace`) and other that depend, in this case, on whether the model has vertex colors. 
 
+Shader builders are stored in the `material_shaders~` (0x40212004) folder, in a `.smt` file; when unpacked, they finish with the extension `.shader_builder`. You will notice that unpacked shader builder have special names, something like `0x70000034(TerrainDebugShader).shader_builder`. The real ID that must be used to reference this shader on a material is the one outside the parenthesis, that is, `0x70000034`. When you create your custom shader you don't need to do that: to reference `MyShader.shader_builder` just use `MyShader`.
+
 ## Select groups
 
 Apart from using `add` to add fragments, it's also possible to choose one from a group of possible selections. For example:
