@@ -16,7 +16,7 @@ end
 ```
 In this example, there are fragments that are always selected (`getAngle` and `toClipSpace`) and other that depend, in this case, on whether the model has vertex colors. 
 
-### Select groups
+## Select groups
 
 Apart from using `add` to add fragments, it's also possible to choose one from a group of possible selections. For example:
 ```
@@ -43,22 +43,52 @@ Both `add` and `select` have the same attributes and options:
 
 Add and select instructions can have certain conditions that define when these will be used. If no conditions are specified, then the fragments are always used.
 
+***
+
+<pre>-elements <i>vertexElements...</i></pre>
+Only uses the fragments if the input model has data for the specified vertex elements. The available elements are those accepted as [inputs of vertex fragments](https://github.com/Emd4600/SporeModder-FX/wiki/Shader-Fragments-(.vertex_fragment,-.pixel_fragment)#vertex-fragments). For example, `add myFragment -elements position color`.
+
+***
+
+<pre>-require <i>groups...</i></pre>
+Only uses the fragments if all of the selection groups specified have been used as well. For example, if we have a group caled `VertexColoring`, we can do `add myFragment -require VertexColoring`.
+
+***
+
+<pre>-exclude <i>groups...</i></pre>
+Only uses the fragments if none of the selection groups specified have been used. For example, if we have a group caled `VertexColoring`, we can do `add myFragment -exclude VertexColoring`.
+
+***
+
 These conditions are mutually exclusive, meaning that only one of them can be used:
 
- - <pre>hasData <i>dataNames...</i></pre>
+ - <pre>-hasData <i>dataNames...</i></pre>
 Uses the fragment if the game has defined data for the specified [Shader Data](https://github.com/Emd4600/SporeModder-FX/wiki/Shader-Data) names; you can use from 1 to 3 names. For example, `add myFragment -hasData skinWeights cellStage`
 
- - <pre>compareData <i>dataName</i> <i>value</i></pre>
+ - <pre>-compareData <i>dataName</i> <i>value</i></pre>
 Uses the fragment if the game has defined data for the specified [Shader Data](https://github.com/Emd4600/SporeModder-FX/wiki/Shader-Data), and that has the same value as specified. For example, `select myFragment -compareData shadowMapInfo 2`
 
- - <pre>array <i>dataName</i></pre>
+ - <pre>-array <i>dataName</i></pre>
 Uses the fragment if the game has defined data for the specified [Shader Data](https://github.com/Emd4600/SporeModder-FX/wiki/Shader-Data). Furthermore, it will use that data value as an array index, so if the fragment is at index 123 and the shader data has value 5, it will use the fragment 123+5 = 128. For example, `select uvTweak_projectXY -array uvTweak`: all fragments after `uvTweak_projectXY` are also related, the one that is sued is determined by the value of `uvTweak`.
 
- - <pre>objectTypeColor <i>value</i></pre>
+ - <pre>-objectTypeColor <i>value</i></pre>
 Uses the fragment if the game has defined `objectTypeColor` data and it has the same value as specified. For example, `select myFragment -objectTypeColor 2`
 
- - <pre>hasSampler <i>index</i></pre>
+ - <pre>-hasSampler <i>index</i></pre>
 Uses the fragment if the game has defined a texture sampler for the given inde. For example, `select myFragment -hasSampler 0`
 
- - <pre>unk12 <i>value1</i> <i>value2</i></pre>
+ - <pre>-unk12 <i>value1</i> <i>value2</i></pre>
 Unknown usage.
+
+## Example
+
+Example of a working shader builder file (`TerrainDecalAboveShader.shader_builder`):
+![](https://i.imgur.com/eBkrWof.png)
+
+## Render Types
+
+Spore has a special feature called **render types**: a single shader can have multiple versions of the code depending on the current render type. For example, there's one shader for rendering creatures (`generic_skinning`), but it has different code for the hologram render type (`15`). The only known render types are:
+ - `0`: the base and default render type
+ - `15`: hologram
+
+In your custom sahders you can provide the different versions on the code by adding their number at the extension. For example, to make the code for `MyShader` at render type `15` you must use `MyShader.15.vshader.hlsl` (and same for `.pshader`). When no number is specified, the sahder will be packed for the default render type.
