@@ -50,3 +50,15 @@ Uses the fragment if the game has defined data for the specified [Shader Data](h
 
  - <pre>compareData <i>dataName</i> <i>value</i></pre>
 Uses the fragment if the game has defined data for the specified [Shader Data](https://github.com/Emd4600/SporeModder-FX/wiki/Shader-Data), and that has the same value as specified. For example, `select myFragment -compareData shadowMapInfo 2`
+
+ - <pre>array <i>dataName</i></pre>
+Uses the fragment if the game has defined data for the specified [Shader Data](https://github.com/Emd4600/SporeModder-FX/wiki/Shader-Data). Furthermore, it will use that data value as an array index, so if the fragment is at index 123 and the shader data has value 5, it will use the fragment 123+5 = 128. For example, `select uvTweak_projectXY -array uvTweak`: all fragments after `uvTweak_projectXY` are also related, the one that is sued is determined by the value of `uvTweak`.
+
+ - <pre>objectTypeColor <i>value</i></pre>
+Uses the fragment if the game has defined `objectTypeColor` data and it has the same value as specified. For example, `select myFragment -objectTypeColor 2`
+
+ - <pre>hasSampler <i>index</i></pre>
+Uses the fragment if the game has defined a texture sampler for the given inde. For example, `select myFragment -hasSampler 0`
+
+ - <pre>unk12 <i>value1</i> <i>value2</i></pre>
+Unknown usage.
