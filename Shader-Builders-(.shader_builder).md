@@ -18,6 +18,11 @@ In this example, there are fragments that are always selected (`getAngle` and `t
 
 Shader builders are stored in the `material_shaders~` (0x40212004) folder, in a `.smt` file; when unpacked, they finish with the extension `.shader_builder`. You will notice that unpacked shader builder have special names, something like `0x70000034(TerrainDebugShader).shader_builder`. The real ID that must be used to reference this shader on a material is the one outside the parenthesis, that is, `0x70000034`. When you create your custom shader you don't need to do that: to reference `MyShader.shader_builder` just use `MyShader`.
 
+## Coding custom shader builder
+
+It is possible to create your custom shader builders packs. Like [Standard Shaders](https://github.com/Emd4600/SporeModder-FX/wiki/Standard-Shaders-(.shader,-.shader.hlsl)), you can have your own `MyShaders.smt.unpacked` folder (where *MyShaders* is whatever name you want, unique to your mod) containing standard shaders and shader builders. In order to pack it, you also need to have a shader fragments pack in your project.
+
+
 ## Select groups
 
 Apart from using `add` to add fragments, it's also possible to choose one from a group of possible selections. For example:
