@@ -1,10 +1,16 @@
+**Materials** define the way an object is rendered in the game. All models have at least one material that will tell the renderer which texture, shader, color, etc to use when rendering.
+
 Materials are actually made of:
  - One or multiple **compiled states**. Compiled states contain most information about the material; usually only one is used, we don't knw what multiple states might be used for.
  - Textures
 
+You can find materials in two places:
+ - Inside `.rw4` models. There can be more than one material there, and they are called `CompiledStates`.
+ - In `.smt_t` files, which are part of material packs. Material packs contain all those general materials that are not used in an specific model (for example, water, creature, etc)
+
 ## .smt_t files
 
-Shader builders are stored in the `materials_compiled_states_link~` (0x40212000) folder, in a `.smt` file; when unpacked, they finish with the extension `.smt_t`. It is possible to create your custom material packs. You can have your own `MyMaterials.smt.unpacked` folder (where *MyMaterials* is whatever name you want, unique to your mod) containing material files.
+Material packs are stored in the `materials_compiled_states_link~` (0x40212000) folder, in a `.smt` file; when unpacked, they finish with the extension `.smt_t`. It is possible to create your custom material packs. You can have your own `MyMaterials.smt.unpacked` folder (where *MyMaterials* is whatever name you want, unique to your mod) containing material files.
 
 A .smt_t file contains one or multiple compiled states that will be used by your material. Then, it contains only one `material` instruction that follows this structure:
 
@@ -124,16 +130,16 @@ The vertex description block is made up of multiple element instructions (order 
 
 <pre>element <i>type</i> <i>usage</i> <i>shaderUsage</i> -usageIndex <i>int</i> -stream <i>int</i> -method <i>D3DDECLMETHOD</i></pre>
 
-Every attribute must define the [D3DDECLTYPE](https://docs.microsoft.com/en-us/windows/desktop/direct3d9/d3ddecltype), [D3DDECLUSAGE](https://docs.microsoft.com/en-us/windows/desktop/direct3d9/d3ddeclusage), and `shaderUsage` of the element.
+Every attribute must define the `shaderUsage` and the [D3DDECLTYPE](https://docs.microsoft.com/en-us/windows/desktop/direct3d9/d3ddecltype) of the element. The shader usage is one of the values allowed in the [vertex fragments input](https://github.com/Emd4600/SporeModder-FX/wiki/Shader-Fragments-(.vertex_fragment,-.pixel_fragment)#vertex-fragments).
 
-Optionally 
+Optionally you can also specify the `-method` and `-stream`, although these are rarely used.
 
 Example of a vertex description:
 ```
-vertexDescription -field_14 0x31001
-	element D3DDECLTYPE_FLOAT3 D3DDECLUSAGE_POSITION position
-	element D3DDECLTYPE_FLOAT2 D3DDECLUSAGE_TEXCOORD texcoord0
-	element D3DDECLTYPE_FLOAT3 D3DDECLUSAGE_TEXCOORD 7 -usageIndex 1
-	element D3DDECLTYPE_D3DCOLOR D3DDECLUSAGE_COLOR 3
+vertexDescription
+	element position D3DDECLTYPE_FLOAT3
+	element texcoord0 D3DDECLTYPE_FLOAT2
+	element texcoord1 D3DDECLTYPE_FLOAT3 
+	element color D3DDECLTYPE_D3DCOLOR
 end
 ```
