@@ -8,6 +8,8 @@ Shader fragments are stored in the `material_shader_fragments~` (0x40212002) fol
 
 Each file must only contain one shader fragment. The files use the `ArgScript` format common in many other Spore file formats.
 
+A thing you must keep in mind if you want to pack your own shader fragents is that, since all mods would use the same folder (`0x00000003.smt.unpacked`), Spore will only read the fragments of one mod. Inside the pack you should also include all the fragments that Spore uses.
+
 ## How code works in fragments
 
 Fragments have two attributes, `input` and `output`, that specifiy which members are available to use in the code.
