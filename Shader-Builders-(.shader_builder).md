@@ -22,6 +22,19 @@ Shader builders are stored in the `material_shaders~` (0x40212004) folder, in a 
 
 It is possible to create your custom shader builders packs. Like [Standard Shaders](https://github.com/Emd4600/SporeModder-FX/wiki/Standard-Shaders-(.shader,-.shader.hlsl)), you can have your own `MyShaders.smt.unpacked` folder (where *MyShaders* is whatever name you want, unique to your mod) containing standard shaders and shader builders. In order to pack it, you also need to have a shader fragments pack in your project.
 
+## Pre-compiling shaders
+
+By default, no shader builders are compiled. This means that if you want to use them in the game, you will need to enable the `FragmentCompilation` property in the `DataEP1\Config` folder. This way, Spore will compile them on runtime:
+
+![](https://i.imgur.com/dcC0Pr8.png)
+
+This is okay for developing, but when you release your mod you don't want the users to enable that. So instead, you can pre-compile the shaders you use. To do so, you must add two files to your shader pack: `precompiled_vsh.txt` (for vertex shaders) and `precompiled_psh.txt` (for vertex shaders).
+Each file will be a pre-compiled shader. Just add the names of the shader fragments you want to compile, in order. For example:
+```
+unpackNormalTangent applyMaterialColor toClipSpace
+unpackNormalTangent whiteVertexColor applyMaterialColor toClipSpace
+```
+
 
 ## Select groups
 
