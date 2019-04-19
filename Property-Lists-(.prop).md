@@ -67,4 +67,7 @@ end
 
 * **text**: Represents a localized text. This property can only be used as an array, usually of just one value. Each value consists of two parts: the first one, optional, is the localization key, and it's written like `(tableID!instanceID)`; the second part is the placeholder text, with "". For example: `(SRNS_AdventureBrushes!0x00000001) "PLACEHOLDER text"`
 
-+ **bbox**: 
+* **bbox**: Represents a bounding box. This property can only be used as an array, usually of just one value. Each value consists of two 3-value vectors, separated by a whitespace: one for the minimum coordinates and the other for the maximum coordinates. For example: `(-3.1, 0, -2) (2.3, 1.25, 0.7)`
+
+* **transform**: Represents a transformation to an object. This property can only be used as an array. Each value is a combination of a position, scale and rotation, all optional. The rotation is in euler angles. For example, a value that does the three transforms: `-offset (0, 1, 0) -scale 2.3 -rotateXYZ (0, -90, 0)`
+
