@@ -6,13 +6,37 @@ Palettes are made up four different types of files:
 * **Items**: This type of file specifies which items are shown (and where) in each page. They go in the `creature_editor_palette_items~` folder.
 * **Palette lists**: A file that specifies which pages are used. They go in the `creature_editor_palette~` folder.
 
-In that list there is the folder where every file goes, but that's for the creature editor, for parts. 
+That list specifies the folder where each file must go, but that's just for creature parts; depending on the editor, and whether it's parts or paints, the folder changes. Below there's a complete list.
+
+## Used Palette Folders
+
+A list of all palette-related folders used by Spore:
 
 ```
+lvl0cell_editor_palette~
+lvl0cell_editor_palette_pages~
+lvl0cell_editor_palette_items~
+lvl0cell_editor_palette_category~
+
 lvl1cell_editor_palette_category~
 lvl1cell_editor_palette_pages~
 lvl1cell_editor_palette_items~
 lvl1cell_editor_palette~
+
+completecell_editor_palette~
+completecell_editor_palette_category~
+completecell_editor_palette_pages~
+completecell_editor_palette_items~
+
+completecell_paint_palette~
+completecell_paint_palette_pages~
+completecell_paint_palette_items~
+completecell_paint_palette_category~
+
+cell_paint_palette_items~
+cell_paint_palette~
+cell_paint_palette_pages~
+cell_paint_palette_category~
 
 celltocreature_editor_palette_categories~
 celltocreature_editor_palette_pages~
@@ -89,10 +113,6 @@ vehicle_paint_palette_pages~
 vehicle_paint_palette_items~
 vehicle_paint_palette~
 
-militarycity_planner_palette~
-culturalcity_planner_palette~
-economiccity_planner_palette~
-
 ufo_editor_palette_pages~
 ufo_editor_palette_items~
 ufo_editor_palette~
@@ -100,7 +120,14 @@ ufo_editor_palette_categories~
 
 ufo_paint_palette~
 
+captain_editor_palette~
+captain_editor_pages~
+captain_editor_palette_items~
+captain_editor_palette_category~
+captain_editor_palette_category2~
 captain_editor_palette_pages2~
+captain_editor_palette2~
+captain_editor_palette_items2~
 
 Adventure_brush_palette_items~
 Adventure_brush_palette~
@@ -113,4 +140,13 @@ Adventure_props_palette_categories~
 Scenario_mode_palette~
 Scenario_mode_palette_items~
 Scenario_mode_palette_pages~
+
+militarycity_planner_palette~
+culturalcity_planner_palette~
+economiccity_planner_palette~
+colony_planner_palette~
+Planet_editor_palette~
+completetribe_planner_palette~
+tribe_planner_palette~
+planners_palette_category~
 ```
