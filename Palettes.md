@@ -1,4 +1,4 @@
-Spore uses **palettes** to display parts and objects.
+Spore uses **palettes** to display parts, paints and city/tribe planners.
 
 Palettes are made up four different types of files:
 * **Categories**: Each one of the separate buttons you see in the palette: mouths, feet, etc. They go in the `creature_editor_palette_categories~` folder.
