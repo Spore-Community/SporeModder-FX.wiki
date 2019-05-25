@@ -8,6 +8,32 @@ Palettes are made up four different types of files:
 
 That list specifies the folder where each file must go, but that's just for creature parts; depending on the editor, and whether it's parts or paints, the folder changes. Below there's a complete list.
 
+## How Palette Codes really work
+
+This section explains in detail how the palette group IDs of each folder are really selected. This section only has interest for people that want to create their own editor with its own palette.
+
+Editors store their palette information in the `palettes~` folder, in [Property Lists](https://github.com/Emd4600/SporeModder-FX/wiki/Property-Lists-(.prop)). If you take a look at Spore files there, you will notice something strange: the files don't have normal names, but use a hash like `0x000000XX`. That's important, and if you create a custom palette you need to use it as well: those last two digits are the **palette code**. When you create your own palette with your own palette code (remember: only last two digits matter!) the group IDs of the folders that your palette will use are (replace `XX` with your palette code):
+```
+..._palette~	0x406B6BXX
+..._palette_pages~	0x406B6CXX
+..._palette_categories~	0x406B6EXX
+..._palette_items~	0x406B6DXX
+```
+Now let's dig deeper into those palette files. They are quite simple: you only need to specify in which folder parts/paints icons are stored, and the parent file (so most palette properties are set for you):
+```
+key palettePaletteThumbnailGroupID ufoparticons~!0xFFFFFFFF
+# There's also TemplatePalettePaint.prop
+key parent Adventure_brushes~!TemplatePaletteParts.prop
+```
+
+### Palette Properties
+
+A list of all palette properties:
+
+* `key palettePaletteLayoutFile`: The name of an SPUI layout file where categories will be placed.
+* `key palettePaletteThumbnailGroupID`: The name of the folder where the icons for this palette items are stored. The name has to be in the "group" of the key, for example: `ufoparticons~!0xFFFFFFFF`
+* `int32 palettePaletteStartupCategory`: The index of the category that is selected by default. Usually this is `0`, that is, the first category is the one selected.
+
 ## Used Palette Folders
 
 A list of all palette-related folders used by Spore:
