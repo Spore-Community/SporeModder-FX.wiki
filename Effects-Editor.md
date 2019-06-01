@@ -1,6 +1,6 @@
 The **Effect Editor** allows you to edit PFX effect files and see the changes in real time, like in [this video](https://i.gyazo.com/13596d4631808a5ed8e957cff06797b2.mp4).
 
-To use the effect editor, you need SporeModder FX (obviously) and to have the `ModCreatorKit` mod installed. You can download the latest version [here](https://github.com/Emd4600/Spore-ModCreatorKit/releases/latest) and install it with the [ModAPI Launcher Kit](http://davoonline.com/sporemodder/rob55rod/ModAPI/Public/).
+To use the effect editor, you need SporeModder FX (obviously) and to have the `ModCreatorKit` mod installed. SporeModderFX already comes with the latest version of that mod; you can also download it [here](https://github.com/Emd4600/Spore-ModCreatorKit/releases/latest). Use the [ModAPI Launcher Kit](http://davoonline.com/sporemodder/rob55rod/ModAPI/Public/) to install it.
 
 ## How to use
 
