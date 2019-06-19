@@ -1,4 +1,6 @@
-This is a short guide of everything related with adding new **materials** and **shaders**. First, we must clarify the two concepts:
+This is a short guide of everything related with adding new **materials** and **shaders**. If you want an example, check [this tutorial](https://sporemodder.wordpress.com/2019/04/15/tutorial-creating-custom-shaders-for-spore/).
+
+First, we must clarify the two concepts:
  - **Shaders**: The actual [HLSL](https://en.wikipedia.org/wiki/High-Level_Shading_Language) code that is run when rendering an object. There are two types: the `vertex shaders`, which are executed for ever vertex of a model, and the `pixel shaders`, which are executed for every pixel.
  - **Materials**: They define how an object is rendered, that is, which shader they use, textures, how glossy it is, etc
 
