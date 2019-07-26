@@ -1,3 +1,8 @@
+List of all available part capabilities, classified by the creation type. All the items in this list are `int32` properties; the value is the level of the ability. Add them in your part rigblock files like this:
+```
+int32 modelCapabilityVocalize 3
+```
+
 ## Creatures
 
 * `modelCapabilityBash`
