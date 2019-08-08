@@ -48,6 +48,7 @@ Multiple force statements with `-bomb` will not stack, they will replace the pre
 ***
 
 `-presetAttractor <float...> -killRange <float>`
+
 `-attractor <vector3> <float...> -killRange <float>`
 
 Attract particles around a point. `-presetAttractor` uses a default attraction point at the effect origin `(0, 0, 0)`, whereas in the other you specify the attraction point.
