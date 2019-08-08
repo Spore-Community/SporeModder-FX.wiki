@@ -90,7 +90,7 @@ The length of each segment.
 
 `force <...>`
 
-The forces applied to this ribbon; check [Effect Forces](Effect-Forces) for more info.
+The forces applied to this ribbon; check [effect forces](Forces-(Effects)) for more info.
 
 ***
 
