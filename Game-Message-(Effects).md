@@ -1,4 +1,4 @@
-The `game` effect component can be used to send messages to the game. Spore uses "messages" to notify certain actions and communicate between different parts of the code. For example, when you click on a skinpaint in the editor, the user interface will just send a message, then the editor will react and do the rest.
+The `game` component can be used to send messages to the game. Spore uses "messages" to notify certain actions and communicate between different parts of the code. For example, when you click on a skinpaint in the editor, the user interface will just send a message, then the editor will react and do the rest.
 
 The different message types are documented in the [ModAPI](http://davoonline.com/sporemodder/emd4600/SporeModAPI/index.html), but at this moment there aren't any known, useful messages you can send with this effect component.
 
@@ -10,29 +10,28 @@ effect MyEffect
 end
 ```
 
-## Attributes
+**Keyword:** `game`
 
-<pre>-id <i>messageID</i></pre>
-The ID of the message sent.
- - `messageID`: an integer number, as an ID.
+## Options
 
-***
+```-id <id>```
 
-<pre>-life <i>lifeTime</i></pre>
- - `lifeTime`: a float number.
+The ID of the message sent, this defines how it behaves.
 
 ***
 
-<pre>-string <i>messageString</i></pre>
- - `messageString`: text, between "".
+```-life <float>```
 
 ***
 
-<pre>-data <i>dataValues...</i></pre>
+```-string <string>```
+
+***
+
+```-data <int...>```
+
 Additional parameters passed to the message; their usage depends on the specific message. You can include up to four data values.
- - `dataValues`: 1 to 4 integer numbers, separated by spaces.
 
 ***
 
-<pre>-flags <i>bitFlags</i></pre>
- - `bitFlags`: an integer number.
+```flags <bitfield>```
