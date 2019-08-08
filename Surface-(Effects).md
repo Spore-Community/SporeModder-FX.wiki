@@ -1,4 +1,4 @@
-Surfaces are not effect components, but they are used in some components like [`particles`](Particles-(Effects)) or [`distribute`](Distribute-(Effects)). They are used to describe how particles will behave when colliding with certain surfaces, such as the planet terrain surface.
+Surfaces are not effect components, but they are used in some components like [`particles`](Particles-(Effects)), [`metaParticles`](Meta-Particles-(Effects)) and [`distribute`](Distribute-(Effects)). They are used to describe how particles will behave when colliding with certain surfaces, such as the planet terrain surface.
 
 Surfaces are a single command with many options. Optionally, the `surface` command can have one argument:
 
