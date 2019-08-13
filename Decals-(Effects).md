@@ -47,6 +47,7 @@ The lifetime of the decal, in seconds. Unlike particles, decals do not disappear
 ```texture <resourceID> -repeat <float> -offset <vector2>```
 
 Selects the texture used in the decal. The usage of `-repeat` and `-offset` is untested, but the name seems intuitive.
+Apart from those options, all other options from [texture slots](Texture-Slot-(Effects)) are also supported.
 
 ***
 
