@@ -2,35 +2,35 @@
 
 ## Attributes
 
-```color <colorRGB...> -vary <colorRGB>```
+`color <colorRGB...> -vary <colorRGB>`
 
 ------------
 
-```alpha <float...> -vary <float>```
+`alpha <float...> -vary <float>`
 
 ------------
 
-```size <float...> -vary <float>```
+`size <float...> -vary <float>`
 
 ------------
 
-```pitch <float...> -vary <float> -offset <float>```
+`pitch <float...> -vary <float> -offset <float>`
 
 ------------
 
-```roll <float...> -vary <float> -offset <float>```
+`roll <float...> -vary <float> -offset <float>`
 
 ------------
 
-```yaw <float...> -vary <float> -offset <float>```
+`yaw <float...> -vary <float> -offset <float>`
 
 ------------
 
-```density <int> -start <float>```
+`density <int> -start <float>`
 
 ------------
 
-```source <enum> -scale <int>```
+`source <enum> -scale <int>`
 
 The possible values are:
  - `square`
@@ -43,48 +43,50 @@ The possible values are:
 
 ------------
 
-```effect  <effect> (<transform>)``` 
+`effect  <effect> (<transform>)`
 
 ------------
 
-Use the one or multiple `surface` commands to declare [surfaces](Surface-(Effects)).
+Use one or multiple `surface` commands to declare [surfaces](Surface-(Effects)).
 
 ------------
 
-```mapEmit <resourceID> -belowHeight <float> -aboveHeight <float> -heightRange <float: aboveHeight> <float: belowHeight>```
+`mapEmit <resourceID> -belowHeight <float> -aboveHeight <float> -heightRange <float: aboveHeight> <float: belowHeight>`
 
 ------------
 
-```mapEmitColor <resourceID>```
+`mapEmitColor <resourceID>`
 
 ------------
 
-```mapPin <resourceID>```
+`mapPin <resourceID>`
 
 ------------
 
-```resource <resourceID> -overrideSet <int>```
+`resource <resourceID> -overrideSet <int>`
+
+All other options from [texture slots](Texture-Slot-(Effects)) are also supported.
 
 ------------
 
-```message <id>```
+`message <id>`
 
 ------------
 
-```rotate <float...> -vary <float>```
+`rotate <float...> -vary <float>`
 
 ------------
 
-```field_160 <int>```
+`field_160 <int>`
 
 ------------
 
-```field_164 <int>```
+`field_164 <int>`
 
 ------------
 
-```field_1C <int>```
+`field_1C <int>`
 
 ------------
 
-```flags <bitfield>```
+`flags <bitfield>`
