@@ -97,12 +97,14 @@ The forces applied to this ribbon; check [effect forces](Forces-(Effects)) for m
 `texture <resourceID> -acceptComposite`
 
 The texture that is applied to this ribbon. This attribute is exclusive with `material`, you can't use both at the same time.
+All other options from [texture slots](Texture-Slot-(Effects)) are also supported.
 
 ***
 
 `material <resourceID>`
 
 The material that is applied to this ribbon. This attribute is exclusive with `texture`, you can't use both at the same time.
+All other options from [texture slots](Texture-Slot-(Effects)) are also supported.
 
 ***
 
