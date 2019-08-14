@@ -16,8 +16,8 @@ By default all components have the same probability of being chosen; optionally,
 ```
 particleSelect
     skin_particles_0
-	skin_particles_1 -prob 0.5  # this has 50% chance, the rest will have 25% each
-	skin_particles_2
+    skin_particles_1 -prob 0.5  # this has 50% chance, the rest will have 25% each
+    skin_particles_2
 end
 ```
 
@@ -26,8 +26,9 @@ It is also possible to select all particles by adding the `-all` flag.
 # Will use the 3 particles
 particleSelect -all
     skin_particles_0
-	skin_particles_1
-	skin_particles_2
+    skin_particles_1
+    skin_particles_2
+end
 ```
 
 ***
