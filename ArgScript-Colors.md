@@ -6,8 +6,7 @@ As you can see, colors are specified in parenthesis, with three values ranging f
 
 In the previous example, the red channel has the maximum value (1.0), the green channel has no color (0), and blue has an intermediate color. It would be equivalent to the color code #ff0080
 
-In many image editing programs, colors are specified in the [0, 255] range; in SMFX, you just need to divide by 255. In fact, you can even tell the compiler to do it:
-
-`color (176 / 255, 89 / 255, 230 / 255)`
+If you hover the mouse over a color value in the editor, a tooltip will appear showing that color. More interestingly, use `Ctrl+Click` over the value and a color picker will show, allowing you to easily edit the color:
+![](https://user-images.githubusercontent.com/8646916/62810429-3d097400-bafe-11e9-9f5c-cde410faa862.gif)
 
 Sometimes, it's possible to specify a fourth value in the colour, the *alpha* (opacity). A value of 1.0 is completely opaque, a value of 0.0 is completely transparent (so not visible).
