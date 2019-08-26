@@ -26,12 +26,12 @@ key modelMeshLOD0 editor_rigblocks~!ce_mouth_jaw_carnivore_02.rw4
 
 Creatures, cells and plants use a certain texture system known as `skinpaint`. Each part has to provide 3 different textures:
  - **Diffuse**: The diffuse map is just the raw color that gets applied to the model.
- - **SpecBump**: The alpha map is used to define *specularity*, that is, which areas of your model look brighter. The color of the texture is used to simulate bumpiness for the model.
- - **TintMask**: This texture is used to decide which regions of the model use the creature base/coat/detail paint. In order to understand this texture, you have to look at each color channel individually: red -> base, green -> coat, blue -> detail
+ - **SpecBump**: The alpha channel of this texture is used to define *specularity*, that is, which areas of your model look brighter. The color of the texture is used to simulate bumpiness for the model.
+ - **TintMask**: This texture is used to decide which regions of the model use the creature base/coat/detail paint. In order to understand this texture, you have to look at each color channel individually: `red -> base, green -> coat, blue -> detail`
 
-Part skin textures are usually placed in the `part_skin_textures~` folder. They use the `.dds` format, which you can export with Gimp or Photoshop (with a plugin). When you save the file, you must specify the extension to be `.rw4.dds` so SporeModder FX can convert it to Spore's format.
+Part skin textures are usually placed in the `part_skin_textures~` folder. They use the `DDS` format, which you can export with Gimp or Photoshop (with a plugin). When you save the file, you must specify the extension to be `.rw4.dds` so SporeModder FX can convert it to Spore's format.
 
-The texture dimensions are usually powers of 2; Spore uses *128x128* pixels for its parts. You can use higher resolutons, but keep in mind that when the creation is saved they all get baked into a single, fixed-size texture (512x512 by default) so the textures will get downscale; if your texture is very big, it will take a lot of space in the baked texture and make the other parts look blurry.
+The texture dimensions are usually powers of 2; Spore uses *128x128* pixels for its parts. You can use higher resolutons, but keep in mind that when the creation is saved they all get baked into a single, fixed-size texture (512x512 by default) so the textures will get downscaled; if your texture is very big, it will take a lot of space in the baked texture and will make the other parts look blurry.
 
 ```
 key skinpaintDiffuseTexture part_skin_textures~!ce_mouth_jaw_carnivore_02__diffuse.rw4
