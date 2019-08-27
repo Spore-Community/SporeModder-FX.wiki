@@ -19,15 +19,6 @@ Spore does have two special properties that are always used, no matter the file:
 * `key parent`: Here you can specify the name of another property file that will act as parent: that is, by default our file will use all the property values of that parent PROP list.
 * `string16 description`: A text description for the file; it's only informative and never used for anything, so don't worry if you don't want to use it.
 
-## SMFX Editor Tips
-
-SporeModder FX provides some useful tools when editing PROP files.
-
-* You can know information about the property by hovering its name in the SMFX editor:
-![](https://i.imgur.com/v4AraHZ.png)
-
-* When you start writing, a small popup will appear showing you all the recognized properties similar to what you are writing. If you click on one of these, it will autocomplete; in the most common properties, it will also complete the property type.
-
 
 ## Arrays
 
@@ -75,3 +66,15 @@ end
 
 * **transform**: Represents a transformation to an object. This property can only be used as an array. Each value is a combination of a position, scale and rotation, all optional. The rotation is in euler angles. For example, a value that does the three transforms: `-offset (0, 1, 0) -scale 2.3 -rotateXYZ (0, -90, 0)`
 
+
+## SMFX Editor Tips
+
+SporeModder FX provides some useful tools when editing PROP files.
+
+* You can know information about the property by hovering its name in the SMFX editor:
+![](https://i.imgur.com/v4AraHZ.png)
+
+* When you start writing, a small popup will appear showing you all the recognized properties similar to what you are writing. If you click on one of these, it will autocomplete; in the most common properties, it will also complete the property type.
+
+* If you hover the mouse over a color value, a tooltip will appear displaying that color. If you `Ctrl + Click` on the color value, a color picker will appear to easily edit the color:
+![](https://user-images.githubusercontent.com/8646916/62810429-3d097400-bafe-11e9-9f5c-cde410faa862.gif)
