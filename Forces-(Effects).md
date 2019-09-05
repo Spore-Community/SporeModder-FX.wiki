@@ -47,14 +47,14 @@ Multiple force statements with `-bomb` will not stack, they will replace the pre
 
 ***
 
-`-presetAttractor <float...> -killRange <float>`
+`-presetAttractor <float: range> <float...: strength> -killRange <float>`
 
-`-attractor <vector3> <float...> -killRange <float>`
+`-attractor <vector3> <float: range> <float...: strength> -killRange <float>`
 
 Attract particles around a point. `-presetAttractor` uses a default attraction point at the effect origin `(0, 0, 0)`, whereas in the other you specify the attraction point.
 
 The float values are the attraction strength; it's an **animatable** field, so different values can be used to change the attraction strength over the lifetime of the effect.
 
-Apparently, particles that are farther than the `-killRange` distance will not be attracted. If not specified, all particles are affected.
+Apparently, particles that are farther than the `range` distance will not be attracted. 
 
 Attractors aren't untested, we don't know if they work.
