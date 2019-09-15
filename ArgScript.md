@@ -64,7 +64,7 @@ float modelScale 2.3
 # This is a block with 2 commands inside, which do not use keywords
 transform modelEffectTransforms
     -offset (-2, 0, 2)
-	-offset (-3, 0, 3) -scale 0.5
+    -offset (-3, 0, 3) -scale 0.5
 end  # finish the block
 ```
 
