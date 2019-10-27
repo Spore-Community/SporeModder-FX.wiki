@@ -59,6 +59,7 @@
 * `CreatureCellWeaponSpikeTemplate`
 * `CreatureCellWeaponTemplate`
 * `CreatureAntennaTemplate`
+* `CreatureDetailTemplate`
 * `CreatureEarTemplate`
 * `CreatureFinTemplate`
 * `CreatureFootTemplate`
