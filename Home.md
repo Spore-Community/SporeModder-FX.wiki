@@ -1,1 +1,27 @@
-Welcome to the SporeModder-FX wiki!
+This wiki holds documentation about SporeModder FX and Spore modding in general.
+
+## General
+ - [ArgScript](ArgScript)
+
+## Properties
+ - [Property Lists (.prop)](https://github.com/emd4600/SporeModder-FX/wiki/Property-Lists-(.prop))
+ - [Creating Custom Part Rigblocks](https://github.com/emd4600/SporeModder-FX/wiki/Creating-Custom-Part-Rigblocks)
+ - [List of Editor Templates](https://github.com/emd4600/SporeModder-FX/wiki/List-of-Editor-Templates)
+ - [List of Part Capabilities](https://github.com/emd4600/SporeModder-FX/wiki/List-of-Part-Capabilities)
+ - [Palettes](https://github.com/emd4600/SporeModder-FX/wiki/Palettes)
+
+## Animations
+ - [How to: use Spore animations](https://github.com/emd4600/SporeModder-FX/wiki/How-to:-use-Spore-animations)
+
+## Effects
+ - [Effects Directory (.effdir)](Effects-Directory-(.effdir))
+ - [Effects Editor](https://github.com/emd4600/SporeModder-FX/wiki/Effects-Editor)
+
+## Shaders & Materials
+ - [Shaders & Materials](https://github.com/emd4600/SporeModder-FX/wiki/Shaders-and-Materials)
+ - [Materials and Compiled States (.smt_t and .rw4)](https://github.com/emd4600/SporeModder-FX/wiki/Materials-and-Compiled-States-(.smt_t-and-.rw4))
+ - [Standard Shaders (.shader, .shader.hlsl)](https://github.com/emd4600/SporeModder-FX/wiki/Standard-Shaders-(.shader,-.shader.hlsl))
+ - [Shader Builders (.shader_builder)](https://github.com/emd4600/SporeModder-FX/wiki/Shader-Builders-(.shader_builder))
+ - [Shader Data](https://github.com/emd4600/SporeModder-FX/wiki/Shader-Data)
+ - [Shader Fragments (.vertex_fragment, .pixel_fragment)](https://github.com/emd4600/SporeModder-FX/wiki/Shader-Fragments-(.vertex_fragment,-.pixel_fragment))
+ - [FXC, the shader compiler](https://github.com/emd4600/SporeModder-FX/wiki/FXC,-the-shader-compiler)
