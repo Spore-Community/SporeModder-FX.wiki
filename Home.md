@@ -2,6 +2,7 @@ This wiki holds documentation about SporeModder FX and Spore modding in general.
 
 ## Introduction & SporeModder FX
  - [The Project pane](https://github.com/emd4600/SporeModder-FX/wiki/SporeModderFX:-The-Project-pane)
+ - [The Editor pane](https://github.com/emd4600/SporeModder-FX/wiki/SporeModderFX:-The-Editor-pane)
 
 ## General
  - [ArgScript](ArgScript)
