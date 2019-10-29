@@ -10,6 +10,9 @@ This wiki holds documentation about SporeModder FX and Spore modding in general.
  - [List of Part Capabilities](https://github.com/emd4600/SporeModder-FX/wiki/List-of-Part-Capabilities)
  - [Palettes](https://github.com/emd4600/SporeModder-FX/wiki/Palettes)
 
+## Textures
+ - [How to: export DDS textures](https://github.com/emd4600/SporeModder-FX/wiki/How-to:-export-DDS-textures)
+
 ## Animations
  - [How to: use Spore animations](https://github.com/emd4600/SporeModder-FX/wiki/How-to:-use-Spore-animations)
 
