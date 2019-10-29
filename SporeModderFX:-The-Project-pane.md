@@ -2,6 +2,8 @@ The **Project Pane** is the left side of the program. It allows you to navigate 
 
 ![](https://i.imgur.com/Vbm4LEK.png)
 
+The right border can be dragged to make the panel wider or thinner. At the top right corner, the button ![](https://i.imgur.com/s2QA488.png) can be used to completely hide the panel.
+
 ## The Project view
 
 The panel is mostly occupied by the project view, which is a tree that is used to navigate all the files of the current project.
