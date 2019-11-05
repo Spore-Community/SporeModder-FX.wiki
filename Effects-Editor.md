@@ -16,4 +16,4 @@ Done! Now, whenever you save changes to the effects file in SMFX, the effect in 
 
 The Spore effect viewer reloads the effect automatically, but it has some limitations. For example, you can't test terraform brushes (because there is no planet) nor skinpaints (there is no creature). However, you can still use the `_effect_editor` effect outside the editor, as a normal effect: every time you use it it will reload.
 
-For exampe, if you cerate a skinpaint that uses that effect, when you click the skinpaint again the effect will reload and show the new saved changes.
+For exampe, if you create a skinpaint that uses that effect, when you click the skinpaint again the effect will reload and show the new saved changes.
