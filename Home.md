@@ -15,6 +15,7 @@ This wiki holds documentation about SporeModder FX and Spore modding in general.
  - [Palettes](https://github.com/emd4600/SporeModder-FX/wiki/Palettes)
 
 ## Blender Add-ons
+ - [Materials Guide](https://github.com/emd4600/SporeModder-FX/wiki/Blender-Addons:-materials)
  - [Errors and how to fix them](https://github.com/emd4600/SporeModder-FX/wiki/Blender-Addons:-errors-and-how-to-fix-them)
 
 ## Textures
