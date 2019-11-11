@@ -17,6 +17,7 @@ This wiki holds documentation about SporeModder FX and Spore modding in general.
 ## Blender Add-ons
  - [Materials Guide](https://github.com/emd4600/SporeModder-FX/wiki/Blender-Addons:-materials)
  - [Errors and how to fix them](https://github.com/emd4600/SporeModder-FX/wiki/Blender-Addons:-errors-and-how-to-fix-them)
+ - [List of Part Animations](https://github.com/emd4600/SporeModder-FX/wiki/List-of-Part-Animations)
 
 ## Textures
  - [How to: export DDS textures](https://github.com/emd4600/SporeModder-FX/wiki/How-to:-export-DDS-textures)
