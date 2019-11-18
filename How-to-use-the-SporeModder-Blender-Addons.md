@@ -59,7 +59,7 @@ If you scroll down the panel you will find the **RenderWare4 Material Config**, 
 
 The first property defines which type of material we are using. `SkinPaint Part` is for creature parts, but if we wanted to create a building part we would have to use a different type. The material types of materials are explained in more depth in this tutorial:
 
-We are now interested in the `Diffuse Texture` property, which is the texture that our part is going to use. Mind you, this only affects the part in the *Build Mode*; the textures used in *Paint Mode* and when saving the creature are defined in the `.prop.prop_t` files inside the mod ([more info here](https://github.com/emd4600/SporeModder-FX/wiki/Creating-Custom-Part-Rigblocks). Click on the folder button and find the `.dds` texture you created. Now export the part again:
+We are now interested in the `Diffuse Texture` property, which is the texture that our part is going to use. Mind you, this only affects the part in the *Build Mode*; the textures used in *Paint Mode* and when saving the creature are defined in the `.prop.prop_t` files inside the mod ([more info here])(https://github.com/emd4600/SporeModder-FX/wiki/Creating-Custom-Part-Rigblocks). Click on the folder button and find the `.dds` texture you created. Now export the part again:
 
 ![](https://i.imgur.com/tvGqAY0.png)
 
