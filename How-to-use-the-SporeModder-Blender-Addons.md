@@ -10,9 +10,11 @@ In order to be able to easily test our model, I have created a very simple part 
 1. Download the `SporeModder.Blender.2.8.Addons.zip` from the [latest release page](https://github.com/emd4600/SporeModder-Blender-Addons/releases/latest).
 2. Open Blender, and click the **Edit -> Preferences...** menu.
 3. In the dialog that appears, go to the **Add-ons** tab and click the **Install...** button.
+
 ![](https://i.imgur.com/Y3r7GXo.png)
 4. Find the `.zip` file you downloaded in the File Browser, select it and click on **Install Add-on from File...**
-5. The **Import-Export: SporeModder Add-ons** item will appear, enable it clicking on the square box:
+5. The **Import-Export: SporeModder Add-ons** item will appear, enable it byb clicking on the square box:
+
 ![](https://i.imgur.com/QxI9OeC.png)
 
 When you open Blender, you always start with an already existing model: the default cube. As the first part of the tutorial, we will try to export this simple cube.
