@@ -2,7 +2,9 @@ The [SporeModder Blender Addons](https://github.com/emd4600/SporeModder-Blender-
 
 In this tutorial, we'll go through the process of creating a fully animated part with Blender and the addons. Here we will only cover the process related with Blender; things like adding the page to the editor will not be explained: you can have info about [pages](https://github.com/emd4600/SporeModder-FX/wiki/Palettes) and [creature parts](https://github.com/emd4600/SporeModder-FX/wiki/Creating-Custom-Part-Rigblocks) in other wiki pages.
 
-In order to be able to easily test our model, I have created a very simple part mod example. This project only adds a new page in the *Mouths* category with a new mouth model. Notice how all files in the mod start with `CustomPartTutorial_`: that is a prefix to avoid those filenames collide with files in other mods. You should change that prefix to your mod name or initials, to ensure that the filenames stay unique. You can download the mod project here, you must unzip it and add it to the SporeModder FX `Projects` folder: https://mega.nz/#!fIVVGIDI!eAK8S9t7QcnkNLUmJN1VQjkxwAYoDneEo0MVDWpuvWg
+![](https://i.imgur.com/SpY2Oe6.gif)
+
+In order to be able to easily test our model, I have created a very simple part mod example. This project only adds a new page in the *Mouths* category with a new mouth model. Notice how all files in the mod start with `CustomPartTutorial_`: that is a prefix to avoid those filenames from colliding with files in other mods. You should change that prefix to your mod name or initials, to ensure that the filenames stay unique. You can download the mod project here, you must unzip it and add it to the SporeModder FX `Projects` folder: https://mega.nz/#!fIVVGIDI!eAK8S9t7QcnkNLUmJN1VQjkxwAYoDneEo0MVDWpuvWg
 
 ## Installing the Blender addons
 1. Download the `SporeModder.Blender.2.8.Addons.zip` from the [latest release page](https://github.com/emd4600/SporeModder-Blender-Addons/releases/latest).
