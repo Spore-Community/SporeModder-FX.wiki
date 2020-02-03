@@ -10,6 +10,7 @@ This wiki holds documentation about SporeModder FX and Spore modding in general.
 ## Properties
  - [Property Lists (.prop)](https://github.com/emd4600/SporeModder-FX/wiki/Property-Lists-(.prop))
  - [Creating Custom Part Rigblocks](https://github.com/emd4600/SporeModder-FX/wiki/Creating-Custom-Part-Rigblocks)
+ - [Saving with custom parts: editor keys](https://github.com/emd4600/SporeModder-FX/wiki/Saving-with-custom-parts:-editor-keys)
  - [List of Editor Templates](https://github.com/emd4600/SporeModder-FX/wiki/List-of-Editor-Templates)
  - [List of Part Capabilities](https://github.com/emd4600/SporeModder-FX/wiki/List-of-Part-Capabilities)
  - [Palettes](https://github.com/emd4600/SporeModder-FX/wiki/Palettes)
