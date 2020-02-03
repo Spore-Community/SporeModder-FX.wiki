@@ -6,6 +6,8 @@ Part rigblock files usually go in the `creature_parts~`, `building_parts~`, etc 
 
 Remember it's recommended you use a prefix (your mod name, for example) in your new file names so they don't collide with other mods.
 
+Once you have created your parts, check this tutorial to ensure they get saved: ["Saving with custom parts"](https://github.com/emd4600/SporeModder-FX/wiki/Saving-with-custom-parts:-editor-keys).
+
 ## Template
 
 The first thing to do is choose the part type. Is it a mouth, a grasper? A roof, a detail? You can choose by setting the `parent` property to one of the [available templates](List-of-Editor-Templates); that will make your file inherit all its properties. For example, if my part is a carinvore mouth, I will add:
