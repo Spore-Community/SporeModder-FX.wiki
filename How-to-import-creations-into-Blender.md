@@ -9,7 +9,7 @@ See an example with this cool render of the creature *Tau*, made by *Deoxys*:
 You will need to install:
  - [Blender 2.8](https://www.blender.org/)
  - The latest version of the [SporeModder Blender Addons](https://github.com/emd4600/SporeModder-Blender-Addons#features).
- - The [GmdlExport](https://mega.nz/#!eIsnBCgJ!YuTo7qNxU92BV_hG2tgmKOz3rEvjpkEodaPcFhslyCo) mod. To install it, you need the [Spore ModAPI Launcher Kit](http://davoonline.com/sporemodder/rob55rod/ModAPI/Public/index.html). The launcher kit requires the latest version of Spore: Galactic Adventures.
+ - The [GmdlExport](https://mega.nz/#!XdtSQSwI!F6EZI5TQhiEty824ZYcIhqlet6PUu6p52VPh3Uv-FVE) mod. To install it, you need the [Spore ModAPI Launcher Kit](http://davoonline.com/sporemodder/rob55rod/ModAPI/Public/index.html). The launcher kit requires the latest version of Spore: Galactic Adventures.
 
 If you already had the addons installed, you can ensure they are the latest version by going to the menu `Edit -> Preferences..`. In the `Add-ons` tab, look for the *SporeModder Blender Addons* and click on `Check now for sporemodder_addons update`. Then it will let you update if necessary:
 
