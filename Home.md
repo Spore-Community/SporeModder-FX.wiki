@@ -28,7 +28,7 @@ This wiki holds documentation about SporeModder FX and Spore modding in general.
  - [How to: use Spore animations](https://github.com/emd4600/SporeModder-FX/wiki/How-to:-use-Spore-animations)
 
 ## Effects
- - [Effects (.pfx](Effects-(.pfx))
+ - [Effects (.pfx)](Effects-(.pfx))
  - [Effects Directory (.effdir)](Effects-Directory-(.effdir))
  - [Effects Editor](https://github.com/emd4600/SporeModder-FX/wiki/Effects-Editor)
 
