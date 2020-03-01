@@ -8,7 +8,7 @@ It is important to remember that distinction: imagine you want to change the cre
 
 Materials are stored either inside `.rw4` models, or inside material packs in the `materials_compiled_states_link~` folder. Mods can define their own material packs with either new materials or replacements of existing ones; if you have the latest version of the ModAPI dlls, they will load automatically.
 
-Shaders are stored inside shader packs in the `materials_sahders~` folder. Mods can define their own shader packs with either new shaders or replacement of existing ones; if you have the latest version of the ModAPI dlls, they will load automatically.
+Shaders are stored inside shader packs in the `materials_shaders~` folder. Mods can define their own shader packs with either new shaders or replacement of existing ones; if you have the latest version of the ModAPI dlls, they will load automatically.
 
 It is important to notice, however, that some complex shaders require using `shader fragments`. Basically, they are pieces of shader code that Spore uses to generate multiple variations of a same shader. Unfortunately, only one mod at a time can use them, so if you want to make it compatible with other shader mods you will have to contact the other mod developer.
 
