@@ -20,6 +20,11 @@ end
 
 `0x044DDEA7` is the TLSA entry ID that must be used to call that animation. That is what is used in the *Bite 2* ability.
 
+`endMode` has three possible values:
+ - `0`: The animation doesn't repeat, it's played once.
+ - `1`: The animation loops indefinitely.
+ - `2`: ??
+
 ### Custom animations, custom TLSAs
 
 Foruntately for everyone, Spore accepts all `.tlsa` files, no matter where they are. If you want to create a mod that adds new animations, you must create a new `.tlsa.tlsa_t` file so you can reference that animation. And in order to make it compatible with other mods:
