@@ -7,8 +7,16 @@ A conversation file is made up of blocks. There are 4 types of blocks:
  - `unknown`: Unknown usage, related to missions.
 
 The text format in conversation files uses ArgScript. Conversation files are usually paired with a `.locale` file with the same name, in the `locale~` folder, that contains all the texts. Therefore, before reading this page, it's recommended you read:
- - ArgScript
- - Localization files
+ - [ArgScript](https://github.com/emd4600/SporeModder-FX/wiki/ArgScript)
+ - [Localization: how translations work in Spore](https://github.com/emd4600/SporeModder-FX/wiki/Localization:-how-translations-work-in-Spore)
+
+Conversation files constantly use `tableID!instanceID` pairs to reference texts in localization tables. In SporeModder FX, you can hover the mouse over those IDs: if you have that locale file in your project (or any of its source projects), the program will show you the text.
+
+![](https://i.imgur.com/mASKqkw.jpg)
+
+
+***
+
 
 ## Dialogs
 
