@@ -38,4 +38,5 @@ To add a translation for a particular language:
 3. Inside of that folder, add the `locale~` folder with the the texts translated for that particular language.
 
 Your mod structure would look something like this:
+
 ![](https://i.imgur.com/sG9jcYq.png)
