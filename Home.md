@@ -6,6 +6,7 @@ This wiki holds documentation about SporeModder FX and Spore modding in general.
 
 ## General
  - [ArgScript](ArgScript)
+ - [Localization: how translations work in Spore](https://github.com/emd4600/SporeModder-FX/wiki/Localization:-how-translations-work-in-Spore)
 
 ## Properties
  - [Property Lists (.prop)](https://github.com/emd4600/SporeModder-FX/wiki/Property-Lists-(.prop))
@@ -41,3 +42,6 @@ This wiki holds documentation about SporeModder FX and Spore modding in general.
  - [Shader Data](https://github.com/emd4600/SporeModder-FX/wiki/Shader-Data)
  - [Shader Fragments (.vertex_fragment, .pixel_fragment)](https://github.com/emd4600/SporeModder-FX/wiki/Shader-Fragments-(.vertex_fragment,-.pixel_fragment))
  - [FXC, the shader compiler](https://github.com/emd4600/SporeModder-FX/wiki/FXC,-the-shader-compiler)
+
+## Other Formats
+ - [Conversation Files (.cnv)](https://github.com/emd4600/SporeModder-FX/wiki/Conversation-Files-(.cnv))
