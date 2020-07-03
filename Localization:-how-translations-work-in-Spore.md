@@ -28,6 +28,8 @@ When editing a file that uses locales in SporeModder FX, you can hover the mouse
 
 ![](https://i.imgur.com/mASKqkw.jpg)
 
+In the base game, the packages that have the locale files are stored in `<SPORE folder>\Data\Locale\<lang-code>\`. In Galactic Adventures, they are stored in subpackages inside `Spore_EP1_Locale_01.package` and `Spore_EP1_Locale_02.package`.
+
 ## How to provide translations
 
 If you want your mod to provide translations for different languages, it's really simple. Instead of putting the `locale~` file directly in your mod, you have to put it in a subpackage, one for each language you want to support.
