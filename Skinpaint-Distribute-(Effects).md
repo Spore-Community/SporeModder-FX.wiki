@@ -12,7 +12,7 @@ The value expects the name of the `SPSkinpaintParticle` component that will be d
 
 Alternatively to `particle`, you can choose randomly from a list of skinpaint particles by using the `particleSelect` block (it's a block, so it has attributes inside and it finishes with the `end` keyword). Just add the names of the components, one on each line.
 
-By default all components have the same probability of being chosen; optionally, you can specify a `-prob` option (with a value between *0.0* and *1.0*) to the component names so that they have a different probability.
+By default all components have the same probability of being chosen; optionally, you can specify a `-prob` option (with a value between *0.0* and *1.0*) to the component names so that they have a different probability. The sum of all probabilities must be 1 (100%).
 ```
 particleSelect
     skin_particles_0
@@ -21,7 +21,7 @@ particleSelect
 end
 ```
 
-It is also possible to select all particles by adding the `-all` flag.
+It's also possible to select all particles by adding the `-all` flag. Each option can have a `-prob` option too, independent from each other.
 ```
 # Will use the 3 particles
 particleSelect -all
