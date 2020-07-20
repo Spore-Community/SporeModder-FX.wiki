@@ -2,6 +2,8 @@ Effects are one of the most interesting features in SporeModder FX. In some game
 
 Effects are created in `.pfx` files. When you create a mod, you add your custom effects in an [effect directory ( `.effidr`)](Effects-Directory-(.effdir)) file. When you are creating a new effect, SporeModder FX provides you with an [Effect Editor](Effects-Editor) which you can use to test your changes in real time.
 
+The best way to learn is to look at existing effects. Here you have a project with all the effects in Spore: https://mega.nz/file/zQ011ZoQ#pmNVuZ2vVSe7qf7VrMeYtZsWQsnGQL6_3mskTvUiNZA
+
 ## The `.pfx` file
 
 Effects are organized in components: particles, decals, models,... are example of components. There is one special component, the [`effect`](Effect-Component-(Effects)), which is a collection of components. When you want to use an effect in Spore, you are playing the `effect` component, which in turn plays all its components, etc
