@@ -22,24 +22,36 @@ Conversation files constantly use `tableID!instanceID` pairs to reference texts 
 
 Conversations are mostly made up of `dialog` blocks. Each block as a unique identifier; for some of them, this identifier is used by Spore to find important dialogs (for example, the dialog used to assign a mission always has a specific name); other dialogs can have any name as its used only to identify it within the conversation. Dialogs have a text and possible responses that the player can pick, each one triggering a different action.
 
-The most important attribute is the text that will be shown. This is the text that the empire you are talking to says. You can specify more than one text, only one will be picked (we don't really know how, seems related to the `flags1` and `flags2` options):
+The most important attribute is the text that will be shown. This is the text that the empire you are talking to says. You can add more than one text with conditions on each one (e.g. require this archetype); of all the ones that meet the conditions, one will be picked randomly
 
-```text <tableID!instanceID> -emotion <string> -flags1 <ints...> -flags2 <ints...>```
+```text <tableID!instanceID> -emotion <string> -require <names...> -exclude <names...>```
 A text is always composed of a `tableID` and an `instanceID`, which are used for localization. The `tableID` is the ID of the `.locale` file located in the `locale~` folder. The `instanceID` is the ID of the specific text that will be used within that localization file. 
 
 Optionally, uou can speficy an emotion, which will make the empire's creature play an animation when the dialog happens. Below on this page you have a list of possible emotions.
 
-`flags1` and `flags2` are also optional, on each one you can specify one or multiple integers, from 0 to 153, that enable different "flags". Its usage is unknown.
+`require` and `exclude` are also optional. On each you can specify a list of names from the *"Available conditions"* list at the end of this page. When this dialog shows to the user, a text will only be considered if all the conditions in `require` are met, and all of the conditions in `exclude` are NOT met. For example:
+```
+text test_conversation!0x00000001 -require Shaman -exclude AtWar
+```
+This text will only be considered if the other empire is of the *Shaman* archetype, and is not at war with you.
 
 ### Responses
 
 For each dialog, you can specify multiple possible responses that the player can choose. Each response specifies one (or more) texts that is shown to the player, following the same rules as the texts in the dialogs. Additionally, responses must also specify an `action`: something that happens when the player chooses that response. There are many possible actions: showing another dialog, attempting peace, closing the communication,.... There is a list of all known actions below on this page. It follows the format `action <id> (<key>)`, where the key is optional and only used in certain actions.
 
+Similar to text, responses can also have `require` and `exclude` commands that decide when a response will be shown.
+```
+response
+	action kCnvCommEvent~ mission_tutorial_colonize_batch2!mission_assign2.cnv
+	text mission_tutorial_colonize_batch2!0x00000007
+	require AttitudeFurious
+	exclude SourceCivReligious MasterBadgeLevel3
+end
+```
+
+Additionally, responses also have `enableRequire` and `enableExclude`, which can be used to show the button, but disabled ("grayed out", it cannot be clicked). By default all buttons are always enabled, but if these conditions are set it will only be enabled if it meets them.
+
 Responses can also have other attributes, but their use is unknown:
- - `flags1 <ints...>`
- - `flags2 <ints...>`
- - `flags3 <ints...>`
- - `flags4 <ints...>`
  - `ints1 <ints...>`
  - `ints2 <ints...>`
  - `ints3 <ints...>`
@@ -47,12 +59,12 @@ Responses can also have other attributes, but their use is unknown:
 
 
 ### Other Attributes
-
+Dialogs can have these other attributes:
  - ```action <id> (<key>)``` can be used on dialogs, although we don't know yet when that action is triggered.
- - ```value1 <bool>```
- - ```value2 <bool>```
+ - ```showAccept <bool>```: shows an accept button if true
+ - ```showDecline <bool>```: shows a decline button if true
  - ```value3 <bool>```
- - ```value4 <bool>```
+ - ```showStatic <bool>```: if true, a TV static effect will be shown instead of the empire creature
  - ```value5 <bool>```
 
 ### Examples
