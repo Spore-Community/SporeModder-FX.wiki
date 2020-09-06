@@ -29,7 +29,7 @@ A text is always composed of a `tableID` and an `instanceID`, which are used for
 
 Optionally, uou can speficy an emotion, which will make the empire's creature play an animation when the dialog happens. Below on this page you have a list of possible emotions.
 
-`require` and `exclude` are also optional. On each you can specify a list of names from the *"Available conditions"* list at the end of this page. When this dialog shows to the user, a text will only be considered if all the conditions in `require` are met, and all of the conditions in `exclude` are NOT met. For example:
+`require` and `exclude` are also optional. On each you can specify a list of names from the *"List of conditions"* list at the end of this page. When this dialog shows to the user, a text will only be considered if all the conditions in `require` are met, and all of the conditions in `exclude` are NOT met. For example:
 ```
 text test_conversation!0x00000001 -require Shaman -exclude AtWar
 ```
@@ -241,6 +241,166 @@ Here are all the possible emotions you can set to your texts using `-emotion <st
  - `Urgent`
  - `Angry`
  - `Happy`
+
+
+## List of conditions
+
+```
+MySpecies
+Homeworld
+Colony
+CollectibleSpice  # ???
+Alliance
+AtWar
+UFODamaged #For repair button?
+UnderAttack
+Militaristic
+Cultural  # NPC empire archetype
+Diplomatic
+Eplorative
+Sporty
+Trade
+GrobGoal
+Warrior
+Trader
+Scientist
+Shaman
+Bard
+Zealot
+Diplomat
+Ecologist
+Grob
+SourceEmpireWarrior  # Might be mission target?
+SourceEmpireTrader
+SourceEmpireScientist
+SourceEmpireShaman
+SourceEmpireBard
+SourceEmpireZealot
+SourceEmpireDiplomat
+SourceEmpireEcologist
+SourceEmpireGrob
+SourceEmpireMySpecies
+PlayerSaveEmpire
+GrobShock  # After grox attack check?
+OpenToTrades  # For trade button?
+LargeGiftMoneyAvailable
+MediumGiftMoneyAvailable
+SmallGiftMoneyAvailable
+Stingy  # Unused/Hidden empire traits?
+Generous
+AccidentProne
+FirstContact  # Used to serve "introduction" dialogue, which shares .cnv dialogue with standard "greetings" message
+StarClueBetween  # Mission clues
+StarClueDistance
+StarClueDistanceRange
+PlanetClueOrbitOrder
+PlanetClueType
+HasMissionConversation  # "Sorry, we don't have anymore missions?"
+HasAssignedMission  # "Go do mission we've already gave you, you must do XYZ"
+CanAffordMission  # ????
+CanAffordMissionTool  # Maybe intended to prevent player from receiving mission above player abilities?
+ArchetypeMissionAvailable  # If mission archetype is possible to be received, possibly checking empire size?
+HasActiveArchetypeMission
+EnoughCargoSpaceForItemsOnAccept  # Possibly inteded to be used with Fetch type missions?
+EnoughCargoForRewards
+Step1
+Step2
+Step3
+Step4
+Step5
+AttitudeFurious  # Face relationship Red
+AttitudeAnnoyed  # Orange face
+AttitudeCautious  # Yellow? face
+AttitudePleased  # Blue? face
+AttitudeFriendly  # Green? face
+AttitudeAnnoyedOrBetter  # Orange-Green face
+AttitudeCautiousOrBetter  # Yellow-Green face
+AttitudePleasedOrBetter  # Blue-Green face
+AttitudeAnnoyedOrWorse  # Red-Orange face
+AttitudeCautiousOrWorse #Red-Yellow face
+AttitudePleasedOrWorse #Red-Blue face
+NotEnoughMoneyLargeGift
+NotEnoughMoneyMediumGift
+NotEnoughMoneySmallGift
+AtLeast3200Money  # CIV
+AtLeast2400Money
+AtLeast1600Money
+AtLeast8000Money
+AtLeast4000Money
+PlayerCivMilitary
+PlayerCivReligious
+PlayerCivEconomic
+SourceCivMilitary
+SourceCivReligious
+SourceCivEconomic
+SourceCiv0to3Cities  # Civilization city ownership
+SourceCiv4to6Cities
+SourceCiv7to9Cities
+SourceCivMoreThan1City
+SourceCivMoreThan9Cities
+SourceCivCapturedPlayerCity
+SourceCivCapturedNPCCity
+SourceCivLostCityToPlayer
+SourceCivSentGiftToPlayer
+SourceCivReceivedGiftFromPlayer
+SourceCivTradedWithPlayer
+SourceCivAttackedPlayerMilitary
+SourceCivWasAttackedByPlayerMilitary
+AttackCity1
+AttackCity2
+AttackCity3
+AttackCity4
+AttackCity5
+AttackCity6
+AttackCity7
+AttackCity8
+AttackCity9
+AttackCity10
+AttackCityMoney
+HasPosse  # Allied ships
+CanHavePosse
+HasTradeRoute
+TradeCaptureComplete
+PurchaseOfferMoneyAvailable1
+PurchaseOfferMoneyAvailable2
+PurchaseOfferMoneyAvailable3
+PurchaseOfferMoneyAvailable4
+PurchaseOfferMoneyAvailable5
+PeaceOfferMoneyAvailable1
+PeaceOfferMoneyAvailable2
+PeaceOfferMoneyAvailable3
+PeaceOfferMoneyAvailable4
+PeaceOfferMoneyAvailable5
+TributeMoneyAvailable
+HasTalkedToAliens
+MasterBadgeLevel0
+MasterBadgeLevel1
+MasterBadgeLevel2
+MasterBadgeLevel3
+MasterBadgeLevel4
+MasterBadgeLevel5
+MasterBadgeLevel6
+MasterBadgeLevel7
+MasterBadgeLevel8
+MasterBadgeLevel9
+MasterBadgeLevel10
+EnteredGalacticCore
+GrobEncounter
+AttackEmpire1
+AttackEmpire2
+AttackEmpire3
+AttackEmpire4
+AttackMoneyAvailable
+HasMissionTools
+HasColonyOnTargetPlanet
+AcceptsGifts
+LargeEmpire
+MediumEmpire
+SmallEmpire
+TeachingExploreMissionAvailable  # Homeworld tutorial missions
+TeachingExpandMissionAvailable
+TeachingInteractMissionAvailable
+```
 
 
 ## List of actions
