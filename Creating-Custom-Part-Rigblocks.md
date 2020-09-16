@@ -1,4 +1,4 @@
-This is a small guide to show you how to create a part definition (Rigblock) for your custom parts. This tutorial assumes you already have a `RW4` model for the part; if you don't, go check the [Blender add-ons tutorial](https://sporemodder.wordpress.com/2017/07/18/tutorial-how-to-use-the-sporemodder-blender-add-ons/).
+This is a small guide to show you how to create a part definition (Rigblock) for your custom parts. This tutorial assumes you already have a `RW4` model for the part; if you don't, go check the [Blender add-ons tutorial](https://github.com/emd4600/SporeModder-FX/wiki/How-to-use-the-SporeModder-Blender-Addons).
 
 Rigblock files define the properties for the part, such as the model and textures they use, the name, abilities, cost, etc; they are [Property Lists (`.prop`)](https://github.com/Emd4600/SporeModder-FX/wiki/Property-Lists-(.prop)), this page assumes you already have some familiarity with that format.
 
