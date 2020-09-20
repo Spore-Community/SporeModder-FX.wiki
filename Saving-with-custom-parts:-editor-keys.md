@@ -44,7 +44,7 @@ skinpaints_EditorKeys~
 ta_EditorKeys~ 
 ca_EditorKeys~ 
 sa_EditorKeys~ 
-cap_EditorKeys~
+cap_EditorKeys_1~
 be_EditorKeys_entertainment~ 
 be_EditorKeys_factory~ 
 be_EditorKeys_house~ 
