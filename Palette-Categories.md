@@ -1,0 +1,1 @@
+Categories are collections of pages.
