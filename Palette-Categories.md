@@ -38,7 +38,7 @@ The files that determine the icon animations for specific categories are stored 
 * vehicle_paint_palette_category~
 
 # paletteCategoryIconList : How It All Animates
-After opening up the category folder of your choice, there are .prop_t files that determine how icons animate for each type of tab available. Fortunately, they all seem to follow the format very well. Inside these .prop_t files, there is a key named "paletteCategoryIconList", this is what determines the animation of the category icons.
+After opening up the category folder of your choice, there are .prop_t files that determine how icons animate for each type of tab available. Fortunately, they all seem to follow the same format as each other. Inside these .prop_t files, there is a key named "paletteCategoryIconList", this is what determines the animation of the category icons.
 
 Here's an example of how this list labels the icons : 
 
