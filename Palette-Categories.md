@@ -46,9 +46,9 @@ Here's an example of how this list labels the icons :
 
 "editors_xxx~" is the name of the folder where the icon, "Image.png", is found.
 
-Take that into account when dealing with things such as vehicle editors or adventure editors, which may either use multiple or reuse "editors_xxx~" folders. Also note that most of the images will be named as hashes, so copy the hashed name and use it to search up the image to get a better understanding of what it looks like.
+Take that into account when dealing with things such as vehicle editors or adventure editors, which may either use multiple or reuse "editors_xxx~" folders. Also note that most of the images will be named as hashes, so copy the hashed name and use it to search up the image to get a better understanding of what it looks like. Not all the images in the IconList are available, search up all the hashed names in the appropriate editors_ folder to see what the game actually uses.
 
-Since the formats are the same for every .prop_t file, just take into account which line number is for which function : 
+Since the formats are the same for every .prop_t file, just take into account which line number is for which function. **Please pay close attention to the image names for the following lines, certain palette categories may reuse the same kind of image for the lines mentioned here.**: 
 * Line 3 : Unselected
 * Line 5 : Unselected, Cursor is hovering over it
 * Line 6 : Unselected, Clicked on
