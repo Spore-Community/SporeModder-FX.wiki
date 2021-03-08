@@ -8,6 +8,9 @@ Here you have an example of an animation exported for Spore: a fortnite dance. I
 
 To be able to use the animations you export, you must add a `tlsa` file in your mod and add entries for your animations. See this tutorial: [how to use Spore animations](https://github.com/emd4600/SporeModder-FX/wiki/How-to:-use-Spore-animations)
 
+Once you have configurated the animation in Blender, you can export it by clicking on the menu `File > Export > Spore Animation (.anim_t)`: 
+![](https://i.imgur.com/wrMsqMm.png)
+
 ## Introduction: basic concepts
 
 * Spore uses meters as its units. A creature is roughly 1 or 2 meters tall. When you create an animation, you must keep this in mind and try to scale the armature in Blender so that it's a similar height (for reference, the default cube is 2 meters tall).
