@@ -31,7 +31,7 @@ A file browser will appear to let you choose where you want to save the file. Wh
 
 Aaaand that's actually it. There you have your `.rw4` file. Quite easy, right?
 
-So now let's try it in our test mod. We just have to replace the file `editor_rigblocks~\PartTutorial_ce_mouths_test.rw4` with the file we just exported. You should also replace the file `part_models_1~\PartTutorial_ce_mouths_test.rw4`, which is the one used when you save the creature.
+So now let's try it in our test mod. We just have to replace the file `editor_rigblocks~\PartTutorial_ce_mouths_test.rw4` with the file we just exported. You should also replace the file `part_models_lod1~\PartTutorial_ce_mouths_test.rw4`, which is the one used when you save the creature.
 
 Now pack the mod with SporeModderFX and open the game. In the mouths category there should be a new page with our custom part.
 
