@@ -23,7 +23,7 @@ end
 `endMode` has three possible values:
  - `0`: The animation doesn't repeat, it's played once.
  - `1`: The animation loops indefinitely.
- - `2`: ??
+ - `2`: The animation plays and then holds on the final frame indefinitely, useful for Death animations.
 
 ### Custom animations, custom TLSAs
 
