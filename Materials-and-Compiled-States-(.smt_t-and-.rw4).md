@@ -30,7 +30,7 @@ Compiled states are defined with the `compiledState` block, they take a name as 
 ***
 
 <pre>shaderID <i>id</i></pre>
-Sets the shader that wil be used to render this material. This is the ID of either an [Standard Shader](https://github.com/Emd4600/SporeModder-FX/wiki/Standard-Shaders-(.shader,-.shader.hlsl)) or a [Shader Builder](https://github.com/Emd4600/SporeModder-FX/wiki/Shader-Builders-(.shader_builder)).
+Sets the shader that wil be used to render this material. This is the ID of either a [Standard Shader](https://github.com/Emd4600/SporeModder-FX/wiki/Standard-Shaders-(.shader,-.shader.hlsl)) or a [Shader Builder](https://github.com/Emd4600/SporeModder-FX/wiki/Shader-Builders-(.shader_builder)).
 
 ***
 
@@ -76,7 +76,7 @@ You can use this instruction multiple times to define more than one data.
 
 <pre>renderState <i>name</i> <i>value</i></pre>
 
-You must specify the name, which is any in the [D3DRENDERSTATETYPE](https://docs.microsoft.com/es-es/windows/desktop/direct3d9/d3drenderstatetype) enumeration. The type of value expected depends on the specific render state.
+You must specify the name, which is any in the [D3DRENDERSTATETYPE](https://docs.microsoft.com/en-us/windows/desktop/direct3d9/d3drenderstatetype) enumeration. The type of value expected depends on the specific render state.
 
 Rende states can be grouped inside a `statesGroup` block, which takes an integer as parameter. For example:
 ```
