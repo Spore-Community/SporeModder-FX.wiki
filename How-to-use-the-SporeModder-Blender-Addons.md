@@ -12,6 +12,7 @@ In order to be able to easily test our model, I have created a very simple part 
 3. In the dialog that appears, go to the **Add-ons** tab and click the **Install...** button.
 
 ![](https://i.imgur.com/Y3r7GXo.png)
+
 4. Find the `.zip` file you downloaded in the File Browser, select it and click on **Install Add-on from File...**
 5. The **Import-Export: SporeModder Add-ons** item will appear, enable it byb clicking on the square box:
 
