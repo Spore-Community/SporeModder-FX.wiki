@@ -19,7 +19,7 @@ end
 
 ## Options
 
-`-diffuse <enum|colorRGB>`
+`-diffuse <enum|colorRGB>` or `-rgb <enum|colorRGB>`
 
 Defines what channel is used as the diffuse color. It can be one of the following colors:
  - `color1`: Creation base color.
