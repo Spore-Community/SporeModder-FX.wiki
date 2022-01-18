@@ -61,3 +61,7 @@ inventory->AddItem(tool.get());
 ```
 
 This is a more advanced topic, however, so if you are a beginner you don't need to worry about it for now; just know that it exists. In fact, if you are interested in the SDK, we still recommend you follow these tutorials and have a good understanding of basic Spore modding first.
+
+## Next tutorial
+
+This tutorial was just a first contact with Spore modding, so that you know what you can expect. In the next tutorial, we will actually use SporeModder FX to create a real mod. [Check it out and keep learning!](https://github.com/emd4600/SporeModder-FX/wiki/Tutorial:-Creating-your-first-mod)
