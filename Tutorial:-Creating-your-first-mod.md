@@ -1,4 +1,4 @@
-In this tutorial, we will create a very simple mod that changes the laser tool in the Space stage. We will assume you have read the "[Introduction to Spore modding](https://github.com/emd4600/SporeModder-FX/wiki/Introduction-to-Spore-modding)" tutorial, and that you have already downloaded [SporeModder FX](https://emd4600.github.io/SporeModder-FX/).
+In this tutorial, we will create a very simple mod that changes the proton missile tool in the Space stage. We will assume you have read the "[Introduction to Spore modding](https://github.com/emd4600/SporeModder-FX/wiki/Introduction-to-Spore-modding)" tutorial, and that you have already downloaded [SporeModder FX](https://emd4600.github.io/SporeModder-FX/).
 
 ## Unpacking Spore files
 
@@ -42,22 +42,37 @@ You will also notice that there are many files with a double extension, like `.p
 
 ## Modifying our file
 
-At the beginning of the tutorial, we said our mod will modify the "Mini laser" tool that you get at the start of Space stage. In order to do that, we have to modify the file that defines the settings of that tool: `spacetools~!laserlevel1.prop` (remember, that means file `laserlevel1.prop.prop_t` (because it is converted) inside folder `spacetools~`). 
+At the beginning of the tutorial, we said our mod will modify the "Minor Proton Missile" tool that you get at the start of Space stage. In order to do that, we have to modify the file that defines the settings of that tool: `spacetools~!protonmissilelevel1.prop` (remember, that means file `protonmissilelevel1.prop.prop_t` (because it is converted) inside folder `spacetools~`). 
 
 The same file can be modified by multiple mods, but Spore only sees one of them. Let me repeat: it doesn't matter how many times a file exists, when Spore wants to access a specific file (identified by its *resource key*, as we discussed earlier), it gets only one file (or none if it doesn't exist). So if multiple mods modify the same file, only one of them will actually be used: in that case, we say the mods are incompatible. This is important to understand: your mod should only contain the files that are strictly necessary for it to work, because if you add files that you don't need, you might end up making other mods not work. You can check the `Show only modded files` in the *Project view* to see all the files your project has.
 
 Anyway, let's create our mod:
-1. Go to the folder `spacetools~` and select the file `laserlevel1.prop.prop_t`.
+1. Go to the folder `spacetools~` and select the file `protonmissilelevel1.prop.prop_t`.
 2. Click the `Modify` button. This will add the file into our mod and allow us to edit it.
 
 The file you are seeing is a [Property List](https://github.com/emd4600/SporeModder-FX/wiki/Property-Lists-(.prop)). It is essentially a configuration file, a list of properties and their values. Each line represents a property, and has three parts: the type of the property, the name (which is also an ID) and the value. So for example:
 ```
-float spaceToolDamageArea 0.5
+float spaceToolDamageArea 8
 ```
-This is saying *"set the value of `spaceToolDamageArea`, which is a `float` property, to 0.5"*. 
+This is saying *"set the value of `spaceToolDamageArea`, which is a `float` property, to 8"*. 
 
-We want to make our laser do a lot of damage. To do that, let's find the property `spaceToolMaxDamage` and set it to a very high value. Do the same for `spaceToolMinDamage`. 
+We want the missiles to do a lot of damage. To do that, let's find the property `spaceToolMaxDamage` and set it to a very high value. Do the same for `spaceToolMinDamage`. 
 
-![](https://i.imgur.com/vsBT9s3.png)
+![](https://i.imgur.com/LEVkuMy.png)
 
+## Packing the mod
+
+That's it, that was all we had to modify to make our little mod. Now, all it remains is packing and testing it. Before that, though, we must change something in the mod settings:
+1. Click in the `Project Settings` button. 
+2. Find the "Embedded package signature" option.
+3. Set it to `GA Patch 5.1`
+4. Click `Apply`.
+
+![](https://i.imgur.com/78DN15Q.png)
+
+This is necessary to give our modified files more priority than those in Spore. Now, let's pack the mod:
+1. Click on the `File -> Pack mod` menu.
+2. That's it! SporeModder FX generated a `.package` file and installed the mod. The generated package file (which you will need if you want to share the mod) is in the `DataEP1` folder, wherever you installed Spore.
+
+Aaaand that's it. We have created our first mod. If you open Spore and create a new Space game, you will be able to instantly annihilate any enemies.
 
