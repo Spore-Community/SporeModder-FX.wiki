@@ -70,7 +70,7 @@ That's it, that was all we had to modify to make our little mod. Now, all it rem
 
 ![](https://i.imgur.com/78DN15Q.png)
 
-This is necessary to give our modified files more priority than those in Spore. Now, let's pack the mod:
+This gives our modified files more priority than those in Spore. It's not necessary to do it on every mod, but in this case the tool change will not work without it. Now, let's pack the mod:
 1. Click on the `File -> Pack mod` menu.
 2. That's it! SporeModder FX generated a `.package` file and installed the mod. The generated package file (which you will need if you want to share the mod) is in the `DataEP1` folder, wherever you installed Spore.
 
@@ -97,3 +97,7 @@ If you want to publish your mod and share it to other people, there is an extra 
 7. Rename the zipped file, changing its extension to `.sporemod`. This is the file other players will download, so choose any name you want, as long as it has `.sporemod` extension.
 
 The `ModInfo.xml` allows you to pack multiple packages (and `.dll`s, if your mod has code) into a single mod, as well as provide installation options, etc. You have more information [here](http://davoonline.com/sporemodder/rob55rod/ModAPI/Public/xmlModIdentity_v1_0_1_1.html).
+
+## How do I continue myself?
+
+In this tutorial, we only barely scracthed the surface of how modding works. The best way to learn is to experiment yourself, and to investigate how other mods and Spore work. With SporeModder FX, you can unpack the contents of other mods clicking on the menu `File -> Unpack mod` (if the mod is a `.sporemod` file, rename it to be a `.zip` and unzip it to get its packages).
