@@ -25,7 +25,7 @@ Spore is a very vast game, and therefore Spore mods can cover a great variety of
 
 * **Effects**: Visual effects, such as particles or skinpaints (how creature skins are painted).
 
-
+![](https://i.imgur.com/RSLADcd.png)
 
 * **Animations**: Every movement creatures do. The picture is a Fortnite dance that has been modded into Spore.
 
