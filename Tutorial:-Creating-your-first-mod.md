@@ -76,3 +76,17 @@ This is necessary to give our modified files more priority than those in Spore. 
 
 Aaaand that's it. We have created our first mod. If you open Spore and create a new Space game, you will be able to instantly annihilate any enemies.
 
+## Publishing your mod
+
+If you want to publish your mod and share it to other people, there is an extra step we need to do. Nowadays, mods aren't released in their bare `.package` format, but inside a file called `.sporemod`. Here's how to create one:
+1. Outside SporeModder FX (for example, in a folder where you save your mods), create a new text file and call it `ModInfo.xml`.
+2. Open the file with a text editor, such as Notepad.
+3. Copy the following contents:
+```
+<mod displayName="My Mod" unique="MyMod" description="This is the description of our brand new mod." installerSystemVersion="1.0.1.0" hasCustomInstaller="true" dllsBuild="2.5.20">
+    <prerequisite game="GalacticAdventures">MyModFile.package</prerequisite>
+</mod>
+```
+4. There are several fields you need to change. In `displayName`, 
+
+You can get more info on the format used for the mod info [here](http://davoonline.com/sporemodder/rob55rod/ModAPI/Public/xmlModIdentity_v1_0_1_1.html).
