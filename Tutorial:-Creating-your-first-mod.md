@@ -87,6 +87,13 @@ If you want to publish your mod and share it to other people, there is an extra 
     <prerequisite game="GalacticAdventures">MyModFile.package</prerequisite>
 </mod>
 ```
-4. There are several fields you need to change. In `displayName`, 
+4. There are several fields you need to change:
+  * `displayName`: The name of your mod, which players will see.
+  * `unique`: A unique identifier for your mod, to differentiate it from other mods. This has to be unique, so for example you can prefix it with your nickname.
+  * `description`: A short description of what your mod does.
+  * Finally, change `MyModFile.package` with the name of your `.package` file. If you create a mod with more than one package, you can add more copies of that line.
+5. Move the `.package` file that SporeModder FX generated into the same folder as `ModInfo.xml`. 
+6. Zip the two files (the `.package` and `ModInfo.xml`) into a `.zip` file, for example using [7-Zip](https://www.7-zip.org/).
+7. Rename the zipped file, changing its extension to `.sporemod`. This is the file other players will download, so choose any name you want, as long as it has `.sporemod` extension.
 
-You can get more info on the format used for the mod info [here](http://davoonline.com/sporemodder/rob55rod/ModAPI/Public/xmlModIdentity_v1_0_1_1.html).
+The `ModInfo.xml` allows you to pack multiple packages (and `.dll`s, if your mod has code) into a single mod, as well as provide installation options, etc. You have more information [here](http://davoonline.com/sporemodder/rob55rod/ModAPI/Public/xmlModIdentity_v1_0_1_1.html).
