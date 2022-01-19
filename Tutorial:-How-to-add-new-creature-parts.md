@@ -13,6 +13,9 @@ You will also need textures to bring color to your parts. We won't teach you how
 
 If you just want to follow the tutorial and don't want to worry about models and textures for now, we give you the models and textures of the example part we will be using in the tutorial. It's a Willosaur mouth, which you can download here: 
 
+This is the result of this tutorial:
+![](https://i.imgur.com/SpY2Oe6.gif)
+
 Let's get started! Create a new project, like we have done in previous tutorials.
 
 ## Creating a new page
