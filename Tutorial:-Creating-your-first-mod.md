@@ -93,7 +93,10 @@ If you want to publish your mod and share it to other people, there is an extra 
   * `description`: A short description of what your mod does.
   * Finally, change `MyModFile.package` with the name of your `.package` file. If you create a mod with more than one package, you can add more copies of that line.
 5. Move the `.package` file that SporeModder FX generated into the same folder as `ModInfo.xml`. 
-6. Zip the two files (the `.package` and `ModInfo.xml`) into a `.zip` file, for example using [7-Zip](https://www.7-zip.org/).
+6. Select the two files (the `.package` and `ModInfo.xml`) and zip them together into a `.zip` file, for example using [7-Zip](https://www.7-zip.org/). Mind you, you have to zip the files directly, not a folder:
+
+![](https://i.imgur.com/miTw5Sq.png)
+
 7. Rename the zipped file, changing its extension to `.sporemod`. This is the file other players will download, so choose any name you want, as long as it has `.sporemod` extension.
 
 The `ModInfo.xml` allows you to pack multiple packages (and `.dll`s, if your mod has code) into a single mod, as well as provide installation options, etc. You have more information [here](http://davoonline.com/sporemodder/rob55rod/ModAPI/Public/xmlModIdentity_v1_0_1_1.html).
