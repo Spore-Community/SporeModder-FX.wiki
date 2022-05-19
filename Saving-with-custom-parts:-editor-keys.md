@@ -29,7 +29,7 @@ This list contains the names of all the folders related with editor keys. Some n
  - `c2c` means cell to creature
  - `lvl0vl` is the starting cell editor
  - `cl` is the advanced cell editor, the one with more parts
- - `cap``  is the Captain Editor
+ - `cap`  is the Captain Editor
  - `sa`: Space Accessories, `ta`: Tribal Accessories, etc
  - `ce`: Creature Editor, `be`: Building Editor, etc
 
