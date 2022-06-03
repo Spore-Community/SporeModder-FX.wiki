@@ -13,7 +13,7 @@ For example, the property `editorDefaultBrainLevel` is of type `int32`. If we wa
 int32 editorDefaultBrainLevel 3
 ```
 
-A property does not have any meaning by itself, it all depends on how Spore uses it. This means that if, for example, you use a proeprty from space tools in your creature part, the property will do nothing. This also means that Spore expects a certain property to be from a certain type. If you use a float in a property that was meant to be an int, it will not behave correctly.
+A property does not have any meaning by itself, it all depends on how Spore uses it. This means that if, for example, you use a property from space tools in your creature part, the property will do nothing. This also means that Spore expects a certain property to be from a certain type. If you use a float in a property that was meant to be an int, it will not behave correctly.
 
 Spore does have two special properties that are always used, no matter the file:
 * `key parent`: Here you can specify the name of another property file that will act as parent: that is, by default our file will use all the property values of that parent PROP list.
