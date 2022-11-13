@@ -1,4 +1,4 @@
-In this tutorial we sill show you how to import any of your creations into the 3D modelling software [Blender 2.8](https://www.blender.org/). This way you can use it to make animations, high-quality renders, use it in other videogames,...
+In this tutorial we sill show you how to import any of your creations into the 3D modelling software [Blender](https://www.blender.org/). This way you can use it to make animations, high-quality renders, use it in other videogames,...
 
 See an example with this cool render of the creature *Tau*, made by *Deoxys*:
 
@@ -7,7 +7,7 @@ See an example with this cool render of the creature *Tau*, made by *Deoxys*:
 # Requirements
 
 You will need to install:
- - [Blender 2.8](https://www.blender.org/)
+ - [Blender](https://www.blender.org/) (versions 2.8 or higher, including 3.x)
  - The latest version of the [SporeModder Blender Addons](https://github.com/emd4600/SporeModder-Blender-Addons#features).
  - The [GmdlExport](https://mega.nz/#!XdtSQSwI!F6EZI5TQhiEty824ZYcIhqlet6PUu6p52VPh3Uv-FVE) mod. To install it, you need the [Spore ModAPI Launcher Kit](http://davoonline.com/sporemodder/rob55rod/ModAPI/Public/index.html). The launcher kit requires the latest version of Spore: Galactic Adventures.
 
