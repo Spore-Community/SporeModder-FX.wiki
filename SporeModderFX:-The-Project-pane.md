@@ -1,6 +1,6 @@
 The **Project Pane** is the left side of the program. It allows you to navigate through the files in your project. It looks something like this:
 
-![](https://i.imgur.com/Vbm4LEK.png)
+![](https://i.imgur.com/pPv6jHY.png)
 
 The right border can be dragged to make the panel wider or thinner. At the top right corner, the button ![](https://i.imgur.com/s2QA488.png) can be used to completely hide the panel.
 
@@ -27,6 +27,6 @@ When a search is finished, the project view will only show the folders and files
 
 ## Special items
 
-![](https://i.imgur.com/NcFvB7z.png)
+![](https://i.imgur.com/ZieYTfQ.png)
 
-At the bottom of the panel there's a list of special items, which are common to all projects. Right now there's only one, the [Effects Editor](https://github.com/emd4600/SporeModder-FX/wiki/Effects-Editor)
+At the bottom of the panel there's a list of special items, which are common to all projects. Right now there are the [Effects Editor](https://github.com/emd4600/SporeModder-FX/wiki/Effects-Editor) and the Animations Editor.
