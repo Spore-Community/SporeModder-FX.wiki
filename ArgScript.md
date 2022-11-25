@@ -18,10 +18,10 @@ int32 modelPrice 75
 float modelMaxScale 2
 float modelMinScale 0.5
 
-key modelMeshLOD0 editor_rigblocks~!ce_mouth_jaw_carnivore_02.rw4
-key skinpaintDiffuseTexture part_skin_textures~!ce_mouth_jaw_carnivore_02__diffuse.rw4
-key skinpaintSpecBumpTexture part_skin_textures~!ce_mouth_jaw_carnivore_02__specBump.rw4
-key skinpaintTintMaskTexture part_skin_textures~!ce_mouth_jaw_carnivore_02__tintMask.rw4
+key modelMeshLOD0 editor_rigblock~!ce_mouth_jaw_carnivore_02.rw4
+key skinpaintDiffuseTexture skinPaint_texture~!ce_mouth_jaw_carnivore_02__diffuse.rw4
+key skinpaintSpecBumpTexture skinPaint_texture~!ce_mouth_jaw_carnivore_02__specBump.rw4
+key skinpaintTintMaskTexture skinPaint_texture~!ce_mouth_jaw_carnivore_02__tintMask.rw4
 ```
 
 ArgScript is used in:
