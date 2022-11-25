@@ -1,25 +1,25 @@
-If you create a mod that adds new parts or new skinpaints, by default creations using those parts will not be saved (if they are, then you have the `Force Save` mod). That can be fixed easily, with **Editor Keys**.
+If you create a mod that adds new parts or new skinpaints, by default creations using those parts will not be saved (if they are, then you have the `Force Save` mod). That can be fixed easily, with **Editor Keys manifest**.
 
 Editor keys are just a [`.prop.prop_t`](https://github.com/Emd4600/SporeModder-FX/wiki/Property-Lists-(.prop)) with a list of all the parts that can be saved. They look something like this
 
 ```
-key parent Adventure_brushes~!TemplateManifest.prop
+key parent palette_config~!TemplateManifest.prop
 keys validEditorKeys
 	# You add all your parts here
-	creature_parts~!MyModParts_ce_details_test_01
-	creature_parts~!MyModParts_ce_details_test_02
-	creature_parts~!MyModParts_ce_mouths_willosaur
+	creature_rigblock~!MyModParts_ce_details_test_01
+	creature_rigblock~!MyModParts_ce_details_test_02
+	creature_rigblock~!MyModParts_ce_mouth_willosaur
 end
 ```
 
-The file goes into a specific folder, depending on the editor (there's a complete list below). For example, since this is for creature parts, I'll put it in the `ce_EditorKeys~` folder. The name of your file doesn't matter, but you must give it a name unique to your mod; for example, I'll name it `MyModParts.prop.prop_t` (but you should name it something different!)
+The file goes into a specific folder, depending on the editor (there's a complete list below). For example, since this is for creature parts, I'll put it in the `ce_EditorKeys~` folder. The name of your file doesn't matter, but you must give it a name unique to your mod; for example, I'll name it `MyModParts_Manifest.prop.prop_t` (but you should name it something different!)
 
-Depending on your part, sometimes you'll need to add it to more than one editor key: for example, if you add a creature part, you will also have to add it to all the outfitters (`sa_`, `ta_`, `ca_`, `cap_`); if you are adding a building part, you will have to add it to the `_house`, `_factory`, etc. You can reference other editor keys files using `validAdditionalManifestGroupIDs`. For example, now we could add this file to `cap_EditorKeys~`, `ca_EditorKeys~`, `sa_EditorKeys~ `, `ta_EditorKeys~`:
+Depending on your part, sometimes you'll need to add it to more than one editor key: for example, if you add a creature part, you will also have to add it to all the outfitters (`sa_`, `ta_`, `ca_`, `cap_`); if you are adding a building part, you will have to add it to the `_house`, `_factory`, etc. You can reference other editor keys manifests using `validAdditionalManifestGroupIDs`. For example, now we could add this file to `cap_EditorKeys~`, `ca_EditorKeys~`, `sa_EditorKeys~ `, `ta_EditorKeys~`:
 
 ```
-key parent Adventure_brushes~!TemplateManifest.prop
+key parent palette_config~!TemplateManifest.prop
 keys validAdditionalManifestGroupIDs
-	ce_EditorKeys~!MyModParts
+	ce_EditorKeys~!MyModParts_Manifest
 end
 ```
 
