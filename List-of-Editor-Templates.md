@@ -68,21 +68,21 @@
 * `CreatureMouthHerbivoreTemplate`
 * `CreatureMouthTemplate`
 * `CreatureNoseTemplate`
-* `CreatureRigblockTemplate`
+* `CreatureRigBlockTemplate`
 * `CreatureWeaponSocketTemplate`
 * `CreatureWeaponTemplate`
 * `CreatureWingTemplate`
 * `LimbAssemblyTemplate`
 * `LimbRigblockTemplate`
 
-## `OutfitEditorTemplates~`
+## `TribalAccessoriesEditorTemplates`
 
-* `0x4DC7477C` (Tribal horn)
-* `0x9A69213A` (Tribal accessory template)
-* `0x206EC8C7` (Tribal mask)
-* `0x48570D96` (Tribal shoulder pad)
-* `0xC618016C` (Tribal feather)
-* `0xD0FF556B` (Tribal symbol)
+* `TribalAccessoryHornTemplate`
+* `TribalAccessoryRigBlockTemplate`
+* `TribalAccessoryMaskTemplate`
+* `TribalAccessoryShoulderPadTemplate`
+* `TribalAccessoryFeatherTemplate`
+* `TribalAccessorySymbolTemplate`
 * `TribalAccessoryCollarTemplate`
 * `TribalAccessoryHatTemplate`
 
