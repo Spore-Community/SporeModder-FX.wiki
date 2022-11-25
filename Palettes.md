@@ -12,7 +12,7 @@ That list specifies the folder where each file must go, but that's just for crea
 
 This section explains in detail how the palette group IDs of each folder are really selected. This section only has interest for people that want to create their own editor with its own palette.
 
-Editors store their palette information in the `palettes~` folder, in [Property Lists](https://github.com/Emd4600/SporeModder-FX/wiki/Property-Lists-(.prop)). If you take a look at Spore files there, you will notice something strange: the files don't have normal names, but use a hash like `0x000000XX`. That's important, and if you create a custom palette you need to use it as well: those last two digits are the **palette code**. When you create your own palette with your own palette code (remember: only last two digits matter!) the group IDs of the folders that your palette will use are (replace `XX` with your palette code):
+Editors store their palette information in the `palette_definition~` folder, in [Property Lists](https://github.com/Emd4600/SporeModder-FX/wiki/Property-Lists-(.prop)). If you take a look at Spore files there, you will notice something strange: the files don't have normal names, but use a hash like `0x000000XX`. That's important, and if you create a custom palette you need to use it as well: those last two digits are the **palette code**. When you create your own palette with your own palette code (remember: only last two digits matter!) the group IDs of the folders that your palette will use are (replace `XX` with your palette code):
 ```
 ..._palette~	0x406B6BXX
 ..._palette_pages~	0x406B6CXX
@@ -23,7 +23,7 @@ Now let's dig deeper into those palette files. They are quite simple: you only n
 ```
 key palettePaletteThumbnailGroupID ufoparticons~!0xFFFFFFFF
 # There's also TemplatePalettePaint.prop
-key parent Adventure_brushes~!TemplatePaletteParts.prop
+key parent palette_config~!TemplatePaletteParts.prop
 ```
 
 ### Palette Properties
