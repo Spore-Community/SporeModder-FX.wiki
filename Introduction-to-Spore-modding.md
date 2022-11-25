@@ -13,7 +13,7 @@ There is one essential program to create mods: **SporeModder FX**, which you can
 Spore is a very vast game, and therefore Spore mods can cover a great variety of topics. Here are the main ones; all of them can be edited and changed with SporeModder FX:
 * **Properties**: The most common type of file in the game. [Property lists](https://github.com/emd4600/SporeModder-FX/wiki/Property-Lists-(.prop)) are very simple files that assign values to certain properties; most of the game is configured with them. For example, there is a property file for each creature part, describing things like its size, abilities, etc. In the picture, you can see some of the properties that define the laser tool in Space stage: it sets things like its range, energy cost, …
 
-![](https://i.imgur.com/TEFSYme.png)
+![](https://i.imgur.com/fXo986e.png)
 
 * **Models**: Spore is a 3D game, and so it is full of 3D models. Every object you see in the game (creature parts, rocks, trees, cities, etc.) is a 3D model.
 
