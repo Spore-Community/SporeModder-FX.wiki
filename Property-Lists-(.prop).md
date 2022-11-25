@@ -43,7 +43,7 @@ end
 
 * **float**: A floating point number, also known as real numbers: basically a number with decimals, such as `1.4`
 
-* **key**: Used to reference a file or resource. It has three elements: a group ID (the folder name), an instance ID (the file name, without the extension), and a type ID (the extension). They are formatted like `group!instance.type`. For example: `creature_parts~!ce_grasper_radial_03.prop`.
+* **key**: Used to reference a file or resource. It has three elements: a group ID (the folder name), an instance ID (the file name, without the extension), and a type ID (the extension). They are formatted like `group!instance.type`. For example: `creature_rigblock~!ce_grasper_radial_03.prop`.
 *Pro tip*: If you hold `Ctrl` in the SMFX editor over a key value, you can click it to open the file it references.
 
 * **string8**: Text. Only supports ASCII characters.
