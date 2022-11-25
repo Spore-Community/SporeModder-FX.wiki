@@ -2,7 +2,7 @@
 
 ```
 string16 description "Details"
-key parent Adventure_brushes~!TemplatePalettePartsPage.prop
+key parent palette_config~!TemplatePalettePartsPage.prop
 key paletteCategoryIcon editors_creature~!0x89DF2831.png
 float palettePageItemMaxPercentageHeight 0.11
 float palettePageItemPercentageWidth 0.25
