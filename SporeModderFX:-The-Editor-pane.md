@@ -1,10 +1,10 @@
 The **Editor pane** is in the center of the program and it takes most of its space. It's where you are going to view and edit files.
 
-![](https://i.imgur.com/8vpjMq1.png)
+![](https://i.imgur.com/xGFsoNC.png)
 
 ### Editor tabs
 
-![](https://i.imgur.com/tfciVx3.png)
+![](https://i.imgur.com/8L8WpFd.png)
 
 The top of of the editor shows multiple tabs; the editor displays the contents of the current selected tab.
 
@@ -16,17 +16,17 @@ If a tab has the `*` character, it means it has unsaved changes. You can save ch
 
 At the bottom of the editor there's a label that shows information about the file: the project it belongs to and its full path (relative to the project).
 
-![](https://i.imgur.com/oyyzBxy.png)
+![](https://i.imgur.com/DNVJIi9.png)
 
 ### Status bar
 
 At the bottom of the program there's a thin bar. If your file has any errors, it will become orange to warn you:
 
-![](https://i.imgur.com/Ii2pymw.png)
+![](https://i.imgur.com/1ACRKCV.png)
 
 The status bar will also warn you if the current file is of an unsupported format that cannot be edited:
 
-![](https://i.imgur.com/9YgJATr.png)
+![](https://i.imgur.com/zK3xmkX.png)
 
 ## The text editor
 
@@ -34,13 +34,13 @@ SporeModder FX provides multiple types of editors: one for text files, another f
 
 Here we will explain the main one, the text editor. Although there's not much to explain: you just write on it. One important thing to know though: the editor will highlight possible errors and warnings. If you hover the mouse over them, a tooltip will appear explaining the error:
 
-![](https://i.imgur.com/iwne5qo.png)
+![](https://i.imgur.com/7m6SrLY.png)
 
 **Errors** are highlighted in red and are critical: if you don't fix them, your mod will not pack.
 **Warnings** are highlighted in orange, and are not critical: your mod will still pack. For example, the warning here was just telling us that we have an unused option.
 
 Hovering over other words might also tell us interesting information. For example, in [Property Lists (.prop)](https://github.com/emd4600/SporeModder-FX/wiki/Property-Lists-(.prop)) hovering over a property shows us the description of that property (if there's any):
 
-![](https://i.imgur.com/kahkXhh.png)
+![](https://i.imgur.com/6JJ3NFl.png)
 
 It is also possible to `Ctrl + Left Click` some words to do special items. For example, if you do that on a key property it will open the file that it's referencing. If you control click over a color, [it will show a color picker](https://github.com/emd4600/SporeModder-FX/wiki/ArgScript-Colors).
