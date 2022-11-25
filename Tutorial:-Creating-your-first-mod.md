@@ -36,7 +36,7 @@ So Spore uses hexadecimal numbers of 8 digits to uniquely identify files, instea
 
 Another limitation of Spore's file system is that each file is always inside one, and only one, folder. So for example, `SolarSystem\starg.prop.prop_t` (that is, the file `starg.prop.prop_t` inside the folder `SolarSystem`) is valid, but `starg.prop.prop_t` isn't (because it isn't inside a folder), and `SolarSystem\Stars\starg.prop.prop_t` also isn't valid (because it is inside two folders). 
 
-So actually, every file isn't only identified by its ID, but also by the ID of its folder and of its extension. We often call the combination of those three IDs a **Resource key**, and it is usually written as `groupID!instanceID.typeID`. For example, file `CreatureGameVerbicons\atk_bite.png` has `groupID = CreatureGameVerbicons`, `instanceID = atk_bite`, `typeID = png`.
+So actually, every file isn't only identified by its ID, but also by the ID of its folder and of its extension. We often call the combination of those three IDs a **Resource key**, and it is usually written as `groupID!instanceID.typeID`. For example, file `CreatureGameVerbIcons\atk_bite.png` has `groupID = CreatureGameVerbIcons`, `instanceID = atk_bite`, `typeID = png`.
 
 You will also notice that there are many files with a double extension, like `.prop.prop_t`. Spore codifies its files in many ways, often resulting in files that cannot be read with a notepad. To fix this, SporeModder FX converts them into a readable format; the double extension is a way of telling the program it needs to convert them back. So the `starg.prop.prop_t` has type ID `prop`, because that's its original extension; SporeModder FX has converted it into a `.prop_t` file (which is just text) so we can read it.
 
