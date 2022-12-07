@@ -1,4 +1,4 @@
-The [SporeModder Blender Addons](https://github.com/emd4600/SporeModder-Blender-Addons#features) allow you to export models to Spore using the 3D modelling software [**Blender 2.8**](https://www.blender.org/). Most 3D objects in the game are models: parts, backgrounds, cities, rocks, adventure objects, weapons,... The Blender addons allow you to easily replace and create new models.
+The [SporeModder Blender Addons](https://github.com/emd4600/SporeModder-Blender-Addons#features) allow you to export models to Spore using the 3D modelling software [**Blender**](https://www.blender.org/). Most 3D objects in the game are models: parts, backgrounds, cities, rocks, adventure objects, weapons,... The Blender addons allow you to easily replace and create new models.
 
 In this tutorial, we'll go through the process of creating a fully animated part with Blender and the addons. Here we will only cover the process related with Blender; things like adding the page to the editor will not be explained: you can have info about [pages](https://github.com/emd4600/SporeModder-FX/wiki/Palettes) and [creature parts](https://github.com/emd4600/SporeModder-FX/wiki/Creating-Custom-Part-Rigblocks) in other wiki pages.
 
@@ -62,7 +62,7 @@ If you scroll down the panel you will find the **RenderWare4 Material Config**, 
 
 The first property defines which type of material we are using. `SkinPaint Part` is for creature parts, but if we wanted to create a building part we would have to use a different type. The material types of materials are explained in more depth in this tutorial:
 
-We are now interested in the `Diffuse Texture` property, which is the texture that our part is going to use. Mind you, this only affects the part in the *Build Mode*; the textures used in *Paint Mode* and when saving the creature are defined in the `.prop.prop_t` files inside the mod ([more info here])(https://github.com/emd4600/SporeModder-FX/wiki/Creating-Custom-Part-Rigblocks). Click on the folder button and find the `.dds` texture you created. Now export the part again:
+We are now interested in the `Diffuse Texture` property, which is the texture that our part is going to use. Mind you, this only affects the part in the *Build Mode*; the textures used in *Paint Mode* and when saving the creature are defined in the `.prop.prop_t` files inside the mod ([more info here])(https://github.com/emd4600/SporeModder-FX/wiki/Creating-Custom-Part-Rigblocks). Click on the folder button and find the `.dds` texture you created (the addons only support `.dds` textures! If you have another format, convert it as explained in [this tutorial](https://github.com/emd4600/SporeModder-FX/wiki/How-to:-export-DDS-textures)). Now export the part again:
 
 ![](https://i.imgur.com/tvGqAY0.png)
 
