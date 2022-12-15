@@ -2,7 +2,7 @@ This mod will show you how to easily generate thumbnail icons for your custom pa
 
 ![](https://i.gyazo.com/1207e56dd6cb87ee110e06f56ef8f5a2.gif)
 
-For this tutorial, you will need to download and install the latest version of the ModCreatorKit (and you also need the [Spore Launcher Kit](http://davoonline.com/sporemodder/rob55rod/ModAPI/Public/))
+For this tutorial, you will need to download and install the latest version of the [ModCreatorKit](https://github.com/emd4600/Spore-ModAPI/tree/master/Projects/Example%20Projects/ModCreatorKit#modcreatorkit) (and you also need the [Spore Launcher Kit](http://davoonline.com/sporemodder/rob55rod/ModAPI/Public/))
 
 ## Fixing the part preview
 
@@ -15,7 +15,7 @@ Done! If you are wondering why this happened, that property defines the boundari
 
 ## Generating a part thumbnail
 
-For the thumbnail, you are going to need the latest version of the ModCreatorKit mod. This will generate a thumbnail that corresponds to the exact first frame of the part preview. It will also use the same beige color used in Spore part icons, but you can change that if you want.
+For the thumbnail, you are going to need the latest version of the [ModCreatorKit](https://github.com/emd4600/Spore-ModAPI/tree/master/Projects/Example%20Projects/ModCreatorKit#modcreatorkit) mod. This will generate a thumbnail that corresponds to the exact first frame of the part preview. It will also use the same beige color used in Spore part icons, but you can change that if you want.
 
 ### Making a preview page
 
