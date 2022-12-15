@@ -8,6 +8,8 @@ Remember it's recommended you use a prefix (your mod name, for example) in your 
 
 Once you have created your parts, check this tutorial to ensure they get saved: ["Saving with custom parts"](https://github.com/emd4600/SporeModder-FX/wiki/Saving-with-custom-parts:-editor-keys).
 
+You can also generate a thumbnail icon for your part: ["Generating perfect part thumbnails"](https://github.com/emd4600/SporeModder-FX/wiki/How-to:-Generate-perfect-part-thumbnails).
+
 ## Template
 
 The first thing to do is choose the part type. Is it a mouth, a grasper? A roof, a detail? You can choose by setting the `parent` property to one of the [available templates](List-of-Editor-Templates); that will make your file inherit all its properties. For example, if my part is a carinvore mouth, I will add:
