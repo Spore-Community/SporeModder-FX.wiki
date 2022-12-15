@@ -16,12 +16,13 @@ This wiki holds documentation about SporeModder FX and Spore modding in general.
  - [List of Part Capabilities](https://github.com/emd4600/SporeModder-FX/wiki/List-of-Part-Capabilities)
  - [Palettes](https://github.com/emd4600/SporeModder-FX/wiki/Palettes)
 
-## Blender Addons
+## Blender Addons & Custom Parts
  - [How to import creations into Blender](https://github.com/emd4600/SporeModder-FX/wiki/How-to-import-creations-into-Blender)
  - [How to use the Blender Addons](https://github.com/emd4600/SporeModder-FX/wiki/How-to-use-the-SporeModder-Blender-Addons)
  - [Materials Guide](https://github.com/emd4600/SporeModder-FX/wiki/Blender-Addons:-materials)
  - [Errors and how to fix them](https://github.com/emd4600/SporeModder-FX/wiki/Blender-Addons:-errors-and-how-to-fix-them)
  - [List of Part Animations](https://github.com/emd4600/SporeModder-FX/wiki/List-of-Part-Animations)
+ - [How to: generate perfect part thumbnails](https://github.com/emd4600/SporeModder-FX/wiki/How-to:-Generate-perfect-part-thumbnails)
 
 ## Textures
  - [How to: export DDS textures](https://github.com/emd4600/SporeModder-FX/wiki/How-to:-export-DDS-textures)
