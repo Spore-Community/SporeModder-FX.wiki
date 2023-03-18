@@ -66,7 +66,6 @@ Note that inside an `effect` component, all the subcomponents are played at the 
 - [`groundCover`](Ground-Cover-(Effects))
 - [`mixEvent`](Mix-Event-(Effects))
 - [`text`](Text-(Effects))
-- [`align`]
 
 # List of effect resources
 - [`effectMap`]
