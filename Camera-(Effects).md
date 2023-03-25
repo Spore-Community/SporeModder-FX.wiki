@@ -36,6 +36,7 @@ The `cameraID` option can use one of the following known values:
  - `animations~`
  - `GameCinematics`
  - `GGEcamera`
+ - `EditorCameraCreatureUI`
 
 ------------
 
