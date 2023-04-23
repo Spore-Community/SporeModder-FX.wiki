@@ -13,6 +13,13 @@ First `<float>` argument is how long the section will play, the second `(<float>
 
 The sequence is played out with the first `play` in the list to the last one at the bottom.
 
+Example:
+
+```sequence sequence-101
+	play underwater_effect -range 12 
+	play underwater_effect1 -range 2 
+end```
+
 ------------
 
 ```flags <bitfield>```
