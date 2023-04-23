@@ -22,6 +22,8 @@ sequence sequence-101
 end
 ```
 
+This code above will play the `underwater_effect` effect for 12 seconds, and then play the `underwater_effect1` for 2 seconds.
+
 ------------
 
 ```flags <bitfield>```
