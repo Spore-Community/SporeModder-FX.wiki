@@ -96,7 +96,7 @@ The following values are accepted:
 
 ***
 
-`animate <float...> -vary <float> -speedScale <float> -channelID <id> -sustain -single -loop`
+`animate <float...> -vary <float> -speedScale <float> -channel <id> -sustain -single -loop`
 
 You can use this attribute multiple times. Animates a single channel of the model. The arguments are multiple floats that specify the times of the animation.
 
