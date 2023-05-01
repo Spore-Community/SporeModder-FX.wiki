@@ -4,6 +4,7 @@ Meta particles are very similar to [`particles`](Particles-(Effects)), but inste
  - There is no `aspect`, `stretch`, `frames`, `physics` attributes.
  - There can be two `randomWalk`/`directedWalk` attributes.
  - There are some extra attributes: `flags`, `globalForcesSum`, `randomWalkPreferredDir`, `field_12C`, `tractorResetSpeed`, `damping`.
+
 Note: if you want to move your effects properly, especially with the yaw/roll/pitch 3D rotation, you need to assign `-flags 0x40` to it. `-flags 0x40` is used very widely in effects to lock the frame of reference to another object/effect.
 
  **Keyword:** `metaParticles`
