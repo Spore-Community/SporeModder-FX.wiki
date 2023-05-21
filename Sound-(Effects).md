@@ -18,6 +18,12 @@ The name of the sound `.soundProp` file.
 
 ***
 
+`-loop`
+
+This option loop the audio after it is played. Note: Without the `-loop` option, the sound would be played once, however, it will not stop if the effect is terminated mid-way, such as in Test Drive mod. With the `-loop` option, it will end the moment the effect is terminated.
+
+***
+
 `-soundFlags <bitfield>`
 
 ***
