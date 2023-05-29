@@ -157,6 +157,8 @@ The `-tile` option can be used for tiled textures, specifying how many rows and 
 
 All other options from [texture slots](Texture-Slot-(Effects)) are also supported.
 
+Tiled textures only work for square tiled textures with the number of tiles on each edge a power of 2. So only 2x2, 4x4, 8x8, 16x16 tiles work. 
+
 ***
 
 `model <resourceID> -material <resourceID> -overrideSet <int>`
@@ -180,6 +182,8 @@ If you are using the `texture` attribute, and your texture has tiles (so you are
 With `-count` you specify how many tiles the animation lasts (which is usually  _number of rows * number of columns_); `-start` can be used to specify which is the first tile (*0*, the first one, by default).
 
 The tiles are used from left to right, top to bottom.
+
+Additionally, the `-speed` need to be at least [the number of tiles used]/[life time] in order for all the textures to be loaded: `-count`/`life`. For example: if you're using 12 textures of the 16 available slots, and the particle `life` is 2 seconds, the `-speed` need to be at least 12/2=6
 
 ### Forces
 
