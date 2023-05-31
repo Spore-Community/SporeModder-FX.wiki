@@ -261,6 +261,8 @@ The options are:
  - `-dp`: Delta position, used instead of `-p` to specify position relative to the last step.
  - `-dt`: Delta time, used instead of `-t` to specify time relative to the last step.
 
+Paths are only used if the effect has `physics unk2`
+
 ### Other options
 
 `align <enum>`
@@ -293,7 +295,7 @@ Sets the type of physics the particle has. One of the following values:
  - `user2`: ground cover circle physics
  - `user3`
  - `user4`
- - `normal`: Default, uses both standard physics and the `path` defined in the particles
+ - `normal`: Default
  - `unk1`: Only uses standard physics
  - `unk2`: Only uses the `path` defined in the particles
 
