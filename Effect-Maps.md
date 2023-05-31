@@ -1,4 +1,8 @@
-**Effect maps** are one of the way effects can react to environment information from the game. Effect maps are used to retrieve color, height, normal, or velocity information that changes on each point in space. 
+**Effect maps** are one of the way [effects](https://github.com/emd4600/SporeModder-FX/wiki/Effects-(.pfx)) can react to environment information from the game. Effect maps are used to retrieve color, height, normal, or velocity information that changes on each point in space.
+
+For example, they can be used in [particle effects](https://github.com/emd4600/SporeModder-FX/wiki/Particles-(Effects)) with `mapEmit`, `mapCollide`, `mapRepel`, `mapAdvect`, and `mapForce`.
+
+Some effect maps are predefined in the code, these are listed below. Additionally, other maps can be created in `.pfx` files using the `effectMap` command.
 
 ## List of known effect maps
 
