@@ -4,7 +4,18 @@ For example, they can be used in [particle effects](https://github.com/emd4600/S
 
 Some effect maps are predefined in the code, these are listed below. Additionally, other maps can be created in `.pfx` files using the `effectMap` command.
 
-## List of known effect maps
+## Effect map resource
+
+In a `.pfx`, a custom effect map can be created using the `effectMap <mapID>` command. For example, this effect map uses the minimum value between the "terrain cliff binary" and the "terrain above binary" maps:
+```
+effectMap 0x62622FB8 -channel all -rect (-650, -650, 650, 650) -map0 0x01C8A610 -map1 0x01C8A626 -op min
+```
+
+### Options
+
+
+
+## List of predefined effect maps
 
 ### Terrain
 These are only available when being on a planet.
@@ -31,6 +42,15 @@ These are only available when being on a planet.
 * Terrain Water Color: `0x2e831a1`
 * Terrain Dead Color: `0x2e831af`
 
+Weather related:
+* Terrain Weather Jet Stream: `0x354A47B`
+* Terrain Weather Pressure: `0x3589357`
+* Terrain Weather Cloud Emit: `0x379A0AA`
+
 ### Cell Stage
 Only available during cell stage.
 * Cell Stage Background: `0x1010003`
+
+### Simulator
+Other Simulator related maps.
+* `0x107AE878`, related with `GamePlantManager`
