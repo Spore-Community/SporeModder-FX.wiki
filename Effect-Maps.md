@@ -2,7 +2,7 @@
 
 They can be used in [particle effects](https://github.com/emd4600/SporeModder-FX/wiki/Particles-(Effects)) with `mapEmit`, `mapCollide`, `mapRepel`, `mapAdvect`, and `mapForce`, among others.
 
-Some effect maps are predefined in the code, these are listed below. Additionally, other maps can be created in `.pfx` files using the `effectMap` command.
+Some effect maps are predefined in the code, these are listed below. Custom maps can be created using the [ModAPI SDK Swarm::IEffectMap class](https://emd4600.github.io/Spore-ModAPI/class_swarm_1_1_i_effect_map.html). Additionally, other maps can be created in `.pfx` files using the `effectMap` command.
 
 ## Effect map resource
 
@@ -11,14 +11,17 @@ In a `.pfx`, a custom effect map can be created using the `effectMap <mapID>` co
 effectMap 0x62622FB8 -channel all -rect (-650, -650, 650, 650) -op max 0x01C8A610 0x01C8A626 
 ```
 
-An effect map defines a boundary with the `-rect` command, anything outside that boundary is outside the map. Then, the map itself can be defined in two exclusive ways: with an `-op` option, which combines existing maps, or through images.
+An effect map defines a boundary with the `-rect` command, anything outside that boundary is outside the map. Then, the map itself can be defined in two exclusive ways: with an `-op` option, which combines existing maps, or through images. Images might just define colors, but they can also define 3D positions or directions, or a binary yes/no field, etc.
 
 Must use one of the following:
-* `-image`: A `.32bitImage` file
-* `-monoImage`: A `.8bitImage` file
-* `-bitImage`: A `.bitImage` file
-* `-advectImage`
-* `-advectImage`
+* `-op <enum> <vector4 | resourceID>...`: Combines several maps through some mathematical operation. Possible operations are `set`, `add`, `subtract`, `multiply`, `min`, `max`, `multiplyAdd`. The arguments are up to four values, which can either be the resource ID of another map, or a vector4.
+* `-image <resourceID>`: A `.32bitImage` file
+* `-monoImage <resourceID>`: A `.8bitImage` file
+* `-bitImage <resourceID>`: A `.bitImage` file
+* `-advectImage <resourceID>`
+* `-forceImage <resourceID>`
+* `-bitCubeImage <resourceID>`
+* `-monoCubeImage <resourceID>`
 
 ### Additional options
 
