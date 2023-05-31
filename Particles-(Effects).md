@@ -195,7 +195,7 @@ Particles can interact with surfaces, like water or the planet terrain. For more
 
 ### Maps
 
-Particles can have multiple [effect maps](Maps-(Effects)) that affect their behaviour. These features are untested, so the following is just their specification; any indications about what they do is pure speculation.
+Particles can have multiple [effect maps](https://github.com/emd4600/SporeModder-FX/wiki/Effect-Maps) that affect their behaviour. These features are untested, so the following is just their specification; any indications about what they do is pure speculation.
 
 ***
 
