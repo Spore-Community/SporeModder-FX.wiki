@@ -1,18 +1,53 @@
-**Effect maps** are one of the way [effects](https://github.com/emd4600/SporeModder-FX/wiki/Effects-(.pfx)) can react to environment information from the game. Effect maps are used to retrieve color, height, normal, or velocity information that changes on each point in space.
+**Effect maps** are one of the way [effects](https://github.com/emd4600/SporeModder-FX/wiki/Effects-(.pfx)) can react to environment information from the game. Effect maps are used to retrieve color, height, normal, or velocity information that changes on each point in space. For example, a galaxy effect can be done by using an emit map with the shape of a galaxy, therefore emitting stars at specific locations.
 
-For example, they can be used in [particle effects](https://github.com/emd4600/SporeModder-FX/wiki/Particles-(Effects)) with `mapEmit`, `mapCollide`, `mapRepel`, `mapAdvect`, and `mapForce`.
+They can be used in [particle effects](https://github.com/emd4600/SporeModder-FX/wiki/Particles-(Effects)) with `mapEmit`, `mapCollide`, `mapRepel`, `mapAdvect`, and `mapForce`, among others.
 
 Some effect maps are predefined in the code, these are listed below. Additionally, other maps can be created in `.pfx` files using the `effectMap` command.
 
 ## Effect map resource
 
-In a `.pfx`, a custom effect map can be created using the `effectMap <mapID>` command. For example, this effect map uses the minimum value between the "terrain cliff binary" and the "terrain above binary" maps:
+In a `.pfx`, a custom effect map can be created using the `effectMap <mapID>` command. For example, this effect map uses the maximum value between the "terrain cliff binary" and the "terrain above binary" maps:
 ```
-effectMap 0x62622FB8 -channel all -rect (-650, -650, 650, 650) -map0 0x01C8A610 -map1 0x01C8A626 -op min
+effectMap 0x62622FB8 -channel all -rect (-650, -650, 650, 650) -op max 0x01C8A610 0x01C8A626 
 ```
 
-### Options
+An effect map defines a boundary with the `-rect` command, anything outside that boundary is outside the map. Then, the map itself can be defined in two exclusive ways: with an `-op` option, which combines existing maps, or through images.
 
+Must use one of the following:
+* `-image`: A `.32bitImage` file
+* `-monoImage`: A `.8bitImage` file
+* `-bitImage`: A `.bitImage` file
+* `-advectImage`
+* `-advectImage`
+
+### Additional options
+
+```
+-rect <vector4>
+```
+Defines the boundaries of the map.
+
+***
+
+```
+-channel <enum>
+```
+What color channels are used in the map. The possible values are `red`, `green`, `blue`, `alpha`, `all`.
+
+***
+
+```
+-tile
+```
+
+***
+
+```
+-worldSpace
+```
+If used, it means the map coordinates are in world space, instead of local to the effect.
+
+***
 
 
 ## List of predefined effect maps
