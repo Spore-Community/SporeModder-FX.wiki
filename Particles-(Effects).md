@@ -288,11 +288,13 @@ How the particles are aligned; by default they are always facing the camera. Thi
 
 `physics <enum>`
 
-One of the following values:
- - `user1`
- - `user2`
+Sets the type of physics the particle has. One of the following values:
+ - `user1`: ground cover physics
+ - `user2`: ground cover circle physics
  - `user3`
  - `user4`
- - `normal`
- - `unk1`
- - `unk2`
+ - `normal`: Default, uses both standard physics and the `path` defined in the particles
+ - `unk1`: Only uses standard physics
+ - `unk2`: Only uses the `path` defined in the particles
+
+In planets, `user1` is the coriolis effect, only available for `cloud` effects. `user4` is the weather jet stream "writeForce".
