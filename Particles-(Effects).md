@@ -295,8 +295,8 @@ Sets the type of physics the particle has. One of the following values:
  - `user2`: ground cover circle physics
  - `user3`
  - `user4`
- - `normal`: Default
- - `unk1`: Only uses standard physics
- - `unk2`: Only uses the `path` defined in the particles
+ - `normal`: Default, uses drag force when it's strong enough, or standard physics otherwise.
+ - `standard`: Only uses standard physics, no path or drag force
+ - `path`: Only uses the `path` defined in the particles
 
 In planets, `user1` is the coriolis effect, only available for `cloud` effects. `user4` is the weather jet stream "writeForce".
