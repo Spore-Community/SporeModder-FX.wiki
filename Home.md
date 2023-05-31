@@ -34,6 +34,7 @@ This wiki holds documentation about SporeModder FX and Spore modding in general.
  - [Effects (.pfx)](Effects-(.pfx))
  - [Effects Directory (.effdir)](Effects-Directory-(.effdir))
  - [Effects Editor](https://github.com/emd4600/SporeModder-FX/wiki/Effects-Editor)
+ - [Effect Maps](https://github.com/emd4600/SporeModder-FX/wiki/Effect-Maps)
 
 ## Shaders & Materials
  - [Shaders & Materials](https://github.com/emd4600/SporeModder-FX/wiki/Shaders-and-Materials)
