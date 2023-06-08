@@ -15,22 +15,26 @@
 ------------
 
 ```distance <float...>```
-distance of the camera from the pivot point, this is an animatable field
+
+Distance of the camera from the pivot point, this is an animatable field
 
 ------------
 
 ```fov <float...>```
-field of view, starting to fish eye at roughly 1, this is an animatable field
+
+Field of view, starting to fish eye at roughly 1, this is an animatable field
 
 ------------
 
 ```nearClip <float...>```
-how close the camera can get before clipping into an object, this is an animatable field
+
+How close the camera can get before clipping into an object, this is an animatable field
 
 ------------
 
 ```farClip <float...>```
-how far the camera can get before an object clip out of range, this is an animatable field
+
+How far the camera can get before an object clip out of range, this is an animatable field
 
 ------------
 
