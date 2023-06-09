@@ -70,4 +70,4 @@ Known used values in the core games:
  - `flags 0x00000004`
  - `flags 0x00000203 -view 0x0000001c` (used with `GGEcamera`)
  - `flags 0x0000000d`
- - `flags 0x00000001 -view 0x00000001`
+ - `flags 0x00000001 -view 0x00000001` (work with `EditorCameraCreatureUI`)
