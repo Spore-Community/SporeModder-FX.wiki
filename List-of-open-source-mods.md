@@ -48,3 +48,12 @@
 ***
 
 * Rich Presence: https://github.com/plencka/spore-rich-presence
+
+***
+
+* 0KepOnline's Cake Editor: https://github.com/0KepOnline/SPOREMod_CakeEditor
+* 0KepOnline's Skinning Objects Pack: https://github.com/0KepOnline/SPOREMod_SkinningObjectsPack
+* Unused Planet Themes: https://github.com/0KepOnline/SPOREMod_UnusedPlanetThemes
+
+***
+
