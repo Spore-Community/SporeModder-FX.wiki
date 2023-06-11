@@ -58,3 +58,10 @@
 
 ***
 
+* Universal Property Enhancer: https://github.com/Zarklord/UniversalPropertyEnhancer
+* Spore LuaAPI: https://github.com/Zarklord/Spore-LuaAPI
+* Alternative Package Locations: https://github.com/Zarklord/AlternativePackageLocations
+* Spore Steam Input: https://github.com/Zarklord/SporeSteamInput
+* Cell Stage Parts API: https://github.com/Zarklord/CellStagePartsAPI
+* Space Stage Timeline Fix: https://github.com/Zarklord/SpaceStageTimelineFix
+
