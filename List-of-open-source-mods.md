@@ -1,0 +1,50 @@
+* More Background Buttons: https://github.com/emd4600/MoreBackgroundButtonsMod
+* Mod Creator Kit: https://github.com/emd4600/Spore-ModCreatorKit
+* Editor Play Mode No Bounds: https://github.com/emd4600/Spore-ModAPI/tree/master/Projects/Example%20Projects/EditorPlayModeNoBounds
+* Gmdl Export: https://github.com/emd4600/Spore-ModAPI/tree/master/Projects/Example%20Projects/GmdlExport
+* Spore Sandbox Test: https://github.com/emd4600/spore-sandbox
+
+***
+
+* Galaxy Menu Cheat: https://github.com/Liskomato/Spore-GalaxyMenuCheat
+* New Captain Idle Animations: https://github.com/Liskomato/Spore-NewCaptainIdleAnimations
+* Share Safe Music: https://github.com/Liskomato/Spore-ShareSafeMusic
+* Better Ability Tooltips: https://github.com/Liskomato/Spore-BetterAbilityTooltips
+* Adventure Localizer: https://github.com/Liskomato/Spore-AdventureLocalizer
+* Captain Voice Diversity: https://github.com/Liskomato/Spore-CaptainVoiceDiversity
+* Always 100 Adventure Points: https://github.com/Liskomato/Spore-Always100AdventurePoints
+* Neutral Win Animations: https://github.com/Liskomato/Spore-NeutralWinAnimations
+* Creature Outfitter: https://github.com/Liskomato/Spore-CreatureOutfitter
+* Adventure Slot Page Expander: https://github.com/Liskomato/Spore-AdventureSlotPageExpander
+
+***
+
+* Auto Save: https://github.com/Rosalie241/SporeAutoSave
+* No More Adventures: https://github.com/Rosalie241/SporeNoMoreAdventures
+* Crash Fix: https://github.com/Rosalie241/SporeCrashFix
+
+***
+
+* Solar Spore: https://github.com/VanillaCold/Spore-SolarSpore
+* Multiple Save Files: https://github.com/VanillaCold/Spore-MultipleSaveFiles
+* Community Planet Expedition: https://github.com/VanillaCold/Spore-CommunityPlanetExpedition
+* Choc Adventure Pack: https://github.com/VanillaCold/Spore-ChocAdventurePack
+* Revamped Combat: https://github.com/VanillaCold/Spore-RevampedCombat
+* Choc Hut Editor: https://github.com/VanillaCold/Spore-ChocHutEditor
+* Place Colony Anywhere: https://github.com/VanillaCold/Spore-PlaceColonyAnywhere
+* AdvancedCE: https://github.com/VanillaCold/Spore-AdvancedCE
+* Custom Ability POC: https://github.com/VanillaCold/Spore-CustomAbilityPOC
+* Empire Info: https://github.com/VanillaCold/Spore-EmpireInfo
+* Change Space Captain: https://github.com/VanillaCold/Spore-ChangeSpaceCaptain
+* Random Chaos: https://github.com/VanillaCold/Spore-RandomChaos
+* Improved Hologram Scout: https://github.com/VanillaCold/Spore-ImprovedHologramScout
+* No Force Save: https://github.com/VanillaCold/Spore-NoForceSave
+* Vehicle Test Drive: https://github.com/VanillaCold/Spore-VehicleTestDrive
+* Change Captain: https://github.com/VanillaCold/Spore-ChangeCaptain
+* Change Spice: https://github.com/VanillaCold/Spore-ChangeSpice
+* Enter Editor: https://github.com/VanillaCold/SporeEnterEditor
+* Replace Grox: https://github.com/VanillaCold/Spore-ReplaceGrox
+
+***
+
+* Rich Presence: https://github.com/plencka/spore-rich-presence
