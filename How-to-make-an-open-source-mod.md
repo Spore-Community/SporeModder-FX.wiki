@@ -33,3 +33,9 @@ We recommend using the free source control platform [GitHub](https://github.com/
 
 For releasing the mod, we recommend you create `.sporemod` files to bundle all the files in your mod, as well as a `ModInfo.xml` with information about the mod. `.sporemod` files are used by the [Spore ModAPI Launcher Kit](http://davoonline.com/sporemodder/rob55rod/ModAPI/Public/index.html).
 
+You have more information on creating `.sporemod` files here: https://github.com/emd4600/SporeModder-FX/wiki/Tutorial:-Creating-your-first-mod#publishing-your-mod
+
+When you are ready to publish the mod, you can use the `Releases` page in your GitHub repository to upload the `.sporemod` file. We recommend you add a link to the releases page in the `README.md` file, so users can find it easily. 
+
+
+
