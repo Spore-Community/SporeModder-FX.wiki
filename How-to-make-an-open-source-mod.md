@@ -28,6 +28,7 @@ MyModFolder/
 We recommend using the free source control platform [GitHub](https://github.com/) for hosting your open source mod.
 1. Create a new GitHub project. Leave all the options blank.
 2. Follow the instructions provided to upload your mod files.
+3. In GitHub, add the tag `spore-mod` to your project. This is used by some external tools to find your mod.
 
 ## Releasing the mod
 
