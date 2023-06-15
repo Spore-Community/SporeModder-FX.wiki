@@ -71,11 +71,18 @@ export test_effect MyCustomEffect3
 
 ## Attributes
 
-`-lodDistances <float...>`
+`lodDistances <float...> -focus <float> -facing <float> -distance <float>`
+
+Sets a range of distances for LODs. The arguments are the distances. It allows three extra options:
+ - `-focus <float>`: Add in a term for how far off straight ahead of the camera the effect is
+ - `-facing <float>`: Add in a term for how close to the centre the object is
+ - `-distance <float>`: Add in a term for how far from the camera the effect is
 
 ***
 
-`-seed <int>`
+`seed <int>`
+
+Sets the random seed that is used for this effect. Fixing the random seed (theoretically) ensures the effect always looks the same every time is used, regardless of any random components.
 
 ***
 
