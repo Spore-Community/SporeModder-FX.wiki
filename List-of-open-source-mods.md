@@ -72,3 +72,10 @@ For more information on making open source mods, check https://github.com/emd460
 * Cell Stage Parts API: https://github.com/Zarklord/CellStagePartsAPI
 * Space Stage Timeline Fix: https://github.com/Zarklord/SpaceStageTimelineFix
 
+***
+
+* EditorBG: https://github.com/I-am-thedragon/EditorBG
+* Ambient Occlusion Disabler: https://github.com/I-am-thedragon/AmbientOcclusionDisabler
+
+***
+
