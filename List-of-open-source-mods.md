@@ -79,3 +79,5 @@ For more information on making open source mods, check https://github.com/emd460
 
 ***
 
+* Improved Anthems: https://github.com/Mx3brainpower/ImprovedAnthemsMod
+
