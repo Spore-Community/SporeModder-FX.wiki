@@ -30,6 +30,7 @@ For more information on making open source mods, check https://github.com/emd460
 * Auto Save: https://github.com/Rosalie241/SporeAutoSave
 * No More Adventures: https://github.com/Rosalie241/SporeNoMoreAdventures
 * Crash Fix: https://github.com/Rosalie241/SporeCrashFix
+* Borderless Fullscreen: https://github.com/Rosalie241/SporeBorderless
 
 ***
 
