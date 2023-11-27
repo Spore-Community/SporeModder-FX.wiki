@@ -5,6 +5,8 @@ For more information on making open source mods, check https://github.com/emd460
 
 ***
 
+* Advanced Creature Paint: https://github.com/emd4600/advanced-creature-paint
+* Enhanced Color Picker: https://github.com/emd4600/EnhancedColorPickerMod
 * Mod Creator Kit: https://github.com/emd4600/Spore-ModCreatorKit
 * More Background Buttons: https://github.com/emd4600/MoreBackgroundButtonsMod
 * Space Tool Cheat: https://github.com/emd4600/Spore-ModAPI/tree/master/Projects/Example%20Projects/SpaceToolCheat
