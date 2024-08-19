@@ -1,10 +1,10 @@
-Open sourcing means releasing the original files that were used to create a mod. Making a mod open source is a very good way of helping the community, as it offers transparency to what your mod does, and it helps other modders learn. 
+Open-sourcing means releasing the original files that were used to create a mod. Making a mod open source is a very good way of helping the community, as it offers transparency to what your mod does, and it helps other modders learn. 
 
-Check the list of open source mods: https://github.com/emd4600/SporeModder-FX/wiki/List-of-open-source-mods
+Check the list of open-source mods: https://github.com/emd4600/SporeModder-FX/wiki/List-of-open-source-mods
 
 ## Folder Structure
 
-Here is how you can structure an open source mod:
+Here is how you can structure an open-source mod:
 1. Create a folder that will store all the contents of your mod. If you are using the ModAPI, this base folder can be the folder where you create your Visual Studio solution.
 2. If your mod uses C++, add this `.gitignore` file to your root mod folder: https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
 3. Inside the root mod folder, create the folder(s) for your SporeModder FX project(s). To add them to the program, open SporeModder FX, click on `Add External Project`, and find the project folder(s) you created.
