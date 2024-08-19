@@ -1,6 +1,6 @@
-This is a list of all Spore mods that are open source, i.e., their code and files are publicly available. Being open source does not mean you can copy their files without permission; it is better to contact the authors if you want to do so.
+This is a list of all Spore mods that are open source, i.e., their code and files are publicly available. Being open-source does not mean you can copy their files without permission; it is better to contact the authors if you want to do so.
 
-For more information on making open source mods, check https://github.com/emd4600/SporeModder-FX/wiki/How-to-make-an-open-source-mod
+For more information on making open-source mods, check https://github.com/emd4600/SporeModder-FX/wiki/How-to-make-an-open-source-mod
 
 
 ***
@@ -84,3 +84,6 @@ For more information on making open source mods, check https://github.com/emd460
 
 * Improved Anthems: https://github.com/Mx3brainpower/ImprovedAnthemsMod
 
+***
+
+* Flora Editor Reconstruction: https://github.com/A-xesey/Flora-Editor-Reconstruction
