@@ -4,3 +4,27 @@ The recommended and default way of making mods with SporeModder FX has changed. 
  - It lets you **publish the mod with a single button**. This will package all your projects, compile all your DLLs, and bundle it into a `.sporemod` file.
  - It will make your mod automatically available in the **[Spore Mod Browser](https://mods.sporecommunity.com/)**
  - It helps the Spore modding community **grow**! We all can learn from what other mods do by looking at their source files and code.
+
+# The new mod structure
+
+Before, a mod was just a `.package` file, which in SporeModder FX meant a folder with some subfolders and files. Now, that has changed.
+A mod is now a collection of two kinds of projects: typical package projects, and [C++ projects](https://emd4600.github.io/Spore-ModAPI/).
+The mod folder now has this kind of structure:
+```
+My Spore Mod/
+├─ .github/
+├─ ├─ workflow/
+├─ ├─ ├─ build.yml
+├─ data/
+│  ├─ Package Project 1
+│  ├─ Package Project 2
+├─ src/
+│  ├─ Visual Studio C++ Project
+├─ .gitignore
+├─ ModInfo.xml
+├─ README.md
+```
+
+# Creating a new mod
+
+Like before, you can create a new mod with the 
