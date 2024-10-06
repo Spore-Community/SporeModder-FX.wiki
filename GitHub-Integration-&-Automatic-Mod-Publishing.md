@@ -1,0 +1,6 @@
+SporeModder FX now comes with GitHub integration. **[GitHub](https://github.com/)** is a platform for hosting open-source software. It is based on the version control software **[git](https://git-scm.com/)**; it allows you to keep track of all the changes and versions you do to your files.
+
+The recommended and default way of making mods with SporeModder FX has changed. Now, it is recommended you [install git](https://git-scm.com/downloads) and create a [GitHub account](https://github.com/); SporeModder FX will integrate with it to let you use it easily. Hosting your mods on GitHub has several advantages:
+ - It lets you **publish the mod with a single button**. This will package all your projects, compile all your DLLs, and bundle it into a `.sporemod` file.
+ - It will make your mod automatically available in the **[Spore Mod Browser](https://mods.sporecommunity.com/)**
+ - It helps the Spore modding community **grow**! We all can learn from what other mods do by looking at their source files and code.
