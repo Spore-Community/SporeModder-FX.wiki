@@ -24,6 +24,13 @@ My Spore Mod/
 ├─ ModInfo.xml
 ├─ README.md
 ```
+These folders and files are:
+- `data/` contains the package projects created by SporeModder FX
+- `src/` is where you can store Visual Studio projects, if your mod uses C++ code.
+- `ModInfo.xml` is a set of properties that get bundled into your mod, and that the [ModAPI Launcher Kit](https://davoonline.com/sporemodder/rob55rod/ModAPI/Public/) reads.
+- `README.md` is a [Markdown](https://www.markdownguide.org/basic-syntax/) file that will be shown in GitHub. You can consider it the main page for your mod.
+- `.gitignore` is a git file that ensures no unwanted files get committed into the repository.
+- `.github/workflow/build.yml` is a GitHub Action that automatically compiles and publishes your mod.
 
 # Creating a new mod
 
