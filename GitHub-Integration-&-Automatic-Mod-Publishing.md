@@ -67,7 +67,16 @@ There are two buttons for settings now:
 - `Project -> Project Settings` decides configuration for your package project, such as the final file name.
 - `Git & Mod Publish -> Mod Properties` is where you can change what players see of your mod: the mod name, a website, a description, etc. You can also see a list of what `.package` projects and `.dll` C++ projects will get bundled with your mod.
 
-The mod properties are stored in a file called `ModInfo.xml`. If you want more advanced configuration you can edit the file manually.
+The mod properties are stored in a file called `ModInfo.xml`. If you want more advanced configuration, you can edit the file manually.
 
 # Publishing the mod
 
+Once you have a set of changes you want to save, you can use the `Git Commit` button. This tells `git` to remember the state of the repository at this point. It means you can always go back to this state and recover the files.
+
+`Git Commit` only acts on your local repository. If you want to store the changes online, in your GitHub account, use `Git Sync (Push & Pull)` button. There, the `Push` button will upload local changes to GitHub. You must commit changes first.
+
+Finally, when you are ready to publish your mod, you can use the `Publish Mod` button. Be sure to commit your changes first; any changes that are not committed will not be included in the mod. The pop-up window will ask you to include a version number for your mod, such as `v1.0`. Tags like `v0.4-beta` will mark your mod as experimental, which will show a warning when users install it (you can change this behavior in `Mod Properties`).
+
+Once you decide the version, click `Publish`. After a few minutes, a new draft will appear in your GitHub repository's *Releases* page. Remember: this is a draft! It is not public until you decide it. We recommend you test your mods before publicly publishing them.
+
+**Note**: You can use this setup even if your mod only has C++ code. `Publish Mod` will skip any empty SporeModder FX package projects.
