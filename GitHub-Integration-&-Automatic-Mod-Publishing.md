@@ -32,6 +32,42 @@ These folders and files are:
 - `.gitignore` is a git file that ensures no unwanted files get committed into the repository.
 - `.github/workflow/build.yml` is a GitHub Action that automatically compiles and publishes your mod.
 
+# Setting up your GitHub account
+
+To use the GitHub Integration / Mod Publishing feature, you need a GitHub account; if you don't have one, you can [create it here](https://github.com/signup).
+The first time you open SporeModder FX, it will ask you your GitHub username and email (we won't send you anything!); you can also get the dialog by clicking the `Log in to GitHub` button in the `Git & Mod Publish` tab:
+
+![imatge](https://github.com/user-attachments/assets/225fe90a-57fc-4d93-9367-ebc8c675c510)
+
+After you set the username and email, a new window will appear with an 8-letter code. You must click on the URL, which will open GitHub on your browser, and you must paste the code there. This will authorize SporeModder FX to upload stuff to your account.
+
+Additionally, if you want to be able to create repositories from SporeModder FX, you must add its app to your GitHub account: https://github.com/apps/sporemodder-fx
+
+After you set the device code and return to SporeModder FX, it will configure your account so that it accepts `git` requests from your computer. This is done automatically by generating SSH keys (only if you didn't have them already).
+
 # Creating a new mod
 
-Like before, you can create a new mod with the 
+Like before, you can create a new mod with the `New Project` button. This creates a project that will be compiled as a `.package`, which is the format Spore uses for its data. The window that opens lets you decide whether you want this package project to be a new mod, or to be part of an existing mod.
+
+![imatge](https://github.com/user-attachments/assets/9657a3cb-7a52-4ed4-95f6-20641661c3b1)
+
+You must decide a name for your mod and a **unique tag**. This tag is a name that uniquely identifies your mod, and it is used by mod manager programs like the [ModAPI Launcher Kit](https://davoonline.com/sporemodder/rob55rod/ModAPI/Public/).
+
+## Connecting with GitHub
+
+When you create a new mod, a `git` repository is created in the mod folder. `git` lets you keep track of all the changes you do to your files, but initially everything is local: it is only in your computer, not yet in GitHub. In the `Git & Mod Publish` tab you have two options:
+- `Create GitHub Repository`: this will create a new repository in your GitHub account, and connect the local mod repository with it. To use this option, you must have added `SporeModder FX` to your GitHub's apps: https://github.com/apps/sporemodder-fx. This is the recommended option.
+- `Connect to Existing Repository`: if you want to create your repository manually in GitHub, or you already had a repository, you can use this option to connect it to your local mod repository. 
+
+If you connect to an existing repository, add the `spore-mod` topic to it in GitHub, so the [Spore Mod Browser](https://mods.sporecommunity.com/) can find your mod. Repositories created through SporeModder FX already have this.
+
+# Configuring the mod
+
+There are two buttons for settings now:
+- `Project -> Project Settings` decides configuration for your package project, such as the final file name.
+- `Git & Mod Publish -> Mod Properties` is where you can change what players see of your mod: the mod name, a website, a description, etc. You can also see a list of what `.package` projects and `.dll` C++ projects will get bundled with your mod.
+
+The mod properties are stored in a file called `ModInfo.xml`. If you want more advanced configuration you can edit the file manually.
+
+# Publishing the mod
+
