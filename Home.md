@@ -3,6 +3,7 @@ This wiki holds documentation about SporeModder FX and Spore modding in general.
 ## Open-source
  - [List of open-source mods](https://github.com/emd4600/SporeModder-FX/wiki/List-of-open‐source-mods)
  - [How to make an open-source mod](https://github.com/emd4600/SporeModder-FX/wiki/How-to-make-an-open‐source-mod)
+ - [GitHub Integration & Automatic Mod Publishing](https://github.com/emd4600/SporeModder-FX/wiki/GitHub-Integration-&-Automatic-Mod-Publishing)
 
 ## Introduction & SporeModder FX
  - [The Project pane](https://github.com/emd4600/SporeModder-FX/wiki/SporeModderFX:-The-Project-pane)
