@@ -116,7 +116,7 @@ Available options:
  - `-sustain <float> (<int>)`
  - `-hold <float> (<int>)`
  - `-kill (<float>)`
- - `-speedScale <float>
+ - `-speedScale <float>`
  - `-sizeScale`
  - `-areaScale`
  - `-volumeScale`
