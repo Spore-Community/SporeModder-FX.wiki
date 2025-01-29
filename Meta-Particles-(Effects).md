@@ -240,6 +240,11 @@ How the particles are aligned; by default they are always facing the camera. Thi
  - `zPole`: Always facing the Z pole (i.e. the direction that goes through the south and north pole) of the planet.
  - `sunPole`: Always facing towards the sun.
  - `cameraLocation`: Always directed towards the camera location, but not necessarily facing the camera view.
+ - `default`
+
+Additional flags for `align`:
+ - `-surface`
+ - `-parent`
 
 ***
 
