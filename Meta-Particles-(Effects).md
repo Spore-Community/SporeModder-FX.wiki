@@ -237,14 +237,14 @@ How the particles are aligned; by default they are always facing the camera. Thi
  - `dirX`: Always facing the X direction (so they will be in the YZ plane).
  - `dirY`: Always facing the Y direction (so they will be in the XZ plane).
  - `dirZ`: Always facing the Z direction (so they will be in the XY plane).
- - `zPole`: Always facing the Z pole (i.e. the direction that goes through the south and north pole) of the planet.
+ - `zPole`: Always facing the Z pole (i.e. the direction that goes through the south and north pole)
  - `sunPole`: Always facing towards the sun.
  - `cameraLocation`: Always directed towards the camera location, but not necessarily facing the camera view.
- - `default`
+ - `default`: Exact usage unknown, presumably just the same as `ground`.
 
 Additional flags for `align`:
- - `-surface`
- - `-parent`
+ - `-surface`: Seems to adjust the distributed effect's alignment to match the `surface`, if one exists.
+   - `-parent`: Unknown usage.
 
 ***
 
