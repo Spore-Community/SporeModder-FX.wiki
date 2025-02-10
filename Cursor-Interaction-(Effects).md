@@ -61,9 +61,9 @@ effect export_effect -applyCursor # the effect block that will be exported
 	# each of the following are one instance of a clickable sphere
 	# unless their interaction radii overlap, they will each only 
 	# activate when hovered
-	effect cursor_effect -offset (0,-5,0)
-	effect cursor_effect
-	effect cursor_effect -offset (0,5,0)
+	effect sphere_holder -offset (0,-5,0)
+	effect sphere_holder
+	effect sphere_holder -offset (0,5,0)
 end
 
 export export_effect
@@ -84,9 +84,9 @@ effect sphere_holder
 end
 
 effect export_effect -applyCursor
-	effect cursor_effect -offset (0,-5,0)
-	effect cursor_effect
-	effect cursor_effect -offset (0,5,0)
+	effect sphere_holder -offset (0,-5,0)
+	effect sphere_holder
+	effect sphere_holder -offset (0,5,0)
 end
 
 export export_effect
@@ -107,9 +107,9 @@ effect sphere_holder
 end
 
 effect export_effect -applyCursor
-	effect cursor_effect -offset (0,-5,0)
-	effect cursor_effect
-	effect cursor_effect -offset (0,5,0)
+	effect sphere_holder -offset (0,-5,0)
+	effect sphere_holder
+	effect sphere_holder -offset (0,5,0)
 end
 
 export export_effect
