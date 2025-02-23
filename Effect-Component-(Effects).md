@@ -45,11 +45,7 @@ export test_effect MyCustomEffect3
 
 ## Available options
 
-`-flags <bitfield>`
-
-***
-
-`-notify <messagID>`
+`-notify <messagID>` : the effect will send this message.
 
 ***
 
@@ -162,6 +158,10 @@ If this option is not specified, the default value is *1, 255*.
 `-cameraAttachedRigid`
 
 `-cameraFacing`
+
+`-clampScreenSize <float> <float>`
+
+`-noSmoothClamp`
 
 `-ignoreLength` : the effect will end whether or not this component has completed its execution.
 
