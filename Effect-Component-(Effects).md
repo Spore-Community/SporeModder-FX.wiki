@@ -49,23 +49,30 @@ export test_effect MyCustomEffect3
 
 ***
 
-`notifyMessageID <id>`
+`-notify <messagID>`
 
 ***
 
-`screenSizeRange <float> <float>`
+`-screenSizeRange <float> <float>`
 
 ***
+
+Interaction options, see [Cursor Interaction](Cursor-Interaction-(Effects)).
 
 `-toggleButtonActivate <float>`
 
-***
+`-radioButtonActivate <float>`
 
-`-toggleButton <int>`
+`-cursorActivate <float>`
+
+`-applyCursor`
 
 ***
 
 `-extendedLodWeights <float> <float> <float>`
+
+`-softLODTransition`
+
 
 ***
 
@@ -91,7 +98,7 @@ Sets the random seed that is used for this effect. Fixing the random seed (theor
 
 ### Random selection
 
-It is possible to pick one component randomly from a list. This is done with the `select` block. By default, all components listed in the `select` block will have the same probabilty of being chosen; you can change that by specifiying a probabilty (between *0.0* and *1.0*) to each individual component using the `-prob <float>` option.
+It is possible to pick one component randomly from a list. This is done with the `select` block. By default, all components listed in the `select` block will have the same probability of being chosen; you can change that by specifying a probabilty (between *0.0* and *1.0*) to each individual component using the `-prob <float>` option.
 
 ```
 effect MyEffect
@@ -122,12 +129,18 @@ If this option is not specified, the default value is *1, 255*.
 ***
 
 `-emitScaleBegin <float>`
+
 `-emitScaleEnd <float>`
+
 `-alphaScaleBegin <float>`
+
 `-alphaScaleEnd <float>`
+
 `-sizeScaleBegin <float>`
+
 `-sizeScaleEnd <float>`
-`-timeScale <float>`
+
+`-timeScale <float>` : adjust the timescale of the effect.
 
 ***
 
@@ -137,10 +150,23 @@ If this option is not specified, the default value is *1, 255*.
 
 ***
 
-`-ignoreLength`
-`-respectLength`
+`-ignoreLength` : effect will end whether or not this component has completed its execution.
+
+`-respectLength` : effect will continue until this component has completed its execution.
+
 `-ignoreParams`
+
+`-ignoreOrientation`
+
+`-orientZPole`
+
 `-rigid`
+
+`-gameTime`
+
+`-realTime`
+
+`-viewRelative` : offset coordinates are relative to the camera view.
 
 ***
 
