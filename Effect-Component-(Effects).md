@@ -73,6 +73,7 @@ Interaction options, see [Cursor Interaction](Cursor-Interaction-(Effects)).
 
 `-softLODTransition`
 
+`-hardLODTransition`
 
 ***
 
@@ -150,9 +151,23 @@ If this option is not specified, the default value is *1, 255*.
 
 ***
 
-`-ignoreLength` : effect will end whether or not this component has completed its execution.
+`-autoStop`
 
-`-respectLength` : effect will continue until this component has completed its execution.
+`-noAutoStop` : the effect will not end until manually stopped.
+
+`-hardStop`
+
+`-cameraAttached`
+
+`-cameraAttachedRigid`
+
+`-cameraFacing`
+
+`-ignoreLength` : the effect will end whether or not this component has completed its execution.
+
+`-respectLength` : the effect will continue until this component has completed its execution.
+
+`-ignoreScale`
 
 `-ignoreParams`
 
