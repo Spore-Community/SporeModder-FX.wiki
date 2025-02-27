@@ -69,6 +69,24 @@ The second argument is the attract force, in the *[0.0, 1.0]* range.
 
 ***
 
+`restrict <enum or vector3> (<float>) -bone -reverse`
+
+This attribute accepts either a vector3 or one of the following values:
+ - `inherit`
+ - `attract`
+ - `aroundBone`
+ - `alongBone`
+ - `aroundSpine`
+ - `alongSpine`
+
+If the direction is specified with a `vector3` directly, the option `-bone` can be used.
+
+The second argument is the attract force, in the *[0.0, 1.0]* range.
+
+How it differs from `attract` unknown.
+
+***
+
 `delay <float: min> <float: max>`
 
 ***
