@@ -1,1 +1,1 @@
-how do i open the wiki
+how do i undo my edit
