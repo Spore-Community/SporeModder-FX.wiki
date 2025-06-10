@@ -22,11 +22,9 @@ end
 `-diffuse <enum|colorRGB>` or `-rgb <enum|colorRGB>`
 
 Defines what channel is used as the diffuse color. It can be one of the following colors:
- - `color0`: Unknown function, appears to be matte White.
  - `color1`: Creation base color.
  - `color2`: Creation coat color.
  - `color3`: Creation detail color.
- - `color4`: Unknown function, appears to be matte Black.
 
 You can also specify a [`colorRGB`](ArgScript-Colors) value instead.
 
