@@ -83,7 +83,7 @@ If the direction is specified with a `vector3` directly, the option `-bone` can 
 
 The second argument is the attract force, in the *[0.0, 1.0]* range.
 
-How it differs from `attract` unknown.
+How it differs from `attract`, if at all, is unknown.
 
 ***
 
@@ -98,9 +98,11 @@ How it differs from `attract` unknown.
 `diffuseColor <enum or colorRGB> -identity`
 
 The color that is used for this skinpaint. It can either be a fixed color, specified as an [ArgScript Color](ArgScript-Colors), or one of the following values:
+ - `color0`: Unknown function, appears to be matte White.
  - `color1`: The base creature color.
  - `color2`: The coat creature color.
  - `color3`: The detail creature color.
+ - `color4`: Unknown function, appears to be matte Black.
  - `identity`: The identity creature color. The identity color is that special color of the creature that is used as its civilization color.
 
 If the `-identity` flag is used, this means that the color used in this skinpaint will be selected as the identity color of the creature.
@@ -186,19 +188,19 @@ end
 Each of the variables receives an operation (set, multiply, divide, add) which is only applied depending on a **range** of values which depend on the modifier type.
 
 The possible modifier types are:
- - `age`
- - `random`: The range is applied for a random number between 0 and 1.
+ - `age`: Modifies the properties of the particle depending on how much of its `life` has elapsed.
+ - `random`: The range is applied for a random number between 0.0 and 1.0.
  - `worldAngle`: Requires an additional vector3 argument, the axis of the angle. The range is applied for an angle around that axis, in degrees.
- - `worldPos`: Requires an additional vector3 argument.
+ - `worldPos`: Modifies the particle based on its position in the world rather than relative to the creature itself. Requires an additional vector3 argument.
  - `worldDist`: Requires an additional vector3 argument, the axis of the angle.
  - `boneAngle`: Requires an additional vector3 argument, the axis of the angle.
  - `bonePos`
  - `boneOffset`
  - `torsoPos`
  - `limbPos`: The range is applied for an a number between *0.0* (the start of the limb) and *1.0* (the end of the limb).
- - `limbType`
- - `region`
- - `paintMask`
+ - `limbType`: The type of limb to be modified, depending on which part caps them (Hands or Feet). -1 = Untyped Limbs (also includes torso and parts *on* the torso), 0 = Legs, 1 = Arms. All Weapon-type parts except Spit organs change untyped limbs to "Arms", limited to which segment of the limb the weapon is placed on.
+ - `region`: The regions of the creature to be modified. 0 = Torso, 1 = Limbs (refer to `limbType`), 2 = Parts.
+ - `paintMask`: Modifies the interaction with the paintable regions of parts. Range 0 to 1 is modifies only the mask itself, 2 modifies all particles on the body *except* the paint masks on parts, and 3 modifies both the masks and the body itsel.
 
 You can also use any of the variable names as modifier type. In that case, you can add the `-scale <float>` option.
 
