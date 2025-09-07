@@ -90,7 +90,7 @@ int32 modelCapabilityMouth 1
 ```
 To find what properties must be specified for each part type, the rigblock files from Core-Spore can be referenced.
 
-## <img width="30" height="30" alt="atk_strike_norm_waifu2x_art_scale" src="https://github.com/user-attachments/assets/4587a363-4d45-4471-8f6b-4a8b1ae7d4a8" /> Scaling and Transformation
+## <img width="30" height="30" alt="atk_strike_norm_waifu2x_art_scale" src="https://github.com/user-attachments/assets/4587a363-4d45-4471-8f6b-4a8b1ae7d4a8" /> Scaling and Transformations
 
 ### Scale
 
@@ -105,7 +105,7 @@ float modelMinScale 0.5
 There are also the optional properties `modelDefaultScale`, which can adjust the default size of the part when it is dragged from the palette, and `modelScale`, which applies an scaling factor to the model itself If you see the part looks too big/small by default, you can use these properties to fix it.
 _Note: Changing `modelScale` changes the size of the part for all existing creations that use it. It is recommended to adjust `modelDefaultScale` instead for any parts that have already been used on creations._
 
-### Transformations
+### Transformation
 
 These properties are optional, but they can be used to apply transformations (scale, position and rotation) to the model.
 The transformation axes in these properties correspond to the axes in blender.
@@ -206,7 +206,7 @@ key modelCenterFile creature_rigblock~!ce_sense_eye_dino_01-center
 key modelRightFile creature_rigblock~!ce_sense_eye_dino_01-symmetric
 ```
 
-An example of a symmetric part:
+An example of a symmetric part `.prop` file:
 ```
 key parent creature_rigblock~!ce_cell_movement_flagella_03
 key modelMeshLOD0 editor_rigblock~!ce_cell_movement_flagella_01-symmetric.rw4
