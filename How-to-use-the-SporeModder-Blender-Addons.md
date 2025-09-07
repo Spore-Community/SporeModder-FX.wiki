@@ -7,7 +7,7 @@ In this tutorial, we'll go through the process of creating a fully animated part
 In order to be able to easily test our model, I have created a very simple part mod example. This project only adds a new page in the *Mouths* category with a new mouth model. Notice how all files in the mod start with `CustomPartTutorial_`: that is a prefix to avoid those filenames from colliding with files in other mods. You should change that prefix to your mod name or initials, to ensure that the filenames stay unique. You can download the mod project here, you must unzip it and add it to the SporeModder FX `Projects` folder: https://mega.nz/#!fIVVGIDI!eAK8S9t7QcnkNLUmJN1VQjkxwAYoDneEo0MVDWpuvWg
 
 ## Installing the Blender addons
-1. Download the `SporeModder.Blender.2.8.Addons.zip` from the [latest release page](https://github.com/emd4600/SporeModder-Blender-Addons/releases/latest).
+1. Download the `SporeModder.Blender.3.Addons.zip` from the [latest release page](https://github.com/emd4600/SporeModder-Blender-Addons/releases/latest).
 2. Open Blender, and click the **Edit -> Preferences...** menu.
 3. In the dialog that appears, go to the **Add-ons** tab and click the **Install...** button.
 
