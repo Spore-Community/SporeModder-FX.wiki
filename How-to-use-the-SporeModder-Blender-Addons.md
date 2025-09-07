@@ -102,7 +102,7 @@ There, we are going to use the **Shape Key Editor**:
 
 ![](https://i.imgur.com/CHYUM4X.png)
 
-To create a new animation, press the **New** button. We msut give the action a name, and the name is important; I'll call it `DeformAxisForward`, which is the name used for the morph handle that goes forward. Here you have a full list of handle names.
+To create a new animation, press the **New** button. We must give the action a name, and the name is important; I'll call it `DeformAxisForward`, which is the name used for the morph handle that goes forward. Here you have a full list of handle names.
 It's important that you press the shield button next to the name, otherwise the animation might not get saved:
 
 ![](https://i.imgur.com/7xc0OVz.png)
@@ -158,9 +158,9 @@ So, how do we create a skeleton?
 
 ![](https://i.imgur.com/ArH1yNJ.png)
 
-3. Press Tab to enter into *Edit Mode*. A bone has two parts: the thick extreme is the *head*, the thin extreme is the *tail*. You can move it using the same controls used when editing vertices, jsut remember that the *head* of the *root* bone must be at the origin. If you press `E`, a new bone will *extrude* from the selected bone, which will be its parent. Using this you can create something that would resemble the bones of your part.
+3. Press Tab to enter into *Edit Mode*. A bone has two parts: the thick extreme is the *head*, the thin extreme is the *tail*. You can move it using the same controls used when editing vertices, just remember that the *head* of the *root* bone must be at the origin. If you press `E`, a new bone will *extrude* from the selected bone, which will be its parent. Using this you can create something that would resemble the bones of your part.
 
-Keep in mind that the skeleton does not need to be realistic, but practical. You sould use as few bones as possible as long as you can still animate them correctly. I will go with this simple setup: 
+Keep in mind that the skeleton does not need to be realistic, but practical. You should use as few bones as possible as long as you can still animate them correctly. I will go with this simple setup: 
 
 ![](https://i.imgur.com/6z0FvST.png)
 
