@@ -3,7 +3,7 @@ This tutorial assumes you already have a `RW4` model for the part; if you don't,
 
 **Rigblock** files define the properties for the part, such as the model and textures they use, the name, abilities, cost, etc; they are [Property Lists (`.prop`)](https://github.com/Emd4600/SporeModder-FX/wiki/Property-Lists-(.prop)), this page assumes you already have some familiarity with that format.
 
-Part rigblock files usually go in the `creature_rigblock~`, `building_rigblock~`, etc folders. They are typically named in the format `ce_part_name_01.prop.prop_t`, where `ce` is the editor prefix, `part` is the part type (eg. mouth, details), `name` is the row of the part, and the number suffix is the position in the row. This convention is not enforced, but can be helpful for organization.
+Part rigblock files usually go in the `creature_rigblock~`, `building_rigblock~`, etc folders. They are typically named in the format `ce_part_name_01.prop.prop_t`, where `ce` is the editor prefix, `part` is the part type (eg. mouth, details), `name` is the row of the part (eg. radial, bird), and the number suffix is the position in that row. This convention is not enforced, but can be helpful for organization.
 
 It is also recommended you use a prefix (your mod name, for example) in your new file names so they don't collide with other mods.
 
