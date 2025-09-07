@@ -1,12 +1,12 @@
 This is a small guide to show you how to create a part definition (rigblock) for your custom parts. This tutorial assumes you already have a `RW4` model for the part; if you don't, go check the [Blender add-ons tutorial](https://github.com/emd4600/SporeModder-FX/wiki/How-to-use-the-SporeModder-Blender-Addons).
 
-Rigblock files define the properties for the part, such as the model and textures they use, the name, abilities, cost, etc; they are [Property Lists (`.prop`)](https://github.com/Emd4600/SporeModder-FX/wiki/Property-Lists-(.prop)), this page assumes you already have some familiarity with that format.
+**Rigblock** files define the properties for the part, such as the model and textures they use, the name, abilities, cost, etc; they are [Property Lists (`.prop`)](https://github.com/Emd4600/SporeModder-FX/wiki/Property-Lists-(.prop)), this page assumes you already have some familiarity with that format.
 
-Part rigblock files usually go in the `creature_rigblock~`, `building_rigblock~`, etc folders. 
+Part rigblock files usually go in the `creature_rigblock~`, `building_rigblock~`, etc folders, and are typically named in the format `ce_part_name_01`, where `ce` is the editor prefix, `part` is the part type (eg. mouth, details), `name` is the row of the part, and the number suffix is the position in the row. This convention is not enforced, but can be helpful for organization.
 
-Remember it's recommended you use a prefix (your mod name, for example) in your new file names so they don't collide with other mods.
+It is also recommended you use a prefix (your mod name, for example) in your new file names so they don't collide with other mods.
 
-Once you have created your parts, check this tutorial to ensure they get saved: ["Saving with custom parts"](https://github.com/emd4600/SporeModder-FX/wiki/Saving-with-custom-parts:-editor-keys).
+Once you have created your parts, check this tutorial to ensure they can be saved: ["Saving with custom parts"](https://github.com/emd4600/SporeModder-FX/wiki/Saving-with-custom-parts:-editor-keys).
 
 You can also generate a thumbnail icon for your part: ["Generating perfect part thumbnails"](https://github.com/emd4600/SporeModder-FX/wiki/How-to:-Generate-perfect-part-thumbnails).
 
@@ -17,7 +17,7 @@ The first thing to do is choose the part type. Is it a mouth, a grasper? A roof,
 key parent CreatureEditorTemplates!CreatureMouthCarnivoreTemplate
 ```
 
-## Model and textures
+## <img width="30" height="30" alt="abilities_wiki" src="https://github.com/user-attachments/assets/2634a94b-8f03-416b-b837-a23525be1af4" /> Model and textures
 
 ### Model
 
@@ -29,9 +29,9 @@ key modelMeshLOD0 editor_rigblocks~!ce_mouth_jaw_carnivore_02.rw4
 ### Textures (for creatures, cells and plants)
 
 Creatures, cells and plants use a certain texture system known as `skinpaint`. Each part has to provide 3 different textures:
- - **Diffuse**: The diffuse map is just the raw color that gets applied to the model.
+ - **Diffuse**: The diffuse map is just the raw color that gets applied to the model. The alpha of this channel is used to specify where the skin texture shows through the model: `white -> texture, black -> skin paint`. _Note: The rw4 model path can also be use here in place of a texture, if the model is exported with the diffuse texture as the material._
  - **SpecBump**: The alpha channel of this texture is used to define *specularity*, that is, which areas of your model look brighter. The color of the texture is used to simulate bumpiness for the model.
- - **TintMask**: This texture is used to decide which regions of the model use the creature base/coat/detail paint. In order to understand this texture, you have to look at each color channel individually: `red -> base, green -> coat, blue -> detail`
+ - **TintMask**: This texture is used to decide which regions of the model use the creature base/coat/detail paint. In order to understand this texture, you have to look at each color channel individually: `red -> base, green -> coat, blue -> detail, alpha -> identity (recolors in tribe-space stages)`
 
 Part skin textures are usually placed in the `skinPaint_texture~` folder. They use the `DDS` format, which you can export with Gimp or Photoshop (with a plugin). When you save the file, you must specify the extension to be `.rw4.dds` so SporeModder FX can convert it to Spore's format.
 
@@ -43,7 +43,9 @@ key skinpaintSpecBumpTexture skinPaint_texture~!ce_mouth_jaw_carnivore_02__specB
 key skinpaintTintMaskTexture skinPaint_texture~!ce_mouth_jaw_carnivore_02__tintMask.rw4
 ```
 
-## Name
+Additionally, the property `bool skinpaintIgnoreParticles true` can be used to disable the skinpaint texture from being used at the base of the part. With this property set to `true`, only the color will be used in that region.
+
+## <img width="30" height="30" alt="abilities_wiki" src="https://github.com/user-attachments/assets/0029bdec-2b33-40a0-a892-94b71b1f85a2" /> Name
 
 The name displayed in the part is controlled by the `blockName` property. 
 ```
@@ -59,15 +61,27 @@ texts blockName
 end
 ```
 
-## Abilities
+## <img width="30" height="30" alt="atk_strike_norm_waifu2x_art_scale" src="https://github.com/user-attachments/assets/c61c4114-978e-4ee4-9adb-25edf4df012e" /> Abilities
 
 In this file you can define the abilities your part has. Each ability has an `int32` property associated with it; just add that property specifying the ability level. Check this [List of Part Capabilities](List-of-Part-Capabilities). For example, vocalize level 1 and bite level 3:
 ```
 int32 modelCapabilityVocalize 1
 int32 modelCapabilityBite 3
 ```
+Some parts require certain capabilities in order to animate. For example, all eyes specify these properties:
+```
+int32 modelCapabilityEye 1
+int32 modelCapabilitySense 1
+```
+And all mouths specify this: 
+```
+int32 modelCapabilityMouth 1
+```
+To find what properties must be specified for each part type, the rigblock files from Core-Spore can be referenced.
 
-## Scaling
+## <img width="30" height="30" alt="atk_strike_norm_waifu2x_art_scale" src="https://github.com/user-attachments/assets/4587a363-4d45-4471-8f6b-4a8b1ae7d4a8" /> Scaling and Transformation
+
+### Scale
 
 With the `modelMaxScale` and `modelMinScale` you can control how much the user can scale the part. The base value is 1.0; a max scale of 2.0, for example, means the part can be scaled up to twice its size; a min scale of 0.2 means the part can be scaled down only to 1/5 of its size.
 For example:
@@ -76,18 +90,21 @@ float modelMaxScale 2
 float modelMinScale 0.5
 ```
 
-There's also the property `modelScale`, which applies an scaling factor to the model itself. If you see the part looks too big/small by default, you can use this property to fix it.
 
-## Transformations
+There are also the optional properties `modelDefaultScale`, which can adjust the default size of the part when it is dragged from the palette, and `modelScale`, which applies an scaling factor to the model itself If you see the part looks too big/small by default, you can use these properties to fix it.
+_Note: Changing `modelScale` changes the size of the part for all existing creations that use it. It is recommended to adjust `modelDefaultScale` instead for any parts that have already been used on creations._
 
-These things are optional, but sometimes they are useful. It is possible to apply transformations (scale, position and rotation) to the model.
+### Transformations
+
+These properties are optional, but they can be used to apply transformations (scale, position and rotation) to the model.
+The transformation axes in these properties correspond to the axes in blender.
 ```
-float modelScale 2.0  # make the model twice as big
-vector3 modelOffset (0, 0, 1.5)  # move model 1.5 units upwards
-vector3 modelRotation (90, 0, 0)  # rotation 90 degrees on the X axis
+float modelScale 2.0  # make the model twice as large
+vector3 modelOffset (0, 0, 1.5)   # move model 1.5 units upwards
+vector3 modelRotation (90, 0, 0)   # rotation 90 degrees on the X axis
 ```
 
-## Effects
+## <img width="30" height="30" alt="atk_strike_norm_waifu2x_art_scale" src="https://github.com/user-attachments/assets/a33d96df-e997-4e96-8f62-c7f53aa513b9" /> Effects
 
 It's possible to add effects to your parts. Use `modelEffect` to list all the effects you want to display in the model; `modelRuntimeEffect` is the same, but those will be the effects shown in-game.
 ```
@@ -99,7 +116,49 @@ keys modelRuntimeEffect
 end
 ``` 
 
-## Additional properties
+## <img width="30" height="30" alt="atk_strike_norm_waifu2x_art_scale" src="https://github.com/user-attachments/assets/826e7970-b1c0-4f16-95a3-6a87e43dcd43" /> Audio
+For mouths and feet, you will also want to configure the audio that they play for vocalization or footsteps.
+To configure the voice, you can specify the mouth type and mouth priority:
+```
+key mouthtype ROA
+float mouthPriority 1
+```
+To configure the footsteps, you can specify the foot type:
+```
+key foottype paw
+```
+
+Without the `mouthtype` or `foottype` keys defined, a mouth or foot will make no sound.
+
+`mouthtype` is a 3 letter key that follows the format of `Type, Diet, Variant` to define the voice.
+
+ - **Type**: The `Type` is typically the first letter of a Core-Spore mouth's file signifier (eg. ce_mouth_* `Radial`, `Bird`, `Jaw`, etc)
+ - **Diet**: The `Diet` can be `C, O, H` for Carnivore, Omnivore, or Herbivore, and usually also corresponds to a Core-Spore mouth's diet signifier (eg. ce_mouth_jaw_`diet`), though for the omnivore bird voice, the diet signifier should be `C` rather than `O`.
+ - **Variant**: The `Variant` can be `A, B, C, D`, but has no affect on the voice in base game Spore, as there are no variants specified. As this may be changed by mods, it is best to default to `A`.
+
+So, a mouthtype key of `ROA` will give a mouth the **R**adial **O**mnivore **A** type voice.
+
+The key `mouthPriority` is used to specify which mouths take priority in determining the civilized voice. A higher value means that mouth's corresponding civ voice will take priority. Typically in spore, mouth priority follows this pattern:
+```
+"Insect" civ voice -> mouthPriority 1
+"Bird" civ voice -> mouthPriority 2
+"Mammal" civ voice -> mouthPriority 3
+```
+
+`foottype` is a word key that can be any item of these values:
+```
+bird
+hoof
+spike
+paw
+bare
+sucker
+```
+
+A full list of mouth and foot types is available in `system.soundProp.prop_t`, and what mouth types correspond to what civilized voices is available in `base.soundProp.prop_t` (both in the `Spore Audio` package).
+
+
+## <img width="30" height="30" alt="abilities_wiki" src="https://github.com/user-attachments/assets/5f5deb2b-f686-4203-a554-1f497a87b3f0" /> Additional properties
 
 If you want your part to feel more integrated into spore, it's good to keep gameplay in mind. Add a price for it:
 ```
@@ -116,11 +175,26 @@ I don't know if this has any effect, but it might be a good idea to specify how 
 int32 modelRunTimeBoneCount 9
 ```
 
-For audio purposes, you might also want to take a look at the `foottype`, `weapontype`, `mouthtype` and `mouthPriority` properties. Their usage is quite unknown, however, so you will have to look at existing Spore parts.
+How easily your part unlocks ingame can be defined through the `itemUnlock` properties. Here is an example of some typical values:
+```
+float itemUnlockFindPercentage 0.99   # 1 = will always unlock next, 0 = will never unlock
+int32 itemUnlockLevel 1   # corresponds to position in the parts row, usually 1-4
+```
+To optionally change the effect that shows ingame when unlocking the part, `itemUnlockEffect` can be set. 
 
-## Symmetries
+## <img width="30" height="30" alt="abilities_wiki" src="https://github.com/user-attachments/assets/f2092508-ec34-46c2-8e3a-edaf9deadfd7" /> Symmetry
 
-Creature parts can have different versions depending on whether they are on the left, right, or center side of the creature. There's one main rigblock file, the one you put into the palette page; then that part, using the `modelCenterFile`, `modelRightFile` and `modelLeftFile`, specifies other rigblock `.prop` files to be used. These symmetric parts usually set the base part as a parent, and only change a few properties like the rotation or the model.
+Creature parts can have different versions depending on whether they are on the left, right, or center side of the creature.
+
+The rigblock file you have created using this tutorial is the base file, where the general properties of the part are defined. In that file, symmetric variants can be defined using the properties `modelCenterFile`, `modelRightFile`, and `modelLeftFile`, which point to another rigblock `.prop` files to be used as that symmetric variant. These symmetric part files use the base part file as a parent, and only change a few properties like the rotation or the model.
+
+Typically, the `modelLeftFile` is set to the path of the base file, and the `modelRightFile` is set to a file suffixed with `-symmetric`. `modelCenterFile` files are primarily used for eye parts, and are usually suffixed with `-center` (or `_center`).
+```
+key modelLeftFile creature_rigblock~!ce_sense_eye_dino_01
+key modelCenterFile creature_rigblock~!ce_sense_eye_dino_01-center
+key modelRightFile creature_rigblock~!ce_sense_eye_dino_01-symmetric
+```
+
 An example of a symmetric part:
 ```
 key parent creature_rigblock~!ce_cell_movement_flagella_03
