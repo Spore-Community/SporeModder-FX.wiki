@@ -211,3 +211,5 @@ An example of a symmetric part `.prop` file:
 key parent creature_rigblock~!ce_cell_movement_flagella_03
 key modelMeshLOD0 editor_rigblock~!ce_cell_movement_flagella_01-symmetric.rw4
 ```
+
+Note that in Spore, the symmetric part file is usually the one added to the items page, in order to make the parts face the correct direction visually.
