@@ -54,7 +54,10 @@ key skinpaintSpecBumpTexture skinPaint_texture~!ce_mouth_jaw_carnivore_02__specB
 key skinpaintTintMaskTexture skinPaint_texture~!ce_mouth_jaw_carnivore_02__tintMask.rw4
 ```
 
-Additionally, the property `bool skinpaintIgnoreParticles true` can be used to disable the skinpaint texture from being used at the base of the part. With this property set to `true`, only the color will be used in that region.
+### Additional Properties
+
+The property `bool skinpaintIgnoreParticles true` can be used to disable the skinpaint texture from being used at the base of the part. With this property set to `true`, only the color will be used in that region.
+The property `float skinpaintMaxOcclusion 0.5` can be used to adjust how much ambient occlusion shadowing will apply to this part. A value of `0` can be used to disable ambient occlusion baking.
 
 ## <img width="30" height="30" alt="abilities_wiki" src="https://github.com/user-attachments/assets/0029bdec-2b33-40a0-a892-94b71b1f85a2" /> Name
 
