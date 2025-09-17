@@ -83,7 +83,7 @@ The purpose of the initial value is unknown. To give a part one of these abiliti
 * 🟥`modelCapabilityCellSpike`
 * 🟥`modelCapabilityCellPoison`
 * 🟥`modelCapabilityCellElectric`
-* 🟥`modelCapabilityCellWeaponCharging` (electric, creature part versions only)
+* 🟥`modelCapabilityCellWeaponCharging` (electric and poison, creature part versions only)
 
 
 ## Captains
