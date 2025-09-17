@@ -45,7 +45,7 @@ The purpose of the initial value is unknown. To give a part one of these abiliti
 
 * `modelCapabilitySpine`
 * `modelCapabilityMouth`
-* `modelCapabilityEye` (sight + part behavior)
+* `modelCapabilityEye`
 * `modelCapabilityEar`
 * `modelCapabilityGrasper`
 * `modelCapabilityFoot`
