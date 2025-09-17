@@ -1,32 +1,52 @@
-List of all available part capabilities, classified by the creation type. All the items in this list are `int32` properties; the value is the level of the ability. Add them in your part rigblock files like this:
+List of all available part capabilities, classified by the creation type and usage. Capabilities are used to define both ability stats and part behaviors, so it is recommended to reference existing Spore parts to ensure your part is working correctly.
+
+Most* of the items in this list are `int32` properties; the value is the level of the ability. Add them in your part rigblock files like this:
 ```
 int32 modelCapabilityVocalize 3
 ```
+\*_Note:_ Captain abilities that are upgradeable with the power handle must be used as `vector3` properties, where the 2nd and 3rd values are the minimum and maximum values respectively, like so:
+```
+vector3 modelCapabilityAdventurerEnergyBlade (2, 1, 3)
+```
+The purpose of the initial value is unknown. To give a part one of these abilities at a flat, non-upgradeable stat level, all of the 3 values should be set to the desired level. Capabilities below marked with (v3) must use this format.
 
 ## Creatures
 
-* `modelCapabilityBash`
-* `modelCapabilityBite`
-* `modelCapabilityBlock`
-* `modelCapabilityCall`
+### Abilities
+
 * `modelCapabilityCarnivorous`
+* `modelCapabilityHerbivorous`
+
+* `modelCapabilityCall`
+* `modelCapabilityJump`
+* `modelCapabilityGrasper` (graspers + part behavior)
+* `modelCapabilityGlide`
+* `modelCapabilityStealth` (sneak)
+* `modelCapabilitySprint`
+* `modelCapabilityEye` (sight + part behavior)
+
+* `modelCapabilityBite`
 * `modelCapabilityCharge`
-* `modelCapabilityCreatureSpeed`
-* `modelCapabilityCuteness`
+* `modelCapabilityStrike`
+* `modelCapabilitySpit`
+
+* `modelCapabilityVocalize` (sing)
 * `modelCapabilityDance`
+* `modelCapabilityPosture` (pose)
+* `modelCapabilityFlaunt` (charm)
+
+* `modelCapabilityCreatureSpeed` (speed)
+* `modelCapabilityHealth`
+
+### Part Behaviors
+
+* `modelCapabilityBash`
+* `modelCapabilityCuteness`
 * `modelCapabilityDayVision`
 * `modelCapabilityDetail`
 * `modelCapabilityEar`
-* `modelCapabilityEye`
 * `modelCapabilityFin`
-* `modelCapabilityFlaunt`
 * `modelCapabilityFoot`
-* `modelCapabilityFruit`
-* `modelCapabilityGlide`
-* `modelCapabilityGrasper`
-* `modelCapabilityHealth`
-* `modelCapabilityHerbivorous`
-* `modelCapabilityJump`
 * `modelCapabilityLimb`
 * `modelCapabilityLiquid`
 * `modelCapabilityMean`
@@ -34,16 +54,10 @@ int32 modelCapabilityVocalize 3
 * `modelCapabilityNightVision`
 * `modelCapabilityNoStretch`
 * `modelCapabilityPoke`
-* `modelCapabilityPosture`
 * `modelCapabilitySense`
 * `modelCapabilitySlash`
 * `modelCapabilitySocial`
 * `modelCapabilitySpine`
-* `modelCapabilitySpit`
-* `modelCapabilitySprint`
-* `modelCapabilityStealth`
-* `modelCapabilityStrike`
-* `modelCapabilityVocalize`
 * `modelCapabilityWing`
 
 ## Cells
@@ -66,40 +80,40 @@ int32 modelCapabilityVocalize 3
 
 ## Captains
 
-* `modelCapabilityEnergyRegen`
-* `modelCapabilityAdventurerAbsorptionShield`
-* `modelCapabilityAdventurerBattleArmor`
-* `modelCapabilityAdventurerConfettiPose`
-* `modelCapabilityAdventurerEnergyBlade`
-* `modelCapabilityAdventurerEnergyStorage`
-* `modelCapabilityAdventurerFreeze`
-* `modelCapabilityAdventurerGracefulWaltz`
-* `modelCapabilityAdventurerHarmoniousSong`
-* `modelCapabilityAdventurerHealthBonus`
-* `modelCapabilityAdventurerHealthRegen`
-* `modelCapabilityAdventurerHoloCharm`
-* `modelCapabilityAdventurerHover`
-* `modelCapabilityAdventurerInspiringSong`
-* `modelCapabilityAdventurerJumpJet`
-* `modelCapabilityAdventurerLightningSword`
-* `modelCapabilityAdventurerMindMeld`
-* `modelCapabilityAdventurerMissile`
+* `modelCapabilityAdventurerEnergyBlade` (v3)
+* `modelCapabilityAdventurerPulseGun` (v3)
+* `modelCapabilityAdventurerLightningSword` (v3)
+* `modelCapabilityAdventurerMissile` (v3)
 * `modelCapabilityAdventurerPoisonBlade`
-* `modelCapabilityAdventurerPoweredArmor`
-* `modelCapabilityAdventurerPulseGun`
-* `modelCapabilityAdventurerRadiantPose`
-* `modelCapabilityAdventurerRoyalCharm`
-* `modelCapabilityAdventurerShieldGenerator`
-* `modelCapabilityAdventurerSprintBurst`
-* `modelCapabilityAdventurerStealthField`
-* `modelCapabilityAdventurerStunningDance`
 * `modelCapabilityAdventurerSummonSwarm`
+* `modelCapabilityAdventurerFreeze`
+* `modelCapabilityAdventurerMindMeld`
+* `modelCapabilityEnergyRegen`
+* `modelCapabilityAdventurerEnergyStorage`
+* `modelCapabilityAdventurerHealthRegen`
+* `modelCapabilityAdventurerHealthBonus`
+* `modelCapabilityAdventurerHarmoniousSong`
+* `modelCapabilityAdventurerGracefulWaltz`
+* `modelCapabilityAdventurerRoyalCharm`
+* `modelCapabilityAdventurerRadiantPose`
+* `modelCapabilityAdventurerInspiringSong` (v3)
+* `modelCapabilityAdventurerStunningDance` (v3)
+* `modelCapabilityAdventurerHoloCharm` (v3)
+* `modelCapabilityAdventurerConfettiPose` (v3)
+* `modelCapabilityAdventurerSprintBurst`
+* `modelCapabilityAdventurerHover`
+* `modelCapabilityAdventurerStealthField`
+* `modelCapabilityAdventurerJumpJet`
+* `modelCapabilityAdventurerBattleArmor`
+* `modelCapabilityAdventurerShieldGenerator`
+* `modelCapabilityAdventurerPoweredArmor`
+* `modelCapabilityAdventurerAbsorptionShield`
 
 ## Tribal Accessories
 
 * `modelCapabilityTribeArmor`
 * `modelCapabilityTribeAttack`
-* `modelCapabilityTribeFishing`
+* `modelCapabilityTribeFishing` (unused)
 * `modelCapabilityTribeGather`
 * `modelCapabilityTribeSocial`
 
@@ -112,6 +126,7 @@ int32 modelCapabilityVocalize 3
 * `modelCapabilityMilitaryPower`
 * `modelCapabilityEconomicPower`
 
-## Plants
+## Flora
 
-* `modelCapabilityPerch`
+* `modelCapabilityPerch` (unused)
+* `modelCapabilityFruit` (grows fruit from this part)
