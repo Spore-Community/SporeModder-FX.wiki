@@ -19,7 +19,7 @@ The purpose of the initial value is unknown. To give a part one of these abiliti
 
 * 🟦`modelCapabilityCall`
 * 🟦`modelCapabilityJump`
-* 🟦`modelCapabilityGrasper` (graspers + part behavior)
+* 🟦`modelCapabilityGrasper` (graspers + hand part behavior)
 * 🟦`modelCapabilityGlide`
 * 🟦`modelCapabilityStealth` (sneak)
 * 🟦`modelCapabilitySprint`
