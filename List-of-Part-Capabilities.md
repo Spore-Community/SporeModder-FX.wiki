@@ -62,25 +62,29 @@ The purpose of the initial value is unknown. To give a part one of these abiliti
 * `modelCapabilitySocial` (affects spawn chance?)
 * `modelCapabilityNightVision` (unused)
 * `modelCapabilityDayVision` (unused)
-* `modelCapabilityNoStretch`
+* `modelCapabilityNoStretch` (used for model limbs to prevent stretching with IK)
 
 ## Cells
 
-* `modelCapabilityCellCilia`
-* `modelCapabilityCellElectric`
-* `modelCapabilityCellEye`
-* `modelCapabilityCellFilter`
-* `modelCapabilityCellFlagella`
-* `modelCapabilityCellGameSpeed`
-* `modelCapabilityCellJaw`
-* `modelCapabilityCellJet`
 * `modelCapabilityCellMouth`
-* `modelCapabilityCellMovement`
-* `modelCapabilityCellPoison`
-* `modelCapabilityCellPoker`
-* `modelCapabilityCellSpike`
-* `modelCapabilityCellWeapon`
-* `modelCapabilityCellWeaponCharging`
+* 🟩`modelCapabilityCellFilter`
+* 🟥`modelCapabilityCellJaw`
+* 🟦`modelCapabilityCellPoker`
+
+* 🟦`modelCapabilityCellEye`
+* 🟦`modelCapabilityCellGameSpeed`
+* 🟦`modelCapabilityCellMovement`
+
+* 🟦`modelCapabilityCellFlagella`
+* 🟦`modelCapabilityCellCilia`
+* 🟦`modelCapabilityCellJet`
+
+* 🟥`modelCapabilityCellElectric`
+* 🟥`modelCapabilityCellWeapon`
+* 🟥`modelCapabilityCellSpike`
+* 🟥`modelCapabilityCellPoison`
+* 🟥`modelCapabilityCellWeaponCharging`
+
 
 ## Captains
 
@@ -123,9 +127,8 @@ The purpose of the initial value is unknown. To give a part one of these abiliti
 
 ## Vehicles
 
-* `modelCapabilityDefense`
-* `modelCapabilitySpeed`
-* `modelCapabilityPower`
+* 🟩`modelCapabilityDefense`
+* 🟦`modelCapabilitySpeed`
 * 🟩`modelCapabilityReligiousPower`
 * 🟥`modelCapabilityMilitaryPower`
 * 🟦`modelCapabilityEconomicPower`
