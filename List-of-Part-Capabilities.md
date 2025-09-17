@@ -71,19 +71,19 @@ The purpose of the initial value is unknown. To give a part one of these abiliti
 * 🟥`modelCapabilityCellJaw`
 * 🟦`modelCapabilityCellPoker`
 
-* 🟦`modelCapabilityCellEye`
+* `modelCapabilityCellEye`
+* `modelCapabilityCellMovement`
 * 🟦`modelCapabilityCellGameSpeed`
-* 🟦`modelCapabilityCellMovement`
 
 * 🟦`modelCapabilityCellFlagella`
 * 🟦`modelCapabilityCellCilia`
 * 🟦`modelCapabilityCellJet`
 
-* 🟥`modelCapabilityCellElectric`
-* 🟥`modelCapabilityCellWeapon`
+* `modelCapabilityCellWeapon`
 * 🟥`modelCapabilityCellSpike`
 * 🟥`modelCapabilityCellPoison`
-* 🟥`modelCapabilityCellWeaponCharging`
+* 🟥`modelCapabilityCellElectric`
+* 🟥`modelCapabilityCellWeaponCharging` (electric, creature part versions only)
 
 
 ## Captains
