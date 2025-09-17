@@ -14,51 +14,55 @@ The purpose of the initial value is unknown. To give a part one of these abiliti
 
 ### Abilities
 
-* `modelCapabilityCarnivorous`
-* `modelCapabilityHerbivorous`
+* 🟥`modelCapabilityCarnivorous`
+* 🟩`modelCapabilityHerbivorous`
 
-* `modelCapabilityCall`
-* `modelCapabilityJump`
-* `modelCapabilityGrasper` (graspers + part behavior)
-* `modelCapabilityGlide`
-* `modelCapabilityStealth` (sneak)
-* `modelCapabilitySprint`
-* `modelCapabilityEye` (sight + part behavior)
+* 🟦`modelCapabilityCall`
+* 🟦`modelCapabilityJump`
+* 🟦`modelCapabilityGrasper` (graspers + part behavior)
+* 🟦`modelCapabilityGlide`
+* 🟦`modelCapabilityStealth` (sneak)
+* 🟦`modelCapabilitySprint`
+* 🟦`modelCapabilitySense` (sight)
 
-* `modelCapabilityBite`
-* `modelCapabilityCharge`
-* `modelCapabilityStrike`
-* `modelCapabilitySpit`
+* 🟥`modelCapabilityBite`
+* 🟥`modelCapabilityCharge`
+* 🟥`modelCapabilityStrike`
+* 🟥`modelCapabilitySpit`
 
-* `modelCapabilityVocalize` (sing)
-* `modelCapabilityDance`
-* `modelCapabilityPosture` (pose)
-* `modelCapabilityFlaunt` (charm)
+* 🟩`modelCapabilityVocalize` (sing)
+* 🟩`modelCapabilityDance`
+* 🟩`modelCapabilityPosture` (pose)
+* 🟩`modelCapabilityFlaunt` (charm)
 
-* `modelCapabilityCreatureSpeed` (speed)
-* `modelCapabilityHealth`
+* 🟨`modelCapabilityCreatureSpeed` (speed)
+* 🟨`modelCapabilityHealth`
 
 ### Part Behaviors
 
-* `modelCapabilityBash`
-* `modelCapabilityCuteness`
-* `modelCapabilityDayVision`
-* `modelCapabilityDetail`
+* `modelCapabilityCuteness` (affects editor music, spawn chance)
+* `modelCapabilityMean` (affects editor music, spawn chance)
+
+* `modelCapabilitySpine`
+* `modelCapabilityMouth`
+* `modelCapabilityEye` (sight + part behavior)
 * `modelCapabilityEar`
-* `modelCapabilityFin`
+* `modelCapabilityGrasper`
 * `modelCapabilityFoot`
 * `modelCapabilityLimb`
-* `modelCapabilityLiquid`
-* `modelCapabilityMean`
-* `modelCapabilityMouth`
-* `modelCapabilityNightVision`
-* `modelCapabilityNoStretch`
-* `modelCapabilityPoke`
-* `modelCapabilitySense`
-* `modelCapabilitySlash`
-* `modelCapabilitySocial`
-* `modelCapabilitySpine`
+* `modelCapabilityFin`
 * `modelCapabilityWing`
+
+* `modelCapabilityPoke` (horns)
+* `modelCapabilityLiquid` (spit row 1)
+* `modelCapabilitySolid` (spit row 2)
+* `modelCapabilityBash` (club parts)
+* `modelCapabilitySlash` (striker parts)
+
+* `modelCapabilitySocial` (affects spawn chance?)
+* `modelCapabilityNightVision` (unused)
+* `modelCapabilityDayVision` (unused)
+* `modelCapabilityNoStretch`
 
 ## Cells
 
@@ -80,51 +84,51 @@ The purpose of the initial value is unknown. To give a part one of these abiliti
 
 ## Captains
 
-* `modelCapabilityAdventurerEnergyBlade` (v3)
-* `modelCapabilityAdventurerPulseGun` (v3)
-* `modelCapabilityAdventurerLightningSword` (v3)
-* `modelCapabilityAdventurerMissile` (v3)
-* `modelCapabilityAdventurerPoisonBlade`
-* `modelCapabilityAdventurerSummonSwarm`
-* `modelCapabilityAdventurerFreeze`
-* `modelCapabilityAdventurerMindMeld`
-* `modelCapabilityEnergyRegen`
-* `modelCapabilityAdventurerEnergyStorage`
-* `modelCapabilityAdventurerHealthRegen`
-* `modelCapabilityAdventurerHealthBonus`
-* `modelCapabilityAdventurerHarmoniousSong`
-* `modelCapabilityAdventurerGracefulWaltz`
-* `modelCapabilityAdventurerRoyalCharm`
-* `modelCapabilityAdventurerRadiantPose`
-* `modelCapabilityAdventurerInspiringSong` (v3)
-* `modelCapabilityAdventurerStunningDance` (v3)
-* `modelCapabilityAdventurerHoloCharm` (v3)
-* `modelCapabilityAdventurerConfettiPose` (v3)
-* `modelCapabilityAdventurerSprintBurst`
-* `modelCapabilityAdventurerHover`
-* `modelCapabilityAdventurerStealthField`
-* `modelCapabilityAdventurerJumpJet`
-* `modelCapabilityAdventurerBattleArmor`
-* `modelCapabilityAdventurerShieldGenerator`
-* `modelCapabilityAdventurerPoweredArmor`
-* `modelCapabilityAdventurerAbsorptionShield`
+* 🟥`modelCapabilityAdventurerEnergyBlade` (v3)
+* 🟥`modelCapabilityAdventurerPulseGun` (v3)
+* 🟥`modelCapabilityAdventurerLightningSword` (v3)
+* 🟥`modelCapabilityAdventurerMissile` (v3)
+* 🟥`modelCapabilityAdventurerPoisonBlade`
+* 🟥`modelCapabilityAdventurerSummonSwarm`
+* 🟥`modelCapabilityAdventurerFreeze`
+* 🟥`modelCapabilityAdventurerMindMeld`
+* 🟨`modelCapabilityEnergyRegen`
+* 🟨`modelCapabilityAdventurerEnergyStorage`
+* 🟨`modelCapabilityAdventurerHealthRegen`
+* 🟨`modelCapabilityAdventurerHealthBonus`
+* 🟩`modelCapabilityAdventurerHarmoniousSong`
+* 🟩`modelCapabilityAdventurerGracefulWaltz`
+* 🟩`modelCapabilityAdventurerRoyalCharm`
+* 🟩`modelCapabilityAdventurerRadiantPose`
+* 🟩`modelCapabilityAdventurerInspiringSong` (v3)
+* 🟩`modelCapabilityAdventurerStunningDance` (v3)
+* 🟩`modelCapabilityAdventurerHoloCharm` (v3)
+* 🟩`modelCapabilityAdventurerConfettiPose` (v3)
+* 🟦`modelCapabilityAdventurerSprintBurst`
+* 🟦`modelCapabilityAdventurerHover`
+* 🟦`modelCapabilityAdventurerStealthField`
+* 🟦`modelCapabilityAdventurerJumpJet`
+* 🟨`modelCapabilityAdventurerBattleArmor`
+* 🟨`modelCapabilityAdventurerShieldGenerator`
+* 🟨`modelCapabilityAdventurerPoweredArmor`
+* 🟨`modelCapabilityAdventurerAbsorptionShield`
 
 ## Tribal Accessories
 
-* `modelCapabilityTribeArmor`
-* `modelCapabilityTribeAttack`
-* `modelCapabilityTribeFishing` (unused)
-* `modelCapabilityTribeGather`
-* `modelCapabilityTribeSocial`
+* 🟨`modelCapabilityTribeArmor`
+* 🟥`modelCapabilityTribeAttack`
+* 🟦`modelCapabilityTribeFishing` (unused)
+* 🟦`modelCapabilityTribeGather`
+* 🟩`modelCapabilityTribeSocial`
 
 ## Vehicles
 
 * `modelCapabilityDefense`
 * `modelCapabilitySpeed`
 * `modelCapabilityPower`
-* `modelCapabilityReligiousPower`
-* `modelCapabilityMilitaryPower`
-* `modelCapabilityEconomicPower`
+* 🟩`modelCapabilityReligiousPower`
+* 🟥`modelCapabilityMilitaryPower`
+* 🟦`modelCapabilityEconomicPower`
 
 ## Flora
 
