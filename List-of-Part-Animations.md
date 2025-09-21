@@ -29,7 +29,7 @@
  - `Flap`
  - `Bend`
  - `Idle`
- - `0x7E3505E4`
+ - `0x7E3505E4` (BigFlap)
  - `0x15F1BAF7`
 
 ## Details
