@@ -34,9 +34,9 @@ Creatures, cells and plants use a certain texture system known as `skinpaint`. E
 _Note: The rw4 model path can also be used as the diffuse in place of a texture, if the model is exported with the diffuse texture as the material._
  - **SpecBump**: The alpha channel of this texture is used to define *specularity*, that is, which areas of your model look brighter. The color of the texture is used to simulate bumpiness for the model. In order to understand this texture, you have to look at each color channel individually:<br/>
 ⠀⠀ $${\color{red}Red}$$ -> specular (shine)<br/>
-⠀⠀ $${\color{green}Green}$$ -> spec mask<br/>
+⠀⠀ $${\color{green}Green}$$ -> spec mask<br/> (white = skinpaint spec shows through more)
 ⠀⠀ $${\color{blue}Blue}$$ -> bump (height)<br/>
-⠀⠀ $${\color{white}Alpha}$$ -> bump mask<br/>
+⠀⠀ $${\color{white}Alpha}$$ -> bump mask<br/> (white = skinpaint bump shows through more)
  - **TintMask**: This texture is used to decide which regions of the model use the creature base/coat/detail paint. This texture also uses each color channel individually:<br/>
 ⠀⠀ $${\color{red}Red}$$ -> base<br/>
 ⠀⠀ $${\color{green}Green}$$ -> coat<br/>
