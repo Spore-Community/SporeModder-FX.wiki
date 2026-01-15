@@ -254,3 +254,8 @@ So now, move the time bar to frame 30, and pose the bones to make the mouth full
 Done! Now you just have to export the part and test it; [you can download mine here](https://mega.nz/#!6J11RAoC!6tMAzthI3YkxPospYlvbi2zC0KrENH3KOc30KAaZQB0). Here's how it looks:
 
 ![](https://i.imgur.com/SpY2Oe6.gif)
+
+## Coming Soon
+
+In order to make symmetric parts (ie. hands, feet, etc) and have animated parts retain their animations outside the editor, additional steps are needed to export the symmetric and LOD1 part model variants. This section is currently unfinished.
+<img width="198" height="68" alt="image" src="https://github.com/user-attachments/assets/7e162fb5-e309-4306-92f6-8663e76cc402" />
