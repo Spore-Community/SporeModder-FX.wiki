@@ -68,6 +68,8 @@ We are now interested in the `Diffuse Texture` property, which is the texture th
 
 Looks better, doesn't it? ;)
 
+Note that for custom part models, the texture UVs must be within the texture bounds and not touching or extending past them.
+
 # Animations
 
 Animations are used in Spore for:
