@@ -26,4 +26,4 @@ Spore has a special feature called **render types**: a single shader can have mu
  - `0`: the base and default render type
  - `15`: hologram
 
-In your custom sahders you can provide the different versions on the code by adding their number at the extension. For example, to make the code for `MyShader` at render type `15` you must use `MyShader.15.vshader.hlsl` (and same for `.pshader`). When no number is specified, the sahder will be packed for the default render type.
+In your custom shaders you can provide the different versions on the code by adding their number at the extension. For example, to make the code for `MyShader` at render type `15` you must use `MyShader.15.vshader.hlsl` (and same for `.pshader`). When no number is specified, the shader will be packed for the default render type.
