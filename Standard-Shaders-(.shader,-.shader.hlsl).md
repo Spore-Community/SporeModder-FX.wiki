@@ -8,7 +8,7 @@ You will notice that unpacked shaders have special names, something like `0x7000
 
 It is possible to create your custom shader packs. Like Shader Builders, you can have your own `MyShaders.smt.unpacked` folder (where *MyShaders* is whatever name you want, unique to your mod) containing standard shaders. 
 
-Shaders are split in two: **vertex** and **pixel** shaders. To make SporeModder FX compile your hlsl code, you have to create two files with the extensions `.vshader.hlsl` and `.pshader.hlsl`. If any of the files is missing for a shader, SporeModder FX will not compile it. This i an example of how this looks in the Project view:
+Shaders are split in two: **vertex** and **pixel** shaders. To make SporeModder FX compile your hlsl code, you have to create two files with the extensions `.vshader.hlsl` and `.pshader.hlsl`. If any of the files is missing for a shader, SporeModder FX will not compile it. This is an example of how it looks in the Project view:
 
 ![](https://i.imgur.com/Azg3npa.png)
 
