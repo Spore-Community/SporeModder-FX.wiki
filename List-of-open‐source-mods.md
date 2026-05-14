@@ -87,3 +87,7 @@ For more information on making open-source mods, check https://github.com/emd460
 ***
 
 * Flora Editor Reconstruction: https://github.com/A-xesey/Flora-Editor-Reconstruction
+
+***
+
+* Creature Part Unlock API: https://github.com/Valla-Chan/Valla_Spore_CreaturePartUnlockAPI
