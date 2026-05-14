@@ -91,3 +91,4 @@ For more information on making open-source mods, check https://github.com/emd460
 ***
 
 * Creature Part Unlock API: https://github.com/Valla-Chan/Valla_Spore_CreaturePartUnlockAPI
+* Spore UI Fixer Framework: https://github.com/Valla-Chan/Valla_SporeUIFixerFramework
