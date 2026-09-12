@@ -63,7 +63,9 @@ For more information on making open-source mods, check https://github.com/emd460
 ***
 
 * 0KepOnline's Cake Editor: https://github.com/0KepOnline/SPOREMod_CakeEditor
+* 0KepOnline's Adventure Cast Thumbnails: https://github.com/0KepOnline/SPOREMod_AdventureCastThumbnails
 * 0KepOnline's Skinning Objects Pack: https://github.com/0KepOnline/SPOREMod_SkinningObjectsPack
+* Save as Planet Template: https://github.com/0KepOnline/SPOREMod_SaveAsPlanetTemplate
 * Unused Planet Themes: https://github.com/0KepOnline/SPOREMod_UnusedPlanetThemes
 
 ***
@@ -86,6 +88,7 @@ For more information on making open-source mods, check https://github.com/emd460
 
 ***
 
+* A-xeseya & 0KepOnline's Share-Safe Adventure Textures & Effects: https://github.com/A-xesey/Scenario_ShareSafe_TexturesEffects
 * Flora Editor Reconstruction: https://github.com/A-xesey/Flora-Editor-Reconstruction
 
 ***
