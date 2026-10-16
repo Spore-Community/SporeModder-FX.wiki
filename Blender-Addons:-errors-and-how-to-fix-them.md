@@ -84,7 +84,7 @@ In an armature, a *root* bone is a bone that does not have any parent. When mode
 
 ### Only one mesh object can be exported when using shape keys. Use materials.
 
-If your model is using shape keys (a.k.a. blend shapes) to animate, then you msut only have one mesh object. You can select all the mesh objects and join them by pressing `Ctrl + J`.
+If your model is using shape keys (a.k.a. blend shapes) to animate, then you must only have one mesh object. You can select all the mesh objects and join them by pressing `Ctrl + J`.
 
 Next time, if you want to separate into multiple "objects", you can use different materials for different regions of a mesh object.
 
